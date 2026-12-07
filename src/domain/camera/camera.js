@@ -1,13 +1,14 @@
 /** @param {unknown} value */
 export function normalizePlaybackUrl(value) {
-  return String(value ?? '').trim().replace(/\/+$/, '');
+  return typeof value === 'string' ? value.trim().replace(/\/+$/, '') : '';
 }
 
 /** @param {unknown} value */
 export function streamPathFromPlaybackUrl(value) {
   try {
-    const parsed = new URL(String(value ?? ''));
-    if (parsed.protocol !== 'https:') return '';
+    if (typeof value !== 'string' || value.length > 2048 || /[\u0000-\u001f\u007f]/u.test(value)) return '';
+    const parsed = new URL(value);
+    if (parsed.protocol !== 'https:' || parsed.username || parsed.password) return '';
     return parsed.pathname.split('/').filter(Boolean).at(-1)?.toLowerCase() ?? '';
   } catch {
     return '';

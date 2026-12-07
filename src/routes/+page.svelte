@@ -1,5 +1,7 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte';
+  import { safeMediaUrl } from '../lib/presentation/media-url.js';
+  import { validateApiResponse } from '../lib/presentation/api-response.js';
   import { getClerk, getSessionToken, signOutAndRedirect } from '../lib/auth/clerk-client.js';
   import NavIcon from '../lib/presentation/components/ui/NavIcon.svelte';
   import {
@@ -60,6 +62,7 @@
   let name = $state('Logitech C922');
   let url = $state(DEFAULT_URL);
   let formError = $state('');
+  let formErrorField = $state<'name' | 'url' | null>(null);
   let authProfile = $state<AuthProfile | null>(null);
   let authBlocked = $state('');
   let authBlockedKind = $state<AuthBlockKind>('none');
@@ -232,7 +235,7 @@
     const token = await getSessionToken();
     if (token) headers.set('Authorization', `Bearer ${token}`);
     const response = await fetch(path, { ...options, headers });
-    const data = await response.json().catch(() => ({})) as T & ErrorPayload;
+    const data = await response.json().catch(() => null) as T & ErrorPayload;
     if (response.status === 401) {
       // El token de Clerk ya no es aceptado por la API. Al cerrar la sesión
       // antes de redirigir se evita el ciclo / -> /sign-in -> /.
@@ -240,10 +243,11 @@
       throw new Error('Tu sesión expiró. Inicia sesión nuevamente.');
     }
     if (!response.ok) {
-      const error = new Error(data.error || `HTTP ${response.status}`) as Error & { status?: number };
+      const error = new Error(typeof data?.error === 'string' ? data.error : `HTTP ${response.status}`) as Error & { status?: number };
       error.status = response.status;
       throw error;
     }
+    validateApiResponse(data, path, options?.method);
     return data;
   }
   const wait = (milliseconds: number) => new Promise<void>((resolve) => setTimeout(resolve, milliseconds));
@@ -493,21 +497,36 @@
     }, MONITOR_POLL_INTERVAL_MS);
     return () => { mounted = false; runAuthentication = null; clearInterval(timer); };
   });
-  function clearFeedback() { notice = ''; error = ''; formError = ''; }
+  function clearFieldError(field: 'name' | 'url') {
+    if (formErrorField === field) { formError = ''; formErrorField = null; }
+  }
+  function clearFeedback() { notice = ''; error = ''; formError = ''; formErrorField = null; }
   function validateCameraForm() {
     const cleanName = name.trim();
     const cleanUrl = url.trim().replace(/\/+$/, '');
+    formErrorField = 'name';
     if (!cleanName) return 'Ingresa el nombre de la cámara.';
     if (cleanName.length > 100) return 'El nombre debe tener como máximo 100 caracteres.';
+    if (/[\u0000-\u001f\u007f]/u.test(cleanName)) return 'El nombre no puede contener caracteres de control.';
+    formErrorField = 'url';
+    if (cleanUrl.length > 2048 || /[\u0000-\u001f\u007f]/u.test(cleanUrl)) return 'Ingresa una dirección HTTPS válida.';
     try { if (new URL(cleanUrl).protocol !== 'https:') return 'La dirección debe utilizar HTTPS.'; }
     catch { return 'Ingresa una dirección HTTPS válida.'; }
+    const sourceUrl = new URL(cleanUrl);
+    const streamPath = sourceUrl.pathname.split('/').filter(Boolean).at(-1) ?? '';
+    if (sourceUrl.username || sourceUrl.password || !/^[a-z0-9_-]{1,64}$/i.test(streamPath)) {
+      return 'Ingresa una dirección HTTPS sin credenciales y con un identificador de cámara válido.';
+    }
     const duplicate = cameras.find((item) => item.id !== editingCamera?.id && item.url.trim().replace(/\/+$/, '').toLowerCase() === cleanUrl.toLowerCase());
     if (duplicate) return `Esta transmisión ya está vinculada a ${cameraLabel(duplicate)}.`;
     name = cleanName; url = cleanUrl;
+    formErrorField = null;
     return '';
   }
   async function registerCamera(event: SubmitEvent) {
-    event.preventDefault(); clearFeedback(); formError = validateCameraForm();
+    event.preventDefault();
+    if (busy) return;
+    clearFeedback(); formError = validateCameraForm();
     if (formError) return;
     busy = true;
     try {
@@ -849,7 +868,7 @@
               <section class="surface camera-tile">
                 <div class="camera-tile-head"><h2>{cameraLabel(item)}</h2><span class:positive={cameraIsOnline(item.id)} class:waiting={isPending(inferenceByCamera[item.id]?.source)} class="pill">{monitorStatusLabel(item.id)}</span></div>
                 <div class="tile-stream">
-                  <iframe src={item.url} title={`Video de ${item.name}`} allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+                  <iframe src={safeMediaUrl(item.url, { blank: true })} title={`Video de ${item.name}`} allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
                   <span class="source-mark" aria-hidden="true">SOURCE&nbsp;&nbsp;/&nbsp;&nbsp;CCTV</span>
                 </div>
                 <div class="camera-tile-foot">
@@ -868,9 +887,9 @@
         {:else}
           <div class="monitor-grid">
             <section class="surface stream-surface">
-              <div class="section-title"><div><h2>{cameraLabel(camera)}</h2></div><div class="stream-actions"><button class="text-btn" onclick={() => showPlayer = !showPlayer}>{showPlayer ? 'Ocultar' : 'Mostrar'}</button><a class="external" href={camera.url} target="_blank" rel="noopener noreferrer" aria-label={`Abrir transmisión original de ${camera.name} en una nueva ventana`}>Abrir original ↗</a></div></div>
+              <div class="section-title"><div><h2>{cameraLabel(camera)}</h2></div><div class="stream-actions"><button class="text-btn" onclick={() => showPlayer = !showPlayer}>{showPlayer ? 'Ocultar' : 'Mostrar'}</button>{#if safeMediaUrl(camera.url)}<a class="external" href={safeMediaUrl(camera.url)} target="_blank" rel="noopener noreferrer" aria-label={`Abrir transmisión original de ${camera.name} en una nueva ventana`}>Abrir original ↗</a>{/if}</div></div>
               <div class="stream">
-                {#if showPlayer}{#key camera.id}<iframe src={camera.url} title={`Video de ${camera.name}`} allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>{/key}
+                {#if showPlayer}{#key camera.id}<iframe src={safeMediaUrl(camera.url, { blank: true })} title={`Video de ${camera.name}`} allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>{/key}
                 {:else}<div class="stream-paused"><span>◉</span><strong>Reproductor oculto</strong><p>La inferencia continúa en el servidor mientras esté activa.</p></div>{/if}
               </div>
               <div class="stream-footer"><span><span class="led live"></span> Fuente registrada</span><span>La reproducción se conecta directamente a AWS</span></div>
@@ -948,10 +967,10 @@
     <div class="dialog" bind:this={dialogElement} role="dialog" tabindex="-1" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-description" onkeydown={handleDialogKeydown}>
       <div class="dialog-top"><div><div class="eyebrow">CONFIGURACIÓN DE FUENTE</div><h2 id="modal-title">{editingCamera ? 'Editar cámara' : 'Registrar cámara'}</h2><p id="modal-description">{editingCamera ? 'Actualiza el nombre o la transmisión vinculada.' : 'Vincula una transmisión existente de MediaMTX.'}</p></div><button class="close" type="button" aria-label="Cerrar" onclick={closeRegistration}>×</button></div>
       <form onsubmit={registerCamera} novalidate>
-        <label for="name">Nombre de la cámara <span>*</span></label><input id="name" data-dialog-initial-focus required maxlength="100" bind:value={name} placeholder="Ej. Cámara de entrada" />
-        <label for="url">Dirección WebRTC segura <span>*</span></label><input id="url" type="url" required pattern="https://.*" title="La dirección debe comenzar con https://" bind:value={url} placeholder="https://servidor/camera01/" />
+        <label for="name">Nombre de la cámara <span>*</span></label><input id="name" data-dialog-initial-focus required maxlength="100" bind:value={name} aria-invalid={formErrorField === 'name'} aria-describedby={formErrorField === 'name' && formError ? 'camera-validation-error' : undefined} oninput={() => clearFieldError('name')} placeholder="Ej. Cámara de entrada" />
+        <label for="url">Dirección WebRTC segura <span>*</span></label><input id="url" type="url" required pattern="https://.*" title="La dirección debe comenzar con https://" bind:value={url} aria-invalid={formErrorField === 'url'} aria-describedby={formErrorField === 'url' && formError ? 'camera-validation-error' : undefined} oninput={() => clearFieldError('url')} placeholder="https://servidor/camera01/" />
         <p class="form-help">Por seguridad, solo se permiten direcciones que comiencen con <strong>https://</strong>.</p>
-        {#if formError}<p class="form-error" role="alert">{formError}</p>{/if}
+        {#if formError}<p class="form-error" role="alert" id="camera-validation-error">{formError}</p>{/if}
         <div class="info-note"><strong>Transmisión existente</strong><p>{editingCamera ? 'Si la cámara estaba en análisis, SentriX la detendrá, aplicará el cambio y reiniciará el análisis automáticamente.' : 'La cámara debe estar publicando antes de registrarla. Si la ruta ya está registrada, SentriX asignará automáticamente un identificador diferente al nuevo registro.'}</p></div>
         <div class="modal-actions"><button type="button" class="btn secondary" onclick={closeRegistration} disabled={busy}>Cancelar</button><button type="submit" class="btn primary" disabled={busy}>{busy ? (editingCamera ? 'Aplicando cambios...' : 'Registrando...') : editingCamera ? 'Guardar cambios' : 'Registrar y activar IA'}</button></div>
       </form>

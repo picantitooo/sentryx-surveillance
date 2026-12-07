@@ -1,6 +1,17 @@
 // SOLO servidor. Nunca importar este modulo en +page.svelte.
 import { INFERENCE_API_URL, INFERENCE_API_KEY } from '$app/env/private';
 
+const publicFields = new Set(['email', 'display_name', 'role', 'name', 'url', 'stream_path', 'source_id', 'is_active']);
+
+/** @param {unknown} detail */
+export function validationField(detail) {
+  if (!Array.isArray(detail)) return undefined;
+  for (const issue of detail) {
+    const field = Array.isArray(issue?.loc) ? issue.loc.at(-1) : undefined;
+    if (publicFields.has(field)) return field;
+  }
+}
+
 /**
  * @param {string} path
  * @param {{ method?: string, body?: unknown, timeoutMs?: number, retryOnTimeout?: boolean, authorization?: string | null, includeHeaders?: boolean }} [options]
@@ -25,10 +36,11 @@ export async function callInference(path, { method = 'GET', body, timeoutMs = 10
     });
     const data = await response.json().catch(() => ({}));
     if (!response.ok) {
-      const detail = Array.isArray(data.detail)
-        ? data.detail.map((/** @type {any} */ item) => `${Array.isArray(item?.loc) ? item.loc.at(-1) : 'dato'}: ${item?.msg ?? 'inválido'}`).join('; ')
-        : typeof data.detail === 'string' ? data.detail : `HTTP ${response.status}`;
-      throw new Error(`FastAPI ${response.status}: ${detail}`);
+      const field = response.status === 422 ? validationField(data?.detail) : undefined;
+      const detail = response.status === 422 ? 'Revisa los datos ingresados.'
+        : response.status >= 500 ? `HTTP ${response.status}`
+        : typeof data?.detail === 'string' ? data.detail : `HTTP ${response.status}`;
+      throw Object.assign(new Error(`FastAPI ${response.status}: ${detail}`), { field });
     }
     if (!includeHeaders) return data;
     return { data, headers: Object.fromEntries(response.headers.entries()) };
