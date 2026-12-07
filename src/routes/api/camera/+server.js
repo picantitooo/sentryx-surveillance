@@ -1,4 +1,6 @@
 import { json } from '@sveltejs/kit';
+import { queryText, requireResourceId } from '#presentation/server/query-input.js';
+import { readJsonObject } from '#presentation/server/read-json.js';
 import { normalizePlaybackUrl, streamPathFromPlaybackUrl } from '#domain/camera/camera.js';
 import { createServerServices } from '#presentation/server/server-services.js';
 import { requireAuthorization } from '#presentation/server/require-authorization.js';
@@ -31,12 +33,12 @@ export async function GET({ request }) {
 export async function POST({ request }) {
   const unauthorized = requireAuthorization(request); if (unauthorized) return unauthorized;
   const { cameraService } = createServerServices(request.headers.get('authorization'));
-  const body = await request.json().catch(() => null);
+  const body = (await readJsonObject(request));
   const name = typeof body?.name === 'string' ? body.name.trim() : '';
   const normalizedUrl = normalizePlaybackUrl(body?.url);
   const streamPath = streamPathFromPlaybackUrl(normalizedUrl);
 
-  if (!name || name.length > 100) {
+  if (!name || name.length > 100 || /[\u0000-\u001f\u007f]/u.test(name)) {
     return json({ error: 'El nombre es obligatorio y debe tener como máximo 100 caracteres.' }, { status: 400 });
   }
   if (!normalizedUrl || !streamPath || !/^[a-z0-9_-]{1,64}$/.test(streamPath)) {
@@ -54,13 +56,14 @@ export async function POST({ request }) {
 export async function PUT({ request, url }) {
   const unauthorized = requireAuthorization(request); if (unauthorized) return unauthorized;
   const { cameraService } = createServerServices(request.headers.get('authorization'));
-  const id = url.searchParams.get('id')?.trim();
-  const body = await request.json().catch(() => null);
+  const id = queryText(url, 'id', 64);
+  const body = await readJsonObject(request);
   const name = typeof body?.name === 'string' ? body.name.trim() : '';
   const normalizedUrl = normalizePlaybackUrl(body?.url);
   const streamPath = streamPathFromPlaybackUrl(normalizedUrl);
   if (!id) return json({ error: 'Falta el identificador de la cámara.' }, { status: 400 });
-  if (!name || name.length > 100) return json({ error: 'El nombre es obligatorio y debe tener como máximo 100 caracteres.' }, { status: 400 });
+  requireResourceId(id, 'id', 64);
+  if (!name || name.length > 100 || /[\u0000-\u001f\u007f]/u.test(name)) return json({ error: 'El nombre debe tener hasta 100 caracteres y no contener caracteres de control.' }, { status: 400 });
   if (!normalizedUrl || !streamPath || !/^[a-z0-9_-]{1,64}$/.test(streamPath)) {
     return json({ error: 'Ingresa una URL HTTPS válida cuyo último segmento sea el identificador de la cámara.' }, { status: 400 });
   }
@@ -75,8 +78,9 @@ export async function PUT({ request, url }) {
 export async function DELETE({ url, request }) {
   const unauthorized = requireAuthorization(request); if (unauthorized) return unauthorized;
   const { cameraService } = createServerServices(request.headers.get('authorization'));
-  const id = url.searchParams.get('id')?.trim();
+  const id = queryText(url, 'id', 64);
   if (!id) return json({ error: 'Falta el identificador de la cámara.' }, { status: 400 });
+  requireResourceId(id, 'id', 64);
 
   try {
     return json(await cameraService.remove(id));

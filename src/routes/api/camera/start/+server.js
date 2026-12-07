@@ -1,4 +1,5 @@
 import { json } from '@sveltejs/kit';
+import { readJsonObject } from '#presentation/server/read-json.js';
 import { CameraNotFoundError } from '#application/cameras/camera-service.js';
 import { createServerServices } from '#presentation/server/server-services.js';
 import { requireAuthorization } from '#presentation/server/require-authorization.js';
@@ -6,7 +7,7 @@ import { requireAuthorization } from '#presentation/server/require-authorization
 export async function POST({ request }) {
   const unauthorized = requireAuthorization(request); if (unauthorized) return unauthorized;
   const { cameraService } = createServerServices(request.headers.get('authorization'));
-  const body = await request.json().catch(() => ({}));
+  const body = (await readJsonObject(request)) ?? {};
   try {
     return json({ source: await cameraService.start(body.id) });
   } catch (error) {
