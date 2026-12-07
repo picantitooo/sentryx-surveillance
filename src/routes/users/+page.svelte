@@ -1,5 +1,7 @@
 <script>
   import { onMount } from 'svelte';
+  import { validateInvitation } from '#domain/users/invitation.js';
+  import { validateApiResponse } from '../../lib/presentation/api-response.js';
   import { getClerk, getSessionToken, signOutAndRedirect } from '../../lib/auth/clerk-client.js';
 
   /** @typedef {{ id: string, email: string, display_name?: string, role: 'admin' | 'operator', is_active: boolean }} User */
@@ -7,6 +9,7 @@
   /** @type {User[]} */ let users = $state([]);
   let loading = $state(true);
   let error = $state('');
+  let invalidField = $state('');
   let notice = $state('');
   let email = $state('');
   let displayName = $state('');
@@ -19,9 +22,10 @@
     const headers = new Headers(options.headers);
     if (token) headers.set('Authorization', `Bearer ${token}`);
     const response = await fetch(path, { ...options, headers });
-    const data = await response.json().catch(() => ({}));
+    const data = await response.json().catch(() => null);
     if (response.status === 401) { window.location.assign('/sign-in'); throw new Error('Tu sesión expiró.'); }
-    if (!response.ok) throw new Error(data.error || `HTTP ${response.status}`);
+    if (!response.ok) throw Object.assign(new Error(data?.error || `HTTP ${response.status}`), { field: data?.field });
+    validateApiResponse(data, path, options.method);
     return data;
   }
   async function loadUsers() {
@@ -30,13 +34,25 @@
   }
   /** @param {SubmitEvent} event */
   async function invite(event) {
-    event.preventDefault(); error = ''; notice = ''; sending = true;
+    event.preventDefault();
+    if (sending) return;
+    error = ''; notice = ''; invalidField = '';
+    const checked = validateInvitation(email, displayName, role);
+    if (!checked.data) {
+      error = checked.message;
+      invalidField = checked.field ?? '';
+      return;
+    }
+    sending = true;
     try {
-      await api('/api/auth/invitations', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email, display_name: displayName, role }) });
+      await api('/api/auth/invitations', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(checked.data) });
       notice = `Invitación enviada a ${email}.`;
       email = ''; displayName = ''; role = 'operator';
       await loadUsers();
-    } catch (reason) { error = reason instanceof Error ? reason.message : String(reason); }
+    } catch (reason) {
+      error = reason instanceof Error ? reason.message : 'No se pudo enviar la invitación.';
+      if (reason instanceof Error && 'field' in reason && typeof reason.field === 'string') invalidField = reason.field;
+    }
     finally { sending = false; }
   }
   onMount(() => {
@@ -58,10 +74,10 @@
 <main class="page">
   <header class="topbar"><a class="back-link" href="/"><span aria-hidden="true">←</span> Volver al panel</a><button class="sign-out" type="button" onclick={signOutAndRedirect}>Cerrar sesión</button></header>
   <section class="hero"><span class="eyebrow">ADMINISTRACIÓN</span><h1>Usuarios e invitaciones</h1><p class="subtitle">Gestiona quién puede acceder al panel de vigilancia SentriX.</p></section>
-  {#if error}<p class="message error" role="alert">{error}</p>{/if}
+  {#if error}<p class="message error" role="alert" id="users-validation-error">{error}</p>{/if}
   {#if notice}<p class="message success" role="status">{notice}</p>{/if}
   {#if profile?.role === 'admin'}
-    <section class="card invite-card"><div class="section-heading"><div><span class="section-icon" aria-hidden="true">✉</span><h2>Invitar usuario</h2></div><p>Se enviará un enlace seguro para activar la cuenta.</p></div><form onsubmit={invite}><label>Correo electrónico<input type="email" required bind:value={email} placeholder="operador@sentrix.pe" /></label><label>Nombre visible<input required maxlength="100" bind:value={displayName} placeholder="Nombre del operador" /></label><label>Rol<select bind:value={role}><option value="operator">Operador</option><option value="admin">Administrador</option></select></label><button class="invite-button" disabled={sending}>{sending ? 'Enviando…' : 'Enviar invitación →'}</button></form></section>
+    <section class="card invite-card"><div class="section-heading"><div><span class="section-icon" aria-hidden="true">✉</span><h2>Invitar usuario</h2></div><p>Se enviará un enlace seguro para activar la cuenta.</p></div><form onsubmit={invite}><label>Correo electrónico<input type="email" required bind:value={email} aria-invalid={invalidField === 'email'} aria-describedby={invalidField === 'email' && error ? 'users-validation-error' : undefined} placeholder="operador@sentrix.pe" /></label><label>Nombre visible<input required maxlength="100" bind:value={displayName} aria-invalid={invalidField === 'display_name'} aria-describedby={invalidField === 'display_name' && error ? 'users-validation-error' : undefined} placeholder="Nombre del operador" /></label><label>Rol<select bind:value={role} aria-invalid={invalidField === 'role'} aria-describedby={invalidField === 'role' && error ? 'users-validation-error' : undefined}><option value="operator">Operador</option><option value="admin">Administrador</option></select></label><button class="invite-button" disabled={sending}>{sending ? 'Enviando…' : 'Enviar invitación →'}</button></form></section>
     <section class="card users-card"><div class="section-heading"><div><span class="section-icon" aria-hidden="true">◉</span><h2>Usuarios registrados</h2></div><span class="count-badge">{users.length} {users.length === 1 ? 'usuario' : 'usuarios'}</span></div>{#if loading}<p class="empty-state">Cargando usuarios…</p>{:else if !users.length}<p class="empty-state">No hay usuarios para mostrar.</p>{:else}<div class="table"><table><thead><tr><th>Usuario</th><th>Correo electrónico</th><th>Rol</th><th>Estado</th></tr></thead><tbody>{#each users as user (user.id)}<tr><td data-label="Usuario"><strong>{user.display_name ?? 'Sin nombre'}</strong></td><td data-label="Correo electrónico">{user.email}</td><td data-label="Rol"><span class:admin={user.role === 'admin'} class="role-badge">{user.role === 'admin' ? 'Administrador' : 'Operador'}</span></td><td data-label="Estado"><span class:inactive={!user.is_active} class="status-badge"><i></i>{user.is_active ? 'Activo' : 'Inactivo'}</span></td></tr>{/each}</tbody></table></div>{/if}</section>
   {/if}
 </main>
