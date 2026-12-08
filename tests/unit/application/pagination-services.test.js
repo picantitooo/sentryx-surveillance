@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import test from 'node:test';
+import { test } from 'vitest';
 import { createAlertService } from '../../../src/application/alerts/alert-service.js';
 import { createDetectionService } from '../../../src/application/detections/detection-service.js';
 
@@ -44,4 +44,21 @@ test('resumen diario solicita el endpoint de agregados', async () => {
   const service = createDetectionService({ inferenceClient: async (value) => { path = value; return { total: 4 }; } });
   await service.summary({ date: '2026-11-10' });
   assert.equal(path, '/detections/summary?date=2026-11-10');
+});
+
+test('detecciones descarta fechas inválidas y respeta el total del formato legado', async () => {
+  const entry = { id: 'legacy' };
+  const service = createDetectionService({ inferenceClient: async (path) => {
+    assert.equal(path, '/detections?limit=100&offset=0');
+    return { data: { detections: [entry], total: 42 }, headers: { 'x-total-count': '90' } };
+  } });
+  assert.deepEqual(await service.list({ limit: 999, offset: -2, since: '11/12/2026', until: 'ayer', clase: ' ' }),
+    { items: [entry], total: 42 });
+});
+
+test('detecciones admite objetos sin filas y usa la cabecera cuando falta el total del cuerpo', async () => {
+  for (const [headers, total] of [[{ 'x-total-count': '33' }, 33], [{ 'x-total-count': 'invalid' }, null]]) {
+    const service = createDetectionService({ inferenceClient: async () => ({ data: {}, headers }) });
+    assert.deepEqual(await service.list(), { items: [], total });
+  }
 });

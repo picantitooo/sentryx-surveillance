@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import test from 'node:test';
+import { test } from 'vitest';
 import { createServiceLogService } from '../../../src/application/logs/service-log-service.js';
 
 test('construye filtros y normaliza una respuesta con items', async () => {
