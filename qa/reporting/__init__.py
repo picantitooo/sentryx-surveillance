@@ -1,0 +1,1 @@
+"""Consolidación de resultados QA."""

@@ -1,0 +1,46 @@
+cases:
+  - id: E2E-AUTH-001
+    name: Pantalla pública de inicio de sesión
+    module: autenticación
+    requirement: RF-AUTH-01
+    technique: tabla de decisión
+    rule: "Sin sesión -> ruta /sign-in accesible; sin cambios de datos operativos"
+    priority: alta
+    environment: production_safe
+    expected: "Se muestran identidad SentriX e instrucción de acceso o un error de configuración observable."
+  - id: BB-CAM-001
+    name: Registro con URL HTTPS válida
+    module: cámaras
+    requirement: RF-CAM-01
+    technique: partición de equivalencia
+    partition: "Nombre no vacío <=100 y URL HTTPS con stream path válido"
+    priority: alta
+    environment: staging
+    expected: "La cámara queda persistida y se solicita inicio de análisis."
+  - id: BB-CAM-002
+    name: Rechazo de URL no HTTPS
+    module: cámaras
+    requirement: RF-CAM-02
+    technique: partición de equivalencia
+    partition: "Protocolo http o rtsp no permitido"
+    priority: alta
+    environment: staging
+    expected: "No se persiste una cámara y se informa la validación."
+  - id: BB-CAM-003
+    name: Límite de nombre de cámara
+    module: cámaras
+    requirement: RF-CAM-03
+    technique: valores límite
+    values: ["0 caracteres", "1 carácter", "100 caracteres", "101 caracteres"]
+    priority: media
+    environment: staging
+    expected: "Solo se acepta el intervalo 1..100."
+  - id: BB-MON-001
+    name: Estado de la fuente
+    module: monitoreo
+    requirement: RF-MON-01
+    technique: transición de estados
+    transitions: ["pending -> running", "running -> reconnecting", "running -> stopped"]
+    priority: alta
+    environment: staging
+    expected: "La etiqueta observable coincide con el estado recibido del servicio."
