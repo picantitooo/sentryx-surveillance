@@ -19,6 +19,8 @@ Equipo: Windows 11, Python 3.14, Node 24, PostgreSQL 18 local y temporal. Ningun
 | Accesibilidad y rendimiento web | Sí | Panel usado en navegador | Lighthouse | `evidence/lighthouse` |
 | Agentes de IA | **No** | SentriX no usa agentes ni modelos de lenguaje: los modelos son clasificadores de video con salida numérica, que se validan con métricas (sección de modelos del informe) | — | — |
 
+La lista de casos aprobados en las campañas anteriores está en [`casos_aprobados.md`](casos_aprobados.md).
+
 ## Resultados
 
 | Suite | Pasan / total | Cobertura |
