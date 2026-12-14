@@ -1,413 +1,413 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<testsuites name="vitest tests" tests="185" failures="0" errors="0" time="8.2567958">
-    <testsuite name="tests/unit/application/camera-service.test.js" timestamp="2026-12-14T16:39:24.230Z" hostname="equipo-local" tests="7" failures="0" errors="0" skipped="0" time="0.0123848">
-        <testcase classname="tests/unit/application/camera-service.test.js" name="persiste en el repositorio y usa el ID de la cámara registrada" time="0.0047353">
+<testsuites name="vitest tests" tests="185" failures="0" errors="0" time="19.3130412">
+    <testsuite name="tests/vitest/application/camera-failures.test.js" timestamp="2026-12-14T23:10:01.574Z" hostname="equipo-local" tests="6" failures="0" errors="0" skipped="0" time="0.0301273">
+        <testcase classname="tests/vitest/application/camera-failures.test.js" name="espera los dos ciclos del worker con el temporizador predeterminado antes de reactivar" time="0.0180429">
         </testcase>
-        <testcase classname="tests/unit/application/camera-service.test.js" name="mantiene la cámara registrada por el backend aunque inferencia no esté disponible" time="0.0006945">
+        <testcase classname="tests/vitest/application/camera-failures.test.js" name="propaga un fallo de registro que no es conflicto y no inicia inferencia" time="0.0033659">
         </testcase>
-        <testcase classname="tests/unit/application/camera-service.test.js" name="recalcula source_id una vez cuando otra sesión registra la cámara primero" time="0.0016699">
+        <testcase classname="tests/vitest/application/camera-failures.test.js" name="retiene el error original al restaurar la fuente activa (true)" time="0.0012935">
         </testcase>
-        <testcase classname="tests/unit/application/camera-service.test.js" name="start informa cuando la cámara no existe" time="0.0009095">
+        <testcase classname="tests/vitest/application/camera-failures.test.js" name="retiene el error original al restaurar la fuente activa (false)" time="0.0007721">
         </testcase>
-        <testcase classname="tests/unit/application/camera-service.test.js" name="actualiza nombre y fuente a través del registro remoto" time="0.0005955">
+        <testcase classname="tests/vitest/application/camera-failures.test.js" name="conserva una edición persistida si falla el reinicio posterior" time="0.001775">
         </testcase>
-        <testcase classname="tests/unit/application/camera-service.test.js" name="detiene y reinicia una cámara activa al editarla" time="0.000386">
-        </testcase>
-        <testcase classname="tests/unit/application/camera-service.test.js" name="remove no llama al backend cuando la cámara no existe" time="0.0002893">
+        <testcase classname="tests/vitest/application/camera-failures.test.js" name="protege el inventario si no se pudo detener la cámara" time="0.0013825">
         </testcase>
     </testsuite>
-    <testsuite name="tests/unit/application/monitoring-service.test.js" timestamp="2026-12-14T16:39:24.236Z" hostname="equipo-local" tests="4" failures="0" errors="0" skipped="0" time="0.0103167">
-        <testcase classname="tests/unit/application/monitoring-service.test.js" name="devuelve estado saludable cuando todavía no existen cámaras" time="0.0046188">
+    <testsuite name="tests/vitest/application/camera-service.test.js" timestamp="2026-12-14T23:10:01.583Z" hostname="equipo-local" tests="7" failures="0" errors="0" skipped="0" time="0.0191649">
+        <testcase classname="tests/vitest/application/camera-service.test.js" name="persiste en el repositorio y usa el ID de la cámara registrada" time="0.0068465">
         </testcase>
-        <testcase classname="tests/unit/application/monitoring-service.test.js" name="filtra detecciones anteriores al registro de la cámara" time="0.0008121">
+        <testcase classname="tests/vitest/application/camera-service.test.js" name="mantiene la cámara registrada por el backend aunque inferencia no esté disponible" time="0.0007993">
         </testcase>
-        <testcase classname="tests/unit/application/monitoring-service.test.js" name="informa indisponibilidad cuando falla health" time="0.0011116">
+        <testcase classname="tests/vitest/application/camera-service.test.js" name="recalcula source_id una vez cuando otra sesión registra la cámara primero" time="0.0008125">
         </testcase>
-        <testcase classname="tests/unit/application/monitoring-service.test.js" name="consulta salud, alertas y todas las fuentes una vez por ciclo" time="0.001014">
+        <testcase classname="tests/vitest/application/camera-service.test.js" name="start informa cuando la cámara no existe" time="0.001427">
         </testcase>
-    </testsuite>
-    <testsuite name="tests/unit/application/pagination-services.test.js" timestamp="2026-12-14T16:39:24.238Z" hostname="equipo-local" tests="8" failures="0" errors="0" skipped="0" time="0.0109207">
-        <testcase classname="tests/unit/application/pagination-services.test.js" name="alertas normaliza límites y filtros antes de consultar la API" time="0.0029791">
+        <testcase classname="tests/vitest/application/camera-service.test.js" name="actualiza nombre y fuente a través del registro remoto" time="0.0011076">
         </testcase>
-        <testcase classname="tests/unit/application/pagination-services.test.js" name="alertas transmite clase al backend junto a cámara y estado" time="0.0004676">
+        <testcase classname="tests/vitest/application/camera-service.test.js" name="detiene y reinicia una cámara activa al editarla" time="0.0019878">
         </testcase>
-        <testcase classname="tests/unit/application/pagination-services.test.js" name="detecciones evita NaN y trunca valores decimales" time="0.0007598">
-        </testcase>
-        <testcase classname="tests/unit/application/pagination-services.test.js" name="detecciones transmite filtros y conserva paginación en el backend" time="0.0006518">
-        </testcase>
-        <testcase classname="tests/unit/application/pagination-services.test.js" name="detecciones usa el total enviado en la cabecera sin cambiar la lista" time="0.0017277">
-        </testcase>
-        <testcase classname="tests/unit/application/pagination-services.test.js" name="resumen diario solicita el endpoint de agregados" time="0.0005048">
-        </testcase>
-        <testcase classname="tests/unit/application/pagination-services.test.js" name="detecciones descarta fechas inválidas y respeta el total del formato legado" time="0.0004678">
-        </testcase>
-        <testcase classname="tests/unit/application/pagination-services.test.js" name="detecciones admite objetos sin filas y usa la cabecera cuando falta el total del cuerpo" time="0.0005193">
+        <testcase classname="tests/vitest/application/camera-service.test.js" name="remove no llama al backend cuando la cámara no existe" time="0.0013752">
         </testcase>
     </testsuite>
-    <testsuite name="tests/unit/application/service-log-service.test.js" timestamp="2026-12-14T16:39:24.240Z" hostname="equipo-local" tests="2" failures="0" errors="0" skipped="0" time="0.0074648">
-        <testcase classname="tests/unit/application/service-log-service.test.js" name="construye filtros y normaliza una respuesta con items" time="0.004495">
+    <testsuite name="tests/vitest/application/dashboard.test.js" timestamp="2026-12-14T23:10:01.586Z" hostname="equipo-local" tests="4" failures="0" errors="0" skipped="0" time="0.0186515">
+        <testcase classname="tests/vitest/application/dashboard.test.js" name="compone el panel con la forma de workers y fuentes recibida" time="0.0099514">
         </testcase>
-        <testcase classname="tests/unit/application/service-log-service.test.js" name="acepta una lista directa de logs" time="0.0004002">
+        <testcase classname="tests/vitest/application/dashboard.test.js" name="compone el panel con la forma de workers y fuentes recibida" time="0.0010199">
         </testcase>
-    </testsuite>
-    <testsuite name="tests/unit/domain/camera.test.js" timestamp="2026-12-14T16:39:24.240Z" hostname="equipo-local" tests="3" failures="0" errors="0" skipped="0" time="0.0067934">
-        <testcase classname="tests/unit/domain/camera.test.js" name="obtiene el número desde identificadores camera y camara" time="0.0036034">
+        <testcase classname="tests/vitest/application/dashboard.test.js" name="compone el panel con la forma de workers y fuentes recibida" time="0.0006784">
         </testcase>
-        <testcase classname="tests/unit/domain/camera.test.js" name="selecciona el primer número disponible" time="0.0006181">
-        </testcase>
-        <testcase classname="tests/unit/domain/camera.test.js" name="permite reutilizar el número de una cámara deshabilitada" time="0.0003474">
+        <testcase classname="tests/vitest/application/dashboard.test.js" name="diferencia una caída de salud de un fallo parcial durante el sondeo" time="0.0037505">
         </testcase>
     </testsuite>
-    <testsuite name="tests/unit/presentation/source-status.test.js" timestamp="2026-12-14T16:39:24.241Z" hostname="equipo-local" tests="2" failures="0" errors="0" skipped="0" time="0.0065708">
-        <testcase classname="tests/unit/presentation/source-status.test.js" name="el sondeo de monitoreo se ejecuta cada tres segundos" time="0.0029353">
+    <testsuite name="tests/vitest/application/monitoring-service.test.js" timestamp="2026-12-14T23:10:01.587Z" hostname="equipo-local" tests="4" failures="0" errors="0" skipped="0" time="0.013869">
+        <testcase classname="tests/vitest/application/monitoring-service.test.js" name="devuelve estado saludable cuando todavía no existen cámaras" time="0.006806">
         </testcase>
-        <testcase classname="tests/unit/presentation/source-status.test.js" name="distingue fuente activa, sin señal, estados de worker y datos vencidos" time="0.000696">
+        <testcase classname="tests/vitest/application/monitoring-service.test.js" name="filtra detecciones anteriores al registro de la cámara" time="0.0014838">
         </testcase>
-    </testsuite>
-    <testsuite name="tests/vitest/application/camera-failures.test.js" timestamp="2026-12-14T16:39:24.242Z" hostname="equipo-local" tests="6" failures="0" errors="0" skipped="0" time="0.0266155">
-        <testcase classname="tests/vitest/application/camera-failures.test.js" name="espera los dos ciclos del worker con el temporizador predeterminado antes de reactivar" time="0.0126232">
+        <testcase classname="tests/vitest/application/monitoring-service.test.js" name="informa indisponibilidad cuando falla health" time="0.00107">
         </testcase>
-        <testcase classname="tests/vitest/application/camera-failures.test.js" name="propaga un fallo de registro que no es conflicto y no inicia inferencia" time="0.0041185">
-        </testcase>
-        <testcase classname="tests/vitest/application/camera-failures.test.js" name="retiene el error original al restaurar la fuente activa (true)" time="0.0017713">
-        </testcase>
-        <testcase classname="tests/vitest/application/camera-failures.test.js" name="retiene el error original al restaurar la fuente activa (false)" time="0.0012889">
-        </testcase>
-        <testcase classname="tests/vitest/application/camera-failures.test.js" name="conserva una edición persistida si falla el reinicio posterior" time="0.002087">
-        </testcase>
-        <testcase classname="tests/vitest/application/camera-failures.test.js" name="protege el inventario si no se pudo detener la cámara" time="0.0015593">
+        <testcase classname="tests/vitest/application/monitoring-service.test.js" name="consulta salud, alertas y todas las fuentes una vez por ciclo" time="0.0012634">
         </testcase>
     </testsuite>
-    <testsuite name="tests/vitest/application/dashboard.test.js" timestamp="2026-12-14T16:39:24.244Z" hostname="equipo-local" tests="4" failures="0" errors="0" skipped="0" time="0.0159596">
-        <testcase classname="tests/vitest/application/dashboard.test.js" name="compone el panel con la forma de workers y fuentes recibida" time="0.0066709">
+    <testsuite name="tests/vitest/application/pagination-services.test.js" timestamp="2026-12-14T23:10:01.589Z" hostname="equipo-local" tests="8" failures="0" errors="0" skipped="0" time="0.0219894">
+        <testcase classname="tests/vitest/application/pagination-services.test.js" name="alertas normaliza límites y filtros antes de consultar la API" time="0.0055546">
         </testcase>
-        <testcase classname="tests/vitest/application/dashboard.test.js" name="compone el panel con la forma de workers y fuentes recibida" time="0.0009319">
+        <testcase classname="tests/vitest/application/pagination-services.test.js" name="alertas transmite clase al backend junto a cámara y estado" time="0.0011384">
         </testcase>
-        <testcase classname="tests/vitest/application/dashboard.test.js" name="compone el panel con la forma de workers y fuentes recibida" time="0.0008361">
+        <testcase classname="tests/vitest/application/pagination-services.test.js" name="detecciones evita NaN y trunca valores decimales" time="0.001557">
         </testcase>
-        <testcase classname="tests/vitest/application/dashboard.test.js" name="diferencia una caída de salud de un fallo parcial durante el sondeo" time="0.0047737">
+        <testcase classname="tests/vitest/application/pagination-services.test.js" name="detecciones transmite filtros y conserva paginación en el backend" time="0.0071575">
         </testcase>
-    </testsuite>
-    <testsuite name="tests/vitest/application/services.test.js" timestamp="2026-12-14T16:39:24.245Z" hostname="equipo-local" tests="3" failures="0" errors="0" skipped="0" time="0.015494">
-        <testcase classname="tests/vitest/application/services.test.js" name="casos de uso de aplicación &gt; normaliza y transmite filtros de alertas mediante su puerto HTTP" time="0.007659">
+        <testcase classname="tests/vitest/application/pagination-services.test.js" name="detecciones usa el total enviado en la cabecera sin cambiar la lista" time="0.0019827">
         </testcase>
-        <testcase classname="tests/vitest/application/services.test.js" name="casos de uso de aplicación &gt; conserva paginación y total recibido al consultar detecciones" time="0.0025036">
+        <testcase classname="tests/vitest/application/pagination-services.test.js" name="resumen diario solicita el endpoint de agregados" time="0.0004217">
         </testcase>
-        <testcase classname="tests/vitest/application/services.test.js" name="casos de uso de aplicación &gt; rechaza iniciar análisis de una cámara inexistente sin invocar infraestructura" time="0.0028651">
+        <testcase classname="tests/vitest/application/pagination-services.test.js" name="detecciones descarta fechas inválidas y respeta el total del formato legado" time="0.0004422">
         </testcase>
-    </testsuite>
-    <testsuite name="tests/vitest/domain/camera.test.js" timestamp="2026-12-14T16:39:24.246Z" hostname="equipo-local" tests="13" failures="0" errors="0" skipped="0" time="0.0124443">
-        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; normaliza una URL de reproducción válida ( https://media.example/camera01/// )" time="0.0037588">
-        </testcase>
-        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; normaliza una URL de reproducción válida ()" time="0.0003731">
-        </testcase>
-        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; normaliza una URL de reproducción válida (null)" time="0.0001922">
-        </testcase>
-        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; clasifica protocolos para stream path (https://media.example/live/CAMERA_01/)" time="0.0004491">
-        </testcase>
-        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; clasifica protocolos para stream path (http://media.example/camera01)" time="0.0003705">
-        </testcase>
-        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; clasifica protocolos para stream path (rtsp://media.example/camera01)" time="0.0003609">
-        </testcase>
-        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; clasifica protocolos para stream path (no-es-url)" time="0.0003612">
-        </testcase>
-        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; extrae solamente identificadores permitidos (camara1)" time="0.0006169">
-        </testcase>
-        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; extrae solamente identificadores permitidos (camera12)" time="0.0005948">
-        </testcase>
-        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; extrae solamente identificadores permitidos (camara0)" time="0.0005401">
-        </testcase>
-        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; extrae solamente identificadores permitidos (entrada)" time="0.0003603">
-        </testcase>
-        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; extrae solamente identificadores permitidos ()" time="0.0002369">
-        </testcase>
-        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; asigna el primer número ausente entre cámaras activas" time="0.0004568">
+        <testcase classname="tests/vitest/application/pagination-services.test.js" name="detecciones admite objetos sin filas y usa la cabecera cuando falta el total del cuerpo" time="0.0004283">
         </testcase>
     </testsuite>
-    <testsuite name="tests/vitest/infrastructure/camera-adapters.test.js" timestamp="2026-12-14T16:39:24.249Z" hostname="equipo-local" tests="3" failures="0" errors="0" skipped="0" time="0.097869">
-        <testcase classname="tests/vitest/infrastructure/camera-adapters.test.js" name="normaliza el inventario remoto y aplica la política de cámaras deshabilitadas" time="0.0079561">
+    <testsuite name="tests/vitest/application/service-log-service.test.js" timestamp="2026-12-14T23:10:01.601Z" hostname="equipo-local" tests="2" failures="0" errors="0" skipped="0" time="0.0114645">
+        <testcase classname="tests/vitest/application/service-log-service.test.js" name="construye filtros y normaliza una respuesta con items" time="0.0074335">
         </testcase>
-        <testcase classname="tests/vitest/infrastructure/camera-adapters.test.js" name="adapta altas, cambios y bajas al contrato FastAPI y propaga fallos" time="0.0056011">
-        </testcase>
-        <testcase classname="tests/vitest/infrastructure/camera-adapters.test.js" name="migra el inventario legado, persiste cambios y conserva el error de un archivo corrupto" time="0.0818187">
+        <testcase classname="tests/vitest/application/service-log-service.test.js" name="acepta una lista directa de logs" time="0.0006183">
         </testcase>
     </testsuite>
-    <testsuite name="tests/vitest/infrastructure/fastapi-http.test.js" timestamp="2026-12-14T16:39:24.250Z" hostname="equipo-local" tests="6" failures="0" errors="0" skipped="0" time="0.0623544">
-        <testcase classname="tests/vitest/infrastructure/fastapi-http.test.js" name="usa la clave de servicio cuando el consumidor interno carece de autorización" time="0.0454727">
+    <testsuite name="tests/vitest/application/services.test.js" timestamp="2026-12-14T23:10:01.603Z" hostname="equipo-local" tests="3" failures="0" errors="0" skipped="0" time="0.0164295">
+        <testcase classname="tests/vitest/application/services.test.js" name="casos de uso de aplicación &gt; normaliza y transmite filtros de alertas mediante su puerto HTTP" time="0.0076049">
         </testcase>
-        <testcase classname="tests/vitest/infrastructure/fastapi-http.test.js" name="conserva el código HTTP si el servicio entrega una página de error no JSON" time="0.0035632">
+        <testcase classname="tests/vitest/application/services.test.js" name="casos de uso de aplicación &gt; conserva paginación y total recibido al consultar detecciones" time="0.002019">
         </testcase>
-        <testcase classname="tests/vitest/infrastructure/fastapi-http.test.js" name="preserva cuerpo, cabeceras de paginación y autenticación de la solicitud" time="0.0060965">
-        </testcase>
-        <testcase classname="tests/vitest/infrastructure/fastapi-http.test.js" name="aplica la política de reintento ante timeout (true)" time="0.0017305">
-        </testcase>
-        <testcase classname="tests/vitest/infrastructure/fastapi-http.test.js" name="aplica la política de reintento ante timeout (false)" time="0.0009607">
-        </testcase>
-        <testcase classname="tests/vitest/infrastructure/fastapi-http.test.js" name="mantiene las credenciales de los servicios aisladas entre solicitudes concurrentes" time="0.0024036">
+        <testcase classname="tests/vitest/application/services.test.js" name="casos de uso de aplicación &gt; rechaza iniciar análisis de una cámara inexistente sin invocar infraestructura" time="0.0025401">
         </testcase>
     </testsuite>
-    <testsuite name="tests/vitest/presentation/alerts-view.test.ts" timestamp="2026-12-14T16:39:24.252Z" hostname="equipo-local" tests="5" failures="0" errors="0" skipped="0" time="0.5784411">
-        <testcase classname="tests/vitest/presentation/alerts-view.test.ts" name="AlertsView &gt; muestra interrupciones y delega detalle, filtros y paginación" time="0.4808586">
+    <testsuite name="tests/vitest/domain/camera-rules.test.js" timestamp="2026-12-14T23:10:01.606Z" hostname="equipo-local" tests="3" failures="0" errors="0" skipped="0" time="0.0072706">
+        <testcase classname="tests/vitest/domain/camera-rules.test.js" name="obtiene el número desde identificadores camera y camara" time="0.0030417">
         </testcase>
-        <testcase classname="tests/vitest/presentation/alerts-view.test.ts" name="AlertsView &gt; deshabilita actualizar mientras la consulta está en curso" time="0.0345247">
+        <testcase classname="tests/vitest/domain/camera-rules.test.js" name="selecciona el primer número disponible" time="0.00094">
         </testcase>
-        <testcase classname="tests/vitest/presentation/alerts-view.test.ts" name="AlertsView &gt; muestra un estado vacío distinguible de un error de consulta" time="0.0327059">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/alerts-view.test.ts" name="AlertsView &gt; notifica el filtro seleccionado al contenedor, sin filtrar solo la página actual" time="0.0084002">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/alerts-view.test.ts" name="AlertsView &gt; presenta el mensaje de error suministrado por la ruta" time="0.0190725">
+        <testcase classname="tests/vitest/domain/camera-rules.test.js" name="permite reutilizar el número de una cámara deshabilitada" time="0.0004624">
         </testcase>
     </testsuite>
-    <testsuite name="tests/vitest/presentation/clerk-client.test.js" timestamp="2026-12-14T16:39:24.254Z" hostname="equipo-local" tests="3" failures="0" errors="0" skipped="0" time="1.1288724">
-        <testcase classname="tests/vitest/presentation/clerk-client.test.js" name="comparte una única carga e inicializa Clerk antes de solicitar el token" time="1.1166683">
+    <testsuite name="tests/vitest/domain/camera.test.js" timestamp="2026-12-14T23:10:01.609Z" hostname="equipo-local" tests="13" failures="0" errors="0" skipped="0" time="0.0143109">
+        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; normaliza una URL de reproducción válida ( https://media.example/camera01/// )" time="0.0055745">
         </testcase>
-        <testcase classname="tests/vitest/presentation/clerk-client.test.js" name="reintenta la configuración después de un fallo de red y devuelve sesión vacía sin clave" time="0.0060609">
+        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; normaliza una URL de reproducción válida ()" time="0.0006034">
         </testcase>
-        <testcase classname="tests/vitest/presentation/clerk-client.test.js" name="rechaza una clave mal formada antes de insertar scripts externos" time="0.0035655">
+        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; normaliza una URL de reproducción válida (null)" time="0.0005858">
+        </testcase>
+        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; clasifica protocolos para stream path (https://media.example/live/CAMERA_01/)" time="0.0006962">
+        </testcase>
+        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; clasifica protocolos para stream path (http://media.example/camera01)" time="0.0007191">
+        </testcase>
+        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; clasifica protocolos para stream path (rtsp://media.example/camera01)" time="0.0002339">
+        </testcase>
+        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; clasifica protocolos para stream path (no-es-url)" time="0.0002022">
+        </testcase>
+        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; extrae solamente identificadores permitidos (camara1)" time="0.0005257">
+        </testcase>
+        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; extrae solamente identificadores permitidos (camera12)" time="0.0002586">
+        </testcase>
+        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; extrae solamente identificadores permitidos (camara0)" time="0.0001916">
+        </testcase>
+        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; extrae solamente identificadores permitidos (entrada)" time="0.0001512">
+        </testcase>
+        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; extrae solamente identificadores permitidos ()" time="0.000142">
+        </testcase>
+        <testcase classname="tests/vitest/domain/camera.test.js" name="reglas del dominio de cámara &gt; asigna el primer número ausente entre cámaras activas" time="0.0004233">
         </testcase>
     </testsuite>
-    <testsuite name="tests/vitest/presentation/dialog-and-icons.test.ts" timestamp="2026-12-14T16:39:24.255Z" hostname="equipo-local" tests="8" failures="0" errors="0" skipped="0" time="0.6024801">
-        <testcase classname="tests/vitest/presentation/dialog-and-icons.test.ts" name="representa la disponibilidad de evidencia {&quot;loading&quot;:true}" time="0.3096722">
+    <testsuite name="tests/vitest/presentation/alerts-view.test.ts" timestamp="2026-12-14T23:10:01.617Z" hostname="equipo-local" tests="5" failures="0" errors="0" skipped="0" time="0.8012651">
+        <testcase classname="tests/vitest/presentation/alerts-view.test.ts" name="AlertsView &gt; muestra interrupciones y delega detalle, filtros y paginación" time="0.6583252">
         </testcase>
-        <testcase classname="tests/vitest/presentation/dialog-and-icons.test.ts" name="representa la disponibilidad de evidencia {&quot;clip&quot;:{&quot;status&quot;:&quot;recording&quot;}}" time="0.0371105">
+        <testcase classname="tests/vitest/presentation/alerts-view.test.ts" name="AlertsView &gt; deshabilita actualizar mientras la consulta está en curso" time="0.0493103">
         </testcase>
-        <testcase classname="tests/vitest/presentation/dialog-and-icons.test.ts" name="representa la disponibilidad de evidencia {&quot;clip&quot;:{&quot;status&quot;:&quot;partial&quot;}}" time="0.0454021">
+        <testcase classname="tests/vitest/presentation/alerts-view.test.ts" name="AlertsView &gt; muestra un estado vacío distinguible de un error de consulta" time="0.0494351">
         </testcase>
-        <testcase classname="tests/vitest/presentation/dialog-and-icons.test.ts" name="representa la disponibilidad de evidencia {&quot;clip&quot;:{&quot;status&quot;:&quot;partial&quot;,&quot;url&quot;:&quot;/evidence.mp4&quot;}}" time="0.029642">
+        <testcase classname="tests/vitest/presentation/alerts-view.test.ts" name="AlertsView &gt; notifica el filtro seleccionado al contenedor, sin filtrar solo la página actual" time="0.0114395">
         </testcase>
-        <testcase classname="tests/vitest/presentation/dialog-and-icons.test.ts" name="representa la disponibilidad de evidencia {&quot;clip&quot;:{&quot;status&quot;:&quot;ready&quot;},&quot;error&quot;:&quot;503&quot;}" time="0.0235351">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/dialog-and-icons.test.ts" name="representa la disponibilidad de evidencia {&quot;clip&quot;:{&quot;status&quot;:&quot;ready&quot;,&quot;url&quot;:&quot;/evidence.mp4&quot;}}" time="0.0318879">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/dialog-and-icons.test.ts" name="muestra metadatos de interrupción y conserva el foco dentro del diálogo" time="0.101624">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/dialog-and-icons.test.ts" name="mantiene distinguibles las seis secciones y oculta sus iconos decorativos a lectores de pantalla" time="0.0212092">
+        <testcase classname="tests/vitest/presentation/alerts-view.test.ts" name="AlertsView &gt; presenta el mensaje de error suministrado por la ruta" time="0.0285025">
         </testcase>
     </testsuite>
-    <testsuite name="tests/vitest/presentation/endpoints.test.js" timestamp="2026-12-14T16:39:24.257Z" hostname="equipo-local" tests="57" failures="0" errors="0" skipped="0" time="0.2163526">
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="POST camera aplica su respuesta de validación frente a JSON mal formado" time="0.0837852">
+    <testsuite name="tests/vitest/presentation/clerk-client.test.js" timestamp="2026-12-14T23:10:01.619Z" hostname="equipo-local" tests="3" failures="0" errors="0" skipped="0" time="1.328362">
+        <testcase classname="tests/vitest/presentation/clerk-client.test.js" name="comparte una única carga e inicializa Clerk antes de solicitar el token" time="1.3147658">
         </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PUT camera aplica su respuesta de validación frente a JSON mal formado" time="0.0034128">
+        <testcase classname="tests/vitest/presentation/clerk-client.test.js" name="reintenta la configuración después de un fallo de red y devuelve sesión vacía sin clave" time="0.0066716">
         </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="POST camera/start aplica su respuesta de validación frente a JSON mal formado" time="0.0031882">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="POST auth/invitations aplica su respuesta de validación frente a JSON mal formado" time="0.0031136">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PATCH users/[id]/role aplica su respuesta de validación frente a JSON mal formado" time="0.0028864">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PATCH users/[id]/status aplica su respuesta de validación frente a JSON mal formado" time="0.0019145">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET alerts usa solo los parámetros predeterminados al omitir filtros" time="0.0043151">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET detections usa solo los parámetros predeterminados al omitir filtros" time="0.003626">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET service-logs usa solo los parámetros predeterminados al omitir filtros" time="0.0028928">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET detections/summary usa solo los parámetros predeterminados al omitir filtros" time="0.0030113">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET users usa solo los parámetros predeterminados al omitir filtros" time="0.0020334">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET alerts requiere una sesión antes de consultar FastAPI" time="0.0018652">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET alerts/[id] requiere una sesión antes de consultar FastAPI" time="0.0015833">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET alerts/[id]/clip requiere una sesión antes de consultar FastAPI" time="0.0019738">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="POST auth/invitations requiere una sesión antes de consultar FastAPI" time="0.0010611">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET auth/me requiere una sesión antes de consultar FastAPI" time="0.000876">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET camera requiere una sesión antes de consultar FastAPI" time="0.0008091">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="POST camera requiere una sesión antes de consultar FastAPI" time="0.0007116">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PUT camera requiere una sesión antes de consultar FastAPI" time="0.0013753">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="DELETE camera requiere una sesión antes de consultar FastAPI" time="0.001941">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="POST camera/start requiere una sesión antes de consultar FastAPI" time="0.0011376">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET detections requiere una sesión antes de consultar FastAPI" time="0.0007423">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET detections/summary requiere una sesión antes de consultar FastAPI" time="0.0006638">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET inference requiere una sesión antes de consultar FastAPI" time="0.001561">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET monitoring requiere una sesión antes de consultar FastAPI" time="0.0012341">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET service-logs requiere una sesión antes de consultar FastAPI" time="0.0011189">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET users requiere una sesión antes de consultar FastAPI" time="0.0006691">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PATCH users/[id]/role requiere una sesión antes de consultar FastAPI" time="0.0005612">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PATCH users/[id]/status requiere una sesión antes de consultar FastAPI" time="0.0009472">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="publica únicamente la clave publicable" time="0.0010863">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET alerts conserva filtros y traduce fallos de FastAPI" time="0.0030206">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET alerts/[id] conserva filtros y traduce fallos de FastAPI" time="0.0021033">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET alerts/[id]/clip conserva filtros y traduce fallos de FastAPI" time="0.0023079">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET detections conserva filtros y traduce fallos de FastAPI" time="0.0033427">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET detections/summary conserva filtros y traduce fallos de FastAPI" time="0.0054544">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET service-logs conserva filtros y traduce fallos de FastAPI" time="0.0018066">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET users conserva filtros y traduce fallos de FastAPI" time="0.0018038">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET auth/me conserva filtros y traduce fallos de FastAPI" time="0.0024">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET auth/me convierte un error de transporte en 502" time="0.001152">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET users convierte un error de transporte en 502" time="0.0009525">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PATCH users/[id]/role convierte un error de transporte en 502" time="0.0011454">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PATCH users/[id]/status convierte un error de transporte en 502" time="0.0010421">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="POST auth/invitations convierte un error de transporte en 502" time="0.0011745">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="POST auth/invitations valida el cuerpo y conserva el rechazo del servicio" time="0.0036236">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PATCH users/[id]/role valida el cuerpo y conserva el rechazo del servicio" time="0.0018541">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PATCH users/[id]/status valida el cuerpo y conserva el rechazo del servicio" time="0.0051481">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="impide editar con un nombre vacío o una ruta incompatible antes de contactar con FastAPI" time="0.0064352">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="recibe una invitación de administrador y rechaza un nombre que solo tiene espacios" time="0.0022442">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET camera traduce fallos sin inventar un resultado exitoso" time="0.0024978">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PUT camera traduce fallos sin inventar un resultado exitoso" time="0.0016678">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="DELETE camera traduce fallos sin inventar un resultado exitoso" time="0.0010536">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="conserva la cámara cuando el análisis no se puede detener" time="0.0020005">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="propaga el conflicto del segundo intento de alta sin iniciar el análisis" time="0.0029806">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="devuelve indisponibilidad al intentar iniciar una cámara existente" time="0.0013303">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="conecta inventario, alta, edición, arranque y baja con sus contratos" time="0.0095493">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET monitoring distingue datos frescos de indisponibilidad" time="0.0042077">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET inference distingue datos frescos de indisponibilidad" time="0.0031944">
+        <testcase classname="tests/vitest/presentation/clerk-client.test.js" name="rechaza una clave mal formada antes de insertar scripts externos" time="0.0030141">
         </testcase>
     </testsuite>
-    <testsuite name="tests/vitest/presentation/input-validation.test.js" timestamp="2026-12-14T16:39:24.268Z" hostname="equipo-local" tests="6" failures="0" errors="0" skipped="0" time="0.0656123">
-        <testcase classname="tests/vitest/presentation/input-validation.test.js" name="rechaza inventarios y snapshots malformados y conserva el perfil autorizado" time="0.0053573">
+    <testsuite name="tests/vitest/presentation/dialog-and-icons.test.ts" timestamp="2026-12-14T23:10:01.622Z" hostname="equipo-local" tests="8" failures="0" errors="0" skipped="0" time="0.8106647">
+        <testcase classname="tests/vitest/presentation/dialog-and-icons.test.ts" name="representa la disponibilidad de evidencia {&quot;loading&quot;:true}" time="0.3809462">
         </testcase>
-        <testcase classname="tests/vitest/presentation/input-validation.test.js" name="preserva caracteres legítimos y asocia los errores con su campo" time="0.001766">
+        <testcase classname="tests/vitest/presentation/dialog-and-icons.test.ts" name="representa la disponibilidad de evidencia {&quot;clip&quot;:{&quot;status&quot;:&quot;recording&quot;}}" time="0.0465181">
         </testcase>
-        <testcase classname="tests/vitest/presentation/input-validation.test.js" name="limita el cuerpo incluso sin Content-Length y distingue objetos de listas" time="0.0460686">
+        <testcase classname="tests/vitest/presentation/dialog-and-icons.test.ts" name="representa la disponibilidad de evidencia {&quot;clip&quot;:{&quot;status&quot;:&quot;partial&quot;}}" time="0.052299">
         </testcase>
-        <testcase classname="tests/vitest/presentation/input-validation.test.js" name="acepta HTTPS normal y rechaza credenciales intercaladas en la URL" time="0.0005462">
+        <testcase classname="tests/vitest/presentation/dialog-and-icons.test.ts" name="representa la disponibilidad de evidencia {&quot;clip&quot;:{&quot;status&quot;:&quot;partial&quot;,&quot;url&quot;:&quot;/evidence.mp4&quot;}}" time="0.052621">
         </testcase>
-        <testcase classname="tests/vitest/presentation/input-validation.test.js" name="valida búsquedas y fechas y rechaza parámetros repetidos o no enteros" time="0.0077516">
+        <testcase classname="tests/vitest/presentation/dialog-and-icons.test.ts" name="representa la disponibilidad de evidencia {&quot;clip&quot;:{&quot;status&quot;:&quot;ready&quot;},&quot;error&quot;:&quot;503&quot;}" time="0.0394178">
         </testcase>
-        <testcase classname="tests/vitest/presentation/input-validation.test.js" name="mantiene identificadores opacos compatibles y limita URL de reproducción" time="0.0017172">
+        <testcase classname="tests/vitest/presentation/dialog-and-icons.test.ts" name="representa la disponibilidad de evidencia {&quot;clip&quot;:{&quot;status&quot;:&quot;ready&quot;,&quot;url&quot;:&quot;/evidence.mp4&quot;}}" time="0.0451526">
         </testcase>
-    </testsuite>
-    <testsuite name="tests/vitest/presentation/pages.test.ts" timestamp="2026-12-14T16:39:24.270Z" hostname="equipo-local" tests="37" failures="0" errors="0" skipped="0" time="5.3158702">
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="reintenta errores transitorios de perfil y permite recuperar la sesión manualmente" time="0.5976485">
+        <testcase classname="tests/vitest/presentation/dialog-and-icons.test.ts" name="muestra metadatos de interrupción y conserva el foco dentro del diálogo" time="0.1613881">
         </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="cierra la sesión cuando el perfil devuelve 401 y no carga datos del panel" time="0.0324321">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="informa el fallo de invitación, conserva el formulario y restaura el botón" time="0.1800737">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="mantiene oculto el formulario de usuarios si falla la consulta del perfil" time="0.0141592">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="recarga detecciones si la caché está caducada" time="0.2639382">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="recarga detecciones si la caché está corrupta" time="0.2102065">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="mantiene operativa la consulta cuando el navegador impide guardar la caché" time="0.1031282">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="cierra el formulario con Escape y devuelve el foco a la acción que lo abrió" time="0.1442429">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="previene registros duplicados e inseguros y conserva campos ante un fallo del servidor" time="0.1697873">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="registra la cámara aunque el análisis no arranque y permite reintentar" time="0.1666691">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="distingue carga, vacío y fallo de detecciones y transmite filtros" time="0.0900638">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="consulta alertas, abre evidencias y muestra un clip parcial" time="0.1264455">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="reutiliza la consulta de alertas al volver y permite ignorar la caché al actualizar" time="0.1563655">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="permite editar la misma transmisión y muestra el fallo de reinicio sin deshacer la edición" time="0.1132391">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="persiste el contraste reforzado y restaura la preferencia al montar de nuevo" time="0.3604722">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="pagina fuentes y permite ocultar y recuperar el reproductor de la cámara seleccionada" time="0.3076852">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="distingue el cierre de un incidente de un receptor conectado sin fotogramas" time="0.091147">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="permite filtrar alertas por cámara y clase, paginar y mostrar el fallo de la consulta" time="0.0933155">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="mantiene la cámara si el borrado falla y permite descartar el aviso" time="0.0834189">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="restablece tamaño de texto, espaciado y ayudas de lectura" time="0.5694183">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="respeta la cancelación del borrado y elimina la fuente tras confirmación y éxito" time="0.08804">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="resume incidencias por clase y hora y abre los eventos desde una alerta prioritaria" time="0.2676854">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="actualiza el estado de la cámara al sondear y se recupera después de una caída" time="0.0715748">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="mantiene el evento visible cuando la consulta del clip falla" time="0.0748952">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="pagina el historial técnico, mantiene sus métricas y vuelve al inicio al buscar por sesión" time="0.1216274">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="usa el total del servidor y vuelve a la página anterior conservando el resultado" time="0.1334596">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="filtra registros por nivel y cámara y recupera la lista tras un error" time="0.0677179">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="monta el ingreso por invitación y desmonta el widget al salir" time="0.055662">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="muestra un error de Clerk en el ingreso" time="0.009706">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="rechaza una invitación sin ticket antes de cargar el SDK" time="0.0097578">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="monta y limpia el alta cuando la URL contiene un ticket" time="0.0592205">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="impide que un operador vea el formulario o consulte el inventario de usuarios" time="0.0093091">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="envía la invitación del administrador y actualiza el inventario" time="0.0542153">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="mantiene el panel bloqueado si no existe configuración de acceso" time="0.0116366">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="permite cerrar la sesión desde el bloqueo de una cuenta rechazada" time="0.0102641">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="muestra las acciones de inventario permitidas al rol admin" time="0.2290714">
-        </testcase>
-        <testcase classname="tests/vitest/presentation/pages.test.ts" name="muestra las acciones de inventario permitidas al rol operator" time="0.165104">
+        <testcase classname="tests/vitest/presentation/dialog-and-icons.test.ts" name="mantiene distinguibles las seis secciones y oculta sus iconos decorativos a lectores de pantalla" time="0.0269815">
         </testcase>
     </testsuite>
-    <testsuite name="tests/vitest/presentation/server-contracts.test.js" timestamp="2026-12-14T16:39:24.277Z" hostname="equipo-local" tests="6" failures="0" errors="0" skipped="0" time="0.0567215">
-        <testcase classname="tests/vitest/presentation/server-contracts.test.js" name="aplica encabezados y controla caché según la ruta /api/auth/me" time="0.0378346">
+    <testsuite name="tests/vitest/presentation/endpoints.test.js" timestamp="2026-12-14T23:10:01.624Z" hostname="equipo-local" tests="57" failures="0" errors="0" skipped="0" time="0.2612732">
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="POST camera aplica su respuesta de validación frente a JSON mal formado" time="0.0999511">
         </testcase>
-        <testcase classname="tests/vitest/presentation/server-contracts.test.js" name="aplica encabezados y controla caché según la ruta /sign-in" time="0.0009912">
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PUT camera aplica su respuesta de validación frente a JSON mal formado" time="0.0032789">
         </testcase>
-        <testcase classname="tests/vitest/presentation/server-contracts.test.js" name="corta la consulta de perfil sin sesión antes de contactar al puerto HTTP" time="0.0040431">
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="POST camera/start aplica su respuesta de validación frente a JSON mal formado" time="0.0025657">
         </testcase>
-        <testcase classname="tests/vitest/presentation/server-contracts.test.js" name="integra el controlador con el adaptador HTTP para una respuesta 200" time="0.0073066">
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="POST auth/invitations aplica su respuesta de validación frente a JSON mal formado" time="0.0021978">
         </testcase>
-        <testcase classname="tests/vitest/presentation/server-contracts.test.js" name="integra el controlador con el adaptador HTTP para una respuesta 403" time="0.0023246">
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PATCH users/[id]/role aplica su respuesta de validación frente a JSON mal formado" time="0.0030641">
         </testcase>
-        <testcase classname="tests/vitest/presentation/server-contracts.test.js" name="integra el controlador con el adaptador HTTP para una respuesta 422" time="0.0022556">
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PATCH users/[id]/status aplica su respuesta de validación frente a JSON mal formado" time="0.0047551">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET alerts usa solo los parámetros predeterminados al omitir filtros" time="0.0053969">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET detections usa solo los parámetros predeterminados al omitir filtros" time="0.0028026">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET service-logs usa solo los parámetros predeterminados al omitir filtros" time="0.0035136">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET detections/summary usa solo los parámetros predeterminados al omitir filtros" time="0.0019791">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET users usa solo los parámetros predeterminados al omitir filtros" time="0.0017723">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET alerts requiere una sesión antes de consultar FastAPI" time="0.0023555">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET alerts/[id] requiere una sesión antes de consultar FastAPI" time="0.0013803">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET alerts/[id]/clip requiere una sesión antes de consultar FastAPI" time="0.0014057">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="POST auth/invitations requiere una sesión antes de consultar FastAPI" time="0.001363">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET auth/me requiere una sesión antes de consultar FastAPI" time="0.001238">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET camera requiere una sesión antes de consultar FastAPI" time="0.0012923">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="POST camera requiere una sesión antes de consultar FastAPI" time="0.0013471">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PUT camera requiere una sesión antes de consultar FastAPI" time="0.0016042">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="DELETE camera requiere una sesión antes de consultar FastAPI" time="0.0014444">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="POST camera/start requiere una sesión antes de consultar FastAPI" time="0.0011723">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET detections requiere una sesión antes de consultar FastAPI" time="0.0009705">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET detections/summary requiere una sesión antes de consultar FastAPI" time="0.0007958">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET inference requiere una sesión antes de consultar FastAPI" time="0.0010375">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET monitoring requiere una sesión antes de consultar FastAPI" time="0.0012303">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET service-logs requiere una sesión antes de consultar FastAPI" time="0.0013028">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET users requiere una sesión antes de consultar FastAPI" time="0.0021062">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PATCH users/[id]/role requiere una sesión antes de consultar FastAPI" time="0.0009098">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PATCH users/[id]/status requiere una sesión antes de consultar FastAPI" time="0.0015277">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="publica únicamente la clave publicable" time="0.0014733">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET alerts conserva filtros y traduce fallos de FastAPI" time="0.0047303">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET alerts/[id] conserva filtros y traduce fallos de FastAPI" time="0.0037087">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET alerts/[id]/clip conserva filtros y traduce fallos de FastAPI" time="0.0024757">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET detections conserva filtros y traduce fallos de FastAPI" time="0.0040092">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET detections/summary conserva filtros y traduce fallos de FastAPI" time="0.0051902">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET service-logs conserva filtros y traduce fallos de FastAPI" time="0.0026911">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET users conserva filtros y traduce fallos de FastAPI" time="0.0026359">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET auth/me conserva filtros y traduce fallos de FastAPI" time="0.0044887">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET auth/me convierte un error de transporte en 502" time="0.0017649">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET users convierte un error de transporte en 502" time="0.0011384">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PATCH users/[id]/role convierte un error de transporte en 502" time="0.0015045">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PATCH users/[id]/status convierte un error de transporte en 502" time="0.0029057">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="POST auth/invitations convierte un error de transporte en 502" time="0.001299">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="POST auth/invitations valida el cuerpo y conserva el rechazo del servicio" time="0.0038196">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PATCH users/[id]/role valida el cuerpo y conserva el rechazo del servicio" time="0.0030257">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PATCH users/[id]/status valida el cuerpo y conserva el rechazo del servicio" time="0.0035311">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="impide editar con un nombre vacío o una ruta incompatible antes de contactar con FastAPI" time="0.0028162">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="recibe una invitación de administrador y rechaza un nombre que solo tiene espacios" time="0.0017486">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET camera traduce fallos sin inventar un resultado exitoso" time="0.0028644">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="PUT camera traduce fallos sin inventar un resultado exitoso" time="0.0023594">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="DELETE camera traduce fallos sin inventar un resultado exitoso" time="0.0013186">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="conserva la cámara cuando el análisis no se puede detener" time="0.0020683">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="propaga el conflicto del segundo intento de alta sin iniciar el análisis" time="0.0039613">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="devuelve indisponibilidad al intentar iniciar una cámara existente" time="0.0015581">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="conecta inventario, alta, edición, arranque y baja con sus contratos" time="0.0171479">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET monitoring distingue datos frescos de indisponibilidad" time="0.0027002">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/endpoints.test.js" name="GET inference distingue datos frescos de indisponibilidad" time="0.0114442">
         </testcase>
     </testsuite>
-    <testsuite name="tests/vitest/presentation/source-status.test.js" timestamp="2026-12-14T16:39:24.279Z" hostname="equipo-local" tests="2" failures="0" errors="0" skipped="0" time="0.0072576">
-        <testcase classname="tests/vitest/presentation/source-status.test.js" name="estado de una fuente en presentación &gt; identifica una fuente en análisis con frames recientes" time="0.003753">
+    <testsuite name="tests/vitest/presentation/input-validation.test.js" timestamp="2026-12-14T23:10:01.643Z" hostname="equipo-local" tests="6" failures="0" errors="0" skipped="0" time="0.1160476">
+        <testcase classname="tests/vitest/presentation/input-validation.test.js" name="rechaza inventarios y snapshots malformados y conserva el perfil autorizado" time="0.009428">
         </testcase>
-        <testcase classname="tests/vitest/presentation/source-status.test.js" name="estado de una fuente en presentación &gt; no presenta señal cuando el estado está vencido" time="0.0007232">
+        <testcase classname="tests/vitest/presentation/input-validation.test.js" name="preserva caracteres legítimos y asocia los errores con su campo" time="0.0045257">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/input-validation.test.js" name="limita el cuerpo incluso sin Content-Length y distingue objetos de listas" time="0.0901885">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/input-validation.test.js" name="acepta HTTPS normal y rechaza credenciales intercaladas en la URL" time="0.0007143">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/input-validation.test.js" name="valida búsquedas y fechas y rechaza parámetros repetidos o no enteros" time="0.0056439">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/input-validation.test.js" name="mantiene identificadores opacos compatibles y limita URL de reproducción" time="0.0024485">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/vitest/presentation/pages.test.ts" timestamp="2026-12-14T23:10:01.645Z" hostname="equipo-local" tests="37" failures="0" errors="0" skipped="0" time="15.4806578">
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="reintenta errores transitorios de perfil y permite recuperar la sesión manualmente" time="0.7754544">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="cierra la sesión cuando el perfil devuelve 401 y no carga datos del panel" time="0.0354428">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="informa el fallo de invitación, conserva el formulario y restaura el botón" time="0.2555245">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="mantiene oculto el formulario de usuarios si falla la consulta del perfil" time="0.0307789">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="recarga detecciones si la caché está caducada" time="0.486266">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="recarga detecciones si la caché está corrupta" time="0.4110748">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="mantiene operativa la consulta cuando el navegador impide guardar la caché" time="0.2178083">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="cierra el formulario con Escape y devuelve el foco a la acción que lo abrió" time="0.3113857">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="previene registros duplicados e inseguros y conserva campos ante un fallo del servidor" time="0.3794957">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="registra la cámara aunque el análisis no arranque y permite reintentar" time="0.37577">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="distingue carga, vacío y fallo de detecciones y transmite filtros" time="0.2439588">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="consulta alertas, abre evidencias y muestra un clip parcial" time="0.3008682">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="reutiliza la consulta de alertas al volver y permite ignorar la caché al actualizar" time="0.3819791">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="permite editar la misma transmisión y muestra el fallo de reinicio sin deshacer la edición" time="0.3341071">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="persiste el contraste reforzado y restaura la preferencia al montar de nuevo" time="1.2990799">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="pagina fuentes y permite ocultar y recuperar el reproductor de la cámara seleccionada" time="0.8833276">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="distingue el cierre de un incidente de un receptor conectado sin fotogramas" time="0.3483107">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="permite filtrar alertas por cámara y clase, paginar y mostrar el fallo de la consulta" time="0.3958664">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="mantiene la cámara si el borrado falla y permite descartar el aviso" time="0.3090638">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="restablece tamaño de texto, espaciado y ayudas de lectura" time="2.7529444">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="respeta la cancelación del borrado y elimina la fuente tras confirmación y éxito" time="0.3321532">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="resume incidencias por clase y hora y abre los eventos desde una alerta prioritaria" time="1.1087069">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="actualiza el estado de la cámara al sondear y se recupera después de una caída" time="0.2050612">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="mantiene el evento visible cuando la consulta del clip falla" time="0.2814985">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="pagina el historial técnico, mantiene sus métricas y vuelve al inicio al buscar por sesión" time="0.4445165">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="usa el total del servidor y vuelve a la página anterior conservando el resultado" time="0.5021711">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="filtra registros por nivel y cámara y recupera la lista tras un error" time="0.2580167">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="monta el ingreso por invitación y desmonta el widget al salir" time="0.0671901">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="muestra un error de Clerk en el ingreso" time="0.0185531">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="rechaza una invitación sin ticket antes de cargar el SDK" time="0.0228826">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="monta y limpia el alta cuando la URL contiene un ticket" time="0.0674022">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="impide que un operador vea el formulario o consulte el inventario de usuarios" time="0.0190248">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="envía la invitación del administrador y actualiza el inventario" time="0.1375267">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="mantiene el panel bloqueado si no existe configuración de acceso" time="0.0412283">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="permite cerrar la sesión desde el bloqueo de una cuenta rechazada" time="0.0192074">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="muestra las acciones de inventario permitidas al rol admin" time="0.7061159">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/pages.test.ts" name="muestra las acciones de inventario permitidas al rol operator" time="0.7157082">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/vitest/presentation/server-contracts.test.js" timestamp="2026-12-14T23:10:01.657Z" hostname="equipo-local" tests="6" failures="0" errors="0" skipped="0" time="0.1026314">
+        <testcase classname="tests/vitest/presentation/server-contracts.test.js" name="aplica encabezados y controla caché según la ruta /api/auth/me" time="0.0669616">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/server-contracts.test.js" name="aplica encabezados y controla caché según la ruta /sign-in" time="0.0028133">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/server-contracts.test.js" name="corta la consulta de perfil sin sesión antes de contactar al puerto HTTP" time="0.006399">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/server-contracts.test.js" name="integra el controlador con el adaptador HTTP para una respuesta 200" time="0.0133306">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/server-contracts.test.js" name="integra el controlador con el adaptador HTTP para una respuesta 403" time="0.006551">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/server-contracts.test.js" name="integra el controlador con el adaptador HTTP para una respuesta 422" time="0.0031349">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/vitest/presentation/source-status-labels.test.js" timestamp="2026-12-14T23:10:01.659Z" hostname="equipo-local" tests="2" failures="0" errors="0" skipped="0" time="0.0087811">
+        <testcase classname="tests/vitest/presentation/source-status-labels.test.js" name="el sondeo de monitoreo se ejecuta cada tres segundos" time="0.0040877">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/source-status-labels.test.js" name="distingue fuente activa, sin señal, estados de worker y datos vencidos" time="0.0008619">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/vitest/presentation/source-status.test.js" timestamp="2026-12-14T23:10:01.661Z" hostname="equipo-local" tests="2" failures="0" errors="0" skipped="0" time="0.0097278">
+        <testcase classname="tests/vitest/presentation/source-status.test.js" name="estado de una fuente en presentación &gt; identifica una fuente en análisis con frames recientes" time="0.0059825">
+        </testcase>
+        <testcase classname="tests/vitest/presentation/source-status.test.js" name="estado de una fuente en presentación &gt; no presenta señal cuando el estado está vencido" time="0.0007295">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/vitest/infrastructure/camera-adapters.test.js" timestamp="2026-12-14T23:10:01.662Z" hostname="equipo-local" tests="3" failures="0" errors="0" skipped="0" time="0.136998">
+        <testcase classname="tests/vitest/infrastructure/camera-adapters.test.js" name="normaliza el inventario remoto y aplica la política de cámaras deshabilitadas" time="0.0125049">
+        </testcase>
+        <testcase classname="tests/vitest/infrastructure/camera-adapters.test.js" name="adapta altas, cambios y bajas al contrato FastAPI y propaga fallos" time="0.0093514">
+        </testcase>
+        <testcase classname="tests/vitest/infrastructure/camera-adapters.test.js" name="migra el inventario legado, persiste cambios y conserva el error de un archivo corrupto" time="0.1113397">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/vitest/infrastructure/fastapi-http.test.js" timestamp="2026-12-14T23:10:01.663Z" hostname="equipo-local" tests="6" failures="0" errors="0" skipped="0" time="0.1033549">
+        <testcase classname="tests/vitest/infrastructure/fastapi-http.test.js" name="usa la clave de servicio cuando el consumidor interno carece de autorización" time="0.0761667">
+        </testcase>
+        <testcase classname="tests/vitest/infrastructure/fastapi-http.test.js" name="conserva el código HTTP si el servicio entrega una página de error no JSON" time="0.0063242">
+        </testcase>
+        <testcase classname="tests/vitest/infrastructure/fastapi-http.test.js" name="preserva cuerpo, cabeceras de paginación y autenticación de la solicitud" time="0.0101216">
+        </testcase>
+        <testcase classname="tests/vitest/infrastructure/fastapi-http.test.js" name="aplica la política de reintento ante timeout (true)" time="0.0017385">
+        </testcase>
+        <testcase classname="tests/vitest/infrastructure/fastapi-http.test.js" name="aplica la política de reintento ante timeout (false)" time="0.0011313">
+        </testcase>
+        <testcase classname="tests/vitest/infrastructure/fastapi-http.test.js" name="mantiene las credenciales de los servicios aisladas entre solicitudes concurrentes" time="0.0037882">
         </testcase>
     </testsuite>
 </testsuites>
