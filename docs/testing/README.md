@@ -8,7 +8,7 @@ Equipo: Windows 11, Python 3.14, Node 24, PostgreSQL 18 local y temporal. Ningun
 | Tipo | ¿Aplica? | Justificación | Dónde está el código | Log |
 | --- | --- | --- | --- | --- |
 | Funcionales (casos de uso) | Sí | El panel y la API tienen flujos que un operador usa | `funcionales/Casos_de_prueba_SentriX.xlsx` (plantilla del curso) | Resultados dentro de la plantilla |
-| Unitarias | Sí | Reglas de alertas, permisos, roles y servicios del panel | `backend/tests/unit`, `tests/unit`, `tests/vitest` | `logs/backend-unit.log`, `logs/frontend-unit.log` |
+| Unitarias | Sí | Reglas de alertas, permisos, roles y servicios del panel | `backend/tests/unit`, `tests/vitest` | `logs/backend-unit.log`, `logs/frontend-vitest.log` |
 | Caja negra | Sí | Contratos HTTP, validación y seguridad vistos desde fuera | `backend/tests/black-box`, `tests/black-box`, `qa/` | `logs/backend-black-box.log`, `logs/frontend-black-box.log`, `logs/qa-selenium-public.log` |
 | Caja blanca | Sí | Cobertura de sentencias y ramas sobre el código | pytest-cov y cobertura V8 de Vitest | `logs/backend-pytest.log`, `logs/frontend-vitest.log` |
 | Integración | Sí | PostgreSQL, streaming, clips, autenticación e inferencia remota | `backend/tests/integration`, `tests/integration` | `logs/backend-integration.log`, `logs/frontend-integration.log` |
@@ -79,7 +79,7 @@ No se usan cuadernos de Colab: todo se ejecuta con los comandos anteriores.
 
 ## Ajustes hechos el 14-12 para que las pruebas corran en un clon limpio
 
-1. `package.json` declara Vitest, jsdom y Testing Library; `test:unit` usa Vitest.
+1. `package.json` declara Vitest, jsdom y Testing Library; `test:unit` corre toda la suite de `tests/vitest`.
 2. `vitest.config.ts` y el servidor de pruebas de caja negra definen valores ficticios de entorno.
 3. `backend/requirements-test.txt` agrega OpenCV y ONNX Runtime (CPU).
 4. `qa/pytest.ini` desactiva un complemento de Allure duplicado.
