@@ -1,0 +1,130 @@
+{
+  "nombre": "E8",
+  "segundos": 185.0,
+  "vms": {
+    "sx-w1": "VM running",
+    "sx-w2": "VM deallocated",
+    "sx-w3": "VM running"
+  },
+  "camaras": {
+    "camara3": {
+      "worker": "sx-w3",
+      "bloques": 348,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 100.3
+    },
+    "camara7": {
+      "worker": "sx-w1",
+      "bloques": 347,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 100.0
+    },
+    "camara8": {
+      "worker": "sx-w1",
+      "bloques": 348,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 100.3
+    },
+    "camara1": {
+      "worker": "sx-w3",
+      "bloques": 346,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 99.7
+    },
+    "camara2": {
+      "worker": "sx-w3",
+      "bloques": 345,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 99.4
+    },
+    "camara4": {
+      "worker": "sx-w3",
+      "bloques": 347,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 100.0
+    },
+    "camara5": {
+      "worker": "sx-w3",
+      "bloques": 348,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 100.3
+    },
+    "camara6": {
+      "worker": "sx-w3",
+      "bloques": 345,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 99.4
+    }
+  },
+  "nodos": {
+    "w1": {
+      "cpu_media": 0.165,
+      "cpu_max": 0.198,
+      "ram_max_mb": 633,
+      "enviado_mb": 532.0,
+      "muestras": 14
+    },
+    "w3": {
+      "cpu_media": 0.487,
+      "cpu_max": 0.608,
+      "ram_max_mb": 651,
+      "enviado_mb": 1620.0,
+      "muestras": 14
+    }
+  },
+  "reparto": {
+    "sx-w1": 2,
+    "sx-w3": 6
+  },
+  "total": {
+    "camaras": 8,
+    "bloques": 2774,
+    "esperados": 2776,
+    "pct": 99.9,
+    "descartados": 0,
+    "errores": 0
+  },
+  "latencia_ms": {
+    "n": 719,
+    "inf_p50": 997.7,
+    "inf_p95": 1292.5,
+    "proc_p50": 1040.5,
+    "proc_p95": 1360.6
+  },
+  "gpu": {
+    "uso_medio": 32.5,
+    "vram_max_mib": 6984
+  },
+  "eventos": {
+    "alert_closed/INFO": 21,
+    "alert_opened/INFO": 21
+  },
+  "alertas": [
+    [
+      "active",
+      "",
+      "8"
+    ],
+    [
+      "closed",
+      "",
+      "13"
+    ]
+  ]
+}

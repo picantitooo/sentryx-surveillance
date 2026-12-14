@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sentryx-surveillance.vercel.app/"><strong>Ver aplicación desplegada</strong></a>
+  <a href="https://www.sentrixsurveillance.tech"><strong>Ver aplicación desplegada</strong></a> · <a href="https://api.sentrixsurveillance.tech/docs">API (Swagger)</a> · <a href="docs/testing/README.md">Pruebas</a>
 </p>
 
 > SentriX es un prototipo académico. Sus resultados deben ser revisados por una persona y no deben utilizarse como único fundamento para tomar decisiones policiales, legales, laborales o de seguridad.
@@ -166,7 +166,7 @@ Las respuestas exactas y la persistencia en Neon son responsabilidad del backend
 4. Comprueba que la API de inferencia sea accesible desde Vercel.
 5. Verifica que las URLs de reproducción sean accesibles por HTTPS desde el navegador para evitar bloqueos por contenido mixto.
 
-Despliegue actual: [sentryx-surveillance.vercel.app](https://sentryx-surveillance.vercel.app/)
+Despliegue actual: [www.sentrixsurveillance.tech](https://www.sentrixsurveillance.tech) (panel en Vercel) y [api.sentrixsurveillance.tech](https://api.sentrixsurveillance.tech/health) (API en Render).
 
 ## Seguridad y limitaciones
 

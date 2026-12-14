@@ -1,0 +1,8 @@
+14:16:58 Esquema temporal exp_20261030141657_f2-c6x3 creado
+14:17:26 Procesos listos en 12.9 s
+14:17:48 6 cámaras recibiendo en 12.5 s: {'cam01': 'w2', 'cam02': 'w1', 'cam03': 'w3', 'cam04': 'w2', 'cam05': 'w1', 'cam06': 'w3'}
+14:18:11 Midiendo 180 s
+14:19:44 Worker w1 terminado de golpe; tenía ['cam02', 'cam05']
+14:20:15 Cámaras reasignadas en 31.3 s
+14:21:11 Medición terminada; apagando
+14:21:25 Esquema exp_20261030141657_f2-c6x3 borrado

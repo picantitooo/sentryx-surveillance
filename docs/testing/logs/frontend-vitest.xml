@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="26" failures="0" errors="0" time="0.0291054">
+    <testsuite name="tests/unit/application/camera-service.test.js" timestamp="2026-12-14T15:11:29.123Z" hostname="equipo-local" tests="7" failures="0" errors="0" skipped="0" time="0.0075695">
+        <testcase classname="tests/unit/application/camera-service.test.js" name="persiste en el repositorio y usa el ID de la cámara registrada" time="0.0027733">
+        </testcase>
+        <testcase classname="tests/unit/application/camera-service.test.js" name="mantiene la cámara registrada por el backend aunque inferencia no esté disponible" time="0.0004842">
+        </testcase>
+        <testcase classname="tests/unit/application/camera-service.test.js" name="recalcula source_id una vez cuando otra sesión registra la cámara primero" time="0.0007649">
+        </testcase>
+        <testcase classname="tests/unit/application/camera-service.test.js" name="start informa cuando la cámara no existe" time="0.0010268">
+        </testcase>
+        <testcase classname="tests/unit/application/camera-service.test.js" name="actualiza nombre y fuente a través del registro remoto" time="0.0004891">
+        </testcase>
+        <testcase classname="tests/unit/application/camera-service.test.js" name="detiene y reinicia una cámara activa al editarla" time="0.0002951">
+        </testcase>
+        <testcase classname="tests/unit/application/camera-service.test.js" name="remove no llama al backend cuando la cámara no existe" time="0.0002281">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/application/monitoring-service.test.js" timestamp="2026-12-14T15:11:29.129Z" hostname="equipo-local" tests="4" failures="0" errors="0" skipped="0" time="0.0046275">
+        <testcase classname="tests/unit/application/monitoring-service.test.js" name="devuelve estado saludable cuando todavía no existen cámaras" time="0.0020614">
+        </testcase>
+        <testcase classname="tests/unit/application/monitoring-service.test.js" name="filtra detecciones anteriores al registro de la cámara" time="0.0004644">
+        </testcase>
+        <testcase classname="tests/unit/application/monitoring-service.test.js" name="informa indisponibilidad cuando falla health" time="0.000535">
+        </testcase>
+        <testcase classname="tests/unit/application/monitoring-service.test.js" name="consulta salud, alertas y todas las fuentes una vez por ciclo" time="0.0004458">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/application/pagination-services.test.js" timestamp="2026-12-14T15:11:29.130Z" hostname="equipo-local" tests="8" failures="0" errors="0" skipped="0" time="0.0062121">
+        <testcase classname="tests/unit/application/pagination-services.test.js" name="alertas normaliza límites y filtros antes de consultar la API" time="0.0016845">
+        </testcase>
+        <testcase classname="tests/unit/application/pagination-services.test.js" name="alertas transmite clase al backend junto a cámara y estado" time="0.0003246">
+        </testcase>
+        <testcase classname="tests/unit/application/pagination-services.test.js" name="detecciones evita NaN y trunca valores decimales" time="0.0004482">
+        </testcase>
+        <testcase classname="tests/unit/application/pagination-services.test.js" name="detecciones transmite filtros y conserva paginación en el backend" time="0.000441">
+        </testcase>
+        <testcase classname="tests/unit/application/pagination-services.test.js" name="detecciones usa el total enviado en la cabecera sin cambiar la lista" time="0.0012317">
+        </testcase>
+        <testcase classname="tests/unit/application/pagination-services.test.js" name="resumen diario solicita el endpoint de agregados" time="0.0003101">
+        </testcase>
+        <testcase classname="tests/unit/application/pagination-services.test.js" name="detecciones descarta fechas inválidas y respeta el total del formato legado" time="0.0002575">
+        </testcase>
+        <testcase classname="tests/unit/application/pagination-services.test.js" name="detecciones admite objetos sin filas y usa la cabecera cuando falta el total del cuerpo" time="0.0002452">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/application/service-log-service.test.js" timestamp="2026-12-14T15:11:29.132Z" hostname="equipo-local" tests="2" failures="0" errors="0" skipped="0" time="0.003682">
+        <testcase classname="tests/unit/application/service-log-service.test.js" name="construye filtros y normaliza una respuesta con items" time="0.0021206">
+        </testcase>
+        <testcase classname="tests/unit/application/service-log-service.test.js" name="acepta una lista directa de logs" time="0.0003204">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/domain/camera.test.js" timestamp="2026-12-14T15:11:29.133Z" hostname="equipo-local" tests="3" failures="0" errors="0" skipped="0" time="0.0034553">
+        <testcase classname="tests/unit/domain/camera.test.js" name="obtiene el número desde identificadores camera y camara" time="0.0016632">
+        </testcase>
+        <testcase classname="tests/unit/domain/camera.test.js" name="selecciona el primer número disponible" time="0.0003211">
+        </testcase>
+        <testcase classname="tests/unit/domain/camera.test.js" name="permite reutilizar el número de una cámara deshabilitada" time="0.0002353">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/unit/presentation/source-status.test.js" timestamp="2026-12-14T15:11:29.134Z" hostname="equipo-local" tests="2" failures="0" errors="0" skipped="0" time="0.003559">
+        <testcase classname="tests/unit/presentation/source-status.test.js" name="el sondeo de monitoreo se ejecuta cada tres segundos" time="0.001852">
+        </testcase>
+        <testcase classname="tests/unit/presentation/source-status.test.js" name="distingue fuente activa, sin señal, estados de worker y datos vencidos" time="0.0005294">
+        </testcase>
+    </testsuite>
+</testsuites>

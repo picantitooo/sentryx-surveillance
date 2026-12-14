@@ -1,0 +1,16 @@
+
+> centinela-camaras@0.0.1 test:integration
+> node --env-file=.env --test --test-concurrency=1 tests/integration/**/*.test.js
+
+✔ camera01 entrega la página real de reproducción (387.6029ms)
+✔ camera03 entrega la página real de reproducción (337.9176ms)
+✔ FastAPI real responde correctamente en /health (40.8616ms)
+✔ FastAPI permite consultar detecciones sin modificar datos (42.5882ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1093.6944

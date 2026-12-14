@@ -1,0 +1,39 @@
+wall,process,source_id,event_type,level,message
+1793388506.91,w2,cam02,source_assigned,INFO,Cámara asignada al worker w2
+1793388509.089,w2,cam02,source_connected,INFO,Stream RTSP recibido
+1793388514.01,w2,cam02,alert_opened,INFO,Evento confirmado
+1793388516.594,w2,cam05,source_assigned,INFO,Cámara asignada al worker w2
+1793388518.382,w2,cam05,source_connected,INFO,Stream RTSP recibido
+1793388525.881,w2,cam05,alert_opened,INFO,Evento confirmado
+1793388536.419,w2,cam05,alert_closed,INFO,Regreso a Normal confirmado
+1793388566.2,w2,cam05,alert_opened,INFO,Evento confirmado
+1793388600.292,w2,cam05,alert_closed,INFO,Regreso a Normal confirmado
+1793388605.813,w2,cam02,alert_closed,INFO,Regreso a Normal confirmado
+1793388611.667,w2,cam05,inference_error,ERROR,No se pudo procesar la ventana
+1793388612.999,w2,cam02,inference_error,ERROR,No se pudo procesar la ventana
+1793388614.696,w2,cam05,inference_error,ERROR,No se pudo procesar la ventana
+1793388615.965,w2,cam02,inference_error,ERROR,No se pudo procesar la ventana
+1793388617.664,w2,cam05,inference_error,ERROR,No se pudo procesar la ventana
+1793388618.928,w2,cam02,inference_error,ERROR,No se pudo procesar la ventana
+1793388620.603,w2,cam05,inference_error,ERROR,No se pudo procesar la ventana
+1793388621.875,w2,cam02,inference_error,ERROR,No se pudo procesar la ventana
+1793388623.54,w2,cam05,inference_error,ERROR,No se pudo procesar la ventana
+1793388624.815,w2,cam02,inference_error,ERROR,No se pudo procesar la ventana
+1793388626.467,w2,cam05,inference_error,ERROR,No se pudo procesar la ventana
+1793388627.735,w2,cam02,inference_error,ERROR,No se pudo procesar la ventana
+1793388629.403,w2,cam05,inference_error,ERROR,No se pudo procesar la ventana
+1793388630.675,w2,cam02,inference_error,ERROR,No se pudo procesar la ventana
+1793388634.252,w2,cam02,alert_opened,INFO,Evento confirmado
+1793388638.01,w2,cam05,alert_opened,INFO,Evento confirmado
+1793388641.459,w2,cam02,alert_closed,INFO,Regreso a Normal confirmado
+1793388663.65,w2,cam02,alert_opened,INFO,Evento confirmado
+1793388664.566,w2,cam05,alert_closed,INFO,Regreso a Normal confirmado
+1793388685.799,w2,cam05,alert_opened,INFO,Evento confirmado
+1793388686.958,w2,cam02,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793388687.499,w2,cam05,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793388689.342,w2,cam02,alert_opened,INFO,Evento confirmado
+1793388689.925,w2,cam05,alert_opened,INFO,Evento confirmado
+1793388724.072,w2,cam05,alert_closed,INFO,Regreso a Normal confirmado
+1793388736.316,w2,cam02,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793388736.664,w2,cam02,source_disconnected,INFO,Fuente cerrada
+1793388737.62,w2,cam05,source_disconnected,INFO,Fuente cerrada

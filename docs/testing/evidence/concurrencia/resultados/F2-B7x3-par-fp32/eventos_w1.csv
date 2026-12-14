@@ -1,0 +1,38 @@
+wall,process,source_id,event_type,level,message
+1793491791.371,w1,cam01,source_assigned,INFO,Cámara asignada al worker w1
+1793491793.964,w1,cam01,source_connected,INFO,Stream RTSP recibido
+1793491800.541,w1,cam04,source_assigned,INFO,Cámara asignada al worker w1
+1793491800.969,w1,cam01,alert_opened,INFO,Evento confirmado
+1793491802.892,w1,cam04,source_connected,INFO,Stream RTSP recibido
+1793491806.8,w1,cam07,source_assigned,INFO,Cámara asignada al worker w1
+1793491809.13,w1,cam07,source_connected,INFO,Stream RTSP recibido
+1793491825.052,w1,cam07,alert_opened,INFO,Evento confirmado
+1793491836.059,w1,cam04,alert_opened,INFO,Evento confirmado
+1793491840.015,w1,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793491850.834,w1,cam07,alert_opened,INFO,Evento confirmado
+1793491858.644,w1,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793491870.136,w1,cam07,alert_opened,INFO,Evento confirmado
+1793491871.373,w1,cam04,alert_closed,INFO,Regreso a Normal confirmado
+1793491884.487,w1,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793491886.494,w1,cam01,alert_closed,INFO,Regreso a Normal confirmado
+1793491890.635,w1,cam01,alert_opened,INFO,Evento confirmado
+1793491895.708,w1,cam07,alert_opened,INFO,Evento confirmado
+1793491901.827,w1,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793491910.153,w1,cam04,alert_opened,INFO,Evento confirmado
+1793491914.448,w1,cam07,alert_opened,INFO,Evento confirmado
+1793491930.641,w1,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793491934.592,w1,cam04,alert_closed,INFO,Regreso a Normal confirmado
+1793491939.9,w1,cam07,alert_opened,INFO,Evento confirmado
+1793491953.256,w1,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793491959.247,w1,cam07,alert_opened,INFO,Evento confirmado
+1793491976.704,w1,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793491978.624,w1,cam04,alert_opened,INFO,Evento confirmado
+1793491984.887,w1,cam07,alert_opened,INFO,Evento confirmado
+1793491993.885,w1,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793492000.5,w1,cam04,alert_closed,INFO,Regreso a Normal confirmado
+1793492004.42,w1,cam07,alert_opened,INFO,Evento confirmado
+1793492020.989,w1,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793492025.472,w1,cam01,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793492025.813,w1,cam01,source_disconnected,INFO,Fuente cerrada
+1793492026.738,w1,cam04,source_disconnected,INFO,Fuente cerrada
+1793492027.669,w1,cam07,source_disconnected,INFO,Fuente cerrada

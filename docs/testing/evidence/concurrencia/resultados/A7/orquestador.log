@@ -1,0 +1,6 @@
+11:51:11 Esquema temporal exp_20261030115110_a7 creado
+11:51:34 Procesos listos en 8.5 s
+11:51:44 7 cámaras recibiendo en 3.8 s: {'cam01': None, 'cam02': None, 'cam03': None, 'cam04': None, 'cam05': None, 'cam06': None, 'cam07': None}
+11:52:08 Midiendo 180 s
+11:55:08 Medición terminada; apagando
+11:55:20 Esquema exp_20261030115110_a7 borrado

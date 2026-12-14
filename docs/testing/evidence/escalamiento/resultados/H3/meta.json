@@ -1,0 +1,34 @@
+{
+  "name": "H3",
+  "nodes": 3,
+  "cameras": 12,
+  "capacity": 4,
+  "paths": [
+    "camera03"
+  ],
+  "duration": 240,
+  "warmup": 20,
+  "memory": "4g",
+  "cpus": 0,
+  "schema": "exp_20261108212223_h3",
+  "backend": "prueba_inferencia",
+  "phases": [
+    {
+      "label": "3 nodos",
+      "start": 1794191042.50341,
+      "end": 1794191282.5036292,
+      "active": [
+        "w1",
+        "w2",
+        "w3"
+      ],
+      "expected_cameras": 12
+    }
+  ],
+  "events": [],
+  "clock_offset": {
+    "w1": 1.243,
+    "w2": 1.382,
+    "w3": 1.382
+  }
+}

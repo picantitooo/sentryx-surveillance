@@ -1,0 +1,50 @@
+{
+  "name": "H3-caida",
+  "nodes": 3,
+  "cameras": 12,
+  "capacity": 6,
+  "paths": [
+    "camera03"
+  ],
+  "duration": 240,
+  "warmup": 20,
+  "memory": "4g",
+  "cpus": 0,
+  "schema": "exp_20261108212911_h3_caida",
+  "backend": "prueba_inferencia",
+  "phases": [
+    {
+      "label": "3 nodos",
+      "start": 1794191449.3923664,
+      "end": 1794191569.3927367,
+      "active": [
+        "w1",
+        "w2",
+        "w3"
+      ],
+      "expected_cameras": 12
+    },
+    {
+      "label": "tras caída de w3",
+      "start": 1794191569.3927448,
+      "end": 1794191689.3926368,
+      "active": [
+        "w1",
+        "w2"
+      ],
+      "expected_cameras": 12
+    }
+  ],
+  "events": [
+    {
+      "kind": "kill",
+      "node": "w3",
+      "wall": 1794191569.3927448
+    }
+  ],
+  "clock_offset": {
+    "w1": 1.214,
+    "w2": 1.378,
+    "w3": 1.375
+  }
+}

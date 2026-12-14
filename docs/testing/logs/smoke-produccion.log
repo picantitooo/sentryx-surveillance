@@ -1,0 +1,18 @@
+
+> centinela-camaras@0.0.1 test:smoke
+> node tests/smoke/smoke.mjs
+
+Prueba de humo · 2026-12-14T15:14:41.838Z
+API:   https://api.sentrixsurveillance.tech
+Panel: https://www.sentrixsurveillance.tech
+
+PASA  SM-01 API viva · esperado 200, obtenido 200 · 42463 ms
+PASA  SM-02 Documentación Swagger · esperado 200, obtenido 200 · 190 ms
+PASA  SM-03 Contrato OpenAPI · esperado 200, obtenido 200 · 361 ms
+PASA  SM-04 Alertas sin credencial · esperado 401, obtenido 401 · 148 ms
+PASA  SM-05 Cámaras sin credencial · esperado 401, obtenido 401 · 154 ms
+PASA  SM-06 Panel disponible · esperado 200, obtenido 200 · 375 ms
+PASA  SM-07 Pantalla de ingreso · esperado 200, obtenido 200 · 445 ms
+PASA  SM-08 Panel no expone cámaras sin sesión · esperado 401, obtenido 401 · 142 ms
+
+8/8 comprobaciones pasan

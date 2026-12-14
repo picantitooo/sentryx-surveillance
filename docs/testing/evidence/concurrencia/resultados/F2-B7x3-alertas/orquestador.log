@@ -1,0 +1,6 @@
+19:35:20 Esquema temporal exp_20261031193519_f2-b7x3-alertas creado
+19:35:48 Procesos listos en 13.0 s
+19:36:14 7 cámaras recibiendo en 13.9 s: {'cam01': 'w3', 'cam02': 'w1', 'cam03': 'w2', 'cam04': 'w1', 'cam05': 'w3', 'cam06': 'w2', 'cam07': 'w1'}
+19:36:37 Midiendo 180 s
+19:39:37 Medición terminada; apagando
+19:39:52 Esquema exp_20261031193519_f2-b7x3-alertas borrado

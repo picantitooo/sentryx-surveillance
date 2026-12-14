@@ -1,0 +1,6 @@
+19:09:19 Esquema temporal exp_20261031190918_f2-b7x3-par-fp32 creado
+19:09:47 Procesos listos en 12.9 s
+19:10:13 7 cámaras recibiendo en 13.8 s: {'cam01': 'w1', 'cam02': 'w3', 'cam03': 'w2', 'cam04': 'w1', 'cam05': 'w3', 'cam06': 'w2', 'cam07': 'w1'}
+19:10:35 Midiendo 180 s
+19:13:36 Medición terminada; apagando
+19:13:50 Esquema exp_20261031190918_f2-b7x3-par-fp32 borrado

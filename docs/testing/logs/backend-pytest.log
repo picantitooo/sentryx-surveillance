@@ -1,0 +1,389 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.5, pytest-9.2.0, pluggy-1.7.0 -- <usuario>\AppData\Local\Temp\claude\s\083538956995\scratchpad\bvenv\Scripts\python.exe
+rootdir: <repo>\backend
+configfile: pytest.ini
+plugins: anyio-4.16.0, cov-7.1.0
+collecting ... collected 299 items
+
+tests/black-box/presentation/api/test_api_role.py::test_api_role_reports_distributed_mode_and_does_not_infer PASSED [  0%]
+tests/black-box/presentation/api/test_api_role.py::test_api_role_delegates_sources_to_workers PASSED [  0%]
+tests/black-box/presentation/api/test_api_role.py::test_unknown_role_is_rejected PASSED [  1%]
+tests/black-box/presentation/api/test_auth.py::test_every_route_requires_a_session_except_the_public_ones PASSED [  1%]
+tests/black-box/presentation/api/test_auth.py::test_invalid_tokens_are_401[vencido] PASSED [  1%]
+tests/black-box/presentation/api/test_auth.py::test_invalid_tokens_are_401[azp] PASSED [  2%]
+tests/black-box/presentation/api/test_auth.py::test_invalid_tokens_are_401[basura] PASSED [  2%]
+tests/black-box/presentation/api/test_auth.py::test_me_returns_the_contract_fields PASSED [  2%]
+tests/black-box/presentation/api/test_auth.py::test_both_roles_register_edit_and_monitor[as_operator] PASSED [  3%]
+tests/black-box/presentation/api/test_auth.py::test_both_roles_register_edit_and_monitor[as_admin] PASSED [  3%]
+tests/black-box/presentation/api/test_auth.py::test_operator_cannot_do_admin_actions PASSED [  3%]
+tests/black-box/presentation/api/test_auth.py::test_operator_cannot_toggle_a_camera_by_editing_it PASSED [  4%]
+tests/black-box/presentation/api/test_auth.py::test_admin_can_do_everything PASSED [  4%]
+tests/black-box/presentation/api/test_auth.py::test_deactivating_blocks_a_token_that_is_still_valid PASSED [  4%]
+tests/black-box/presentation/api/test_auth.py::test_role_change_applies_to_the_next_request PASSED [  5%]
+tests/black-box/presentation/api/test_auth.py::test_error_codes PASSED   [  5%]
+tests/black-box/presentation/api/test_auth.py::test_unavailable_services_are_503 PASSED [  5%]
+tests/black-box/presentation/api/test_auth.py::test_webhook_needs_a_valid_signature_not_a_session PASSED [  6%]
+tests/black-box/presentation/api/test_auth.py::test_repeated_webhook_does_not_duplicate_and_invited_user_can_enter PASSED [  6%]
+tests/black-box/presentation/api/test_auth.py::test_webhook_cannot_change_role_or_reactivate PASSED [  6%]
+tests/black-box/presentation/api/test_auth.py::test_user_deleted_blocks_access_and_keeps_the_profile PASSED [  7%]
+tests/black-box/presentation/api/test_auth.py::test_no_secrets_in_audit_responses_or_logs PASSED [  7%]
+tests/black-box/presentation/api/test_auth.py::test_migration_defines_no_password_or_token_column PASSED [  7%]
+tests/black-box/presentation/api/test_auth.py::test_default_mode_is_unchanged PASSED [  8%]
+tests/black-box/presentation/api/test_auth.py::test_transition_mode_accepts_both_but_the_key_never_manages_users PASSED [  8%]
+tests/black-box/presentation/api/test_auth.py::test_workers_keep_using_the_key PASSED [  8%]
+tests/black-box/presentation/api/test_auth.py::test_invalid_mode_is_rejected PASSED [  9%]
+tests/black-box/presentation/api/test_auth.py::test_startup_stops_and_keeps_the_real_cause PASSED [  9%]
+tests/black-box/presentation/api/test_auth.py::test_api_key_is_only_required_while_it_is_accepted PASSED [  9%]
+tests/black-box/presentation/api/test_auth.py::test_swagger_documents_the_session PASSED [ 10%]
+tests/black-box/presentation/api/test_auth.py::test_preflight_allows_patch_with_authorization PASSED [ 10%]
+tests/black-box/presentation/api/test_cameras.py::test_camera_endpoints PASSED [ 10%]
+tests/black-box/presentation/api/test_detection_summary.py::test_summary_counts_one_lima_day_by_class_camera_and_hour PASSED [ 11%]
+tests/black-box/presentation/api/test_detection_summary.py::test_summary_defaults_to_today_and_rejects_bad_input PASSED [ 11%]
+tests/black-box/presentation/api/test_detection_summary.py::test_detection_list_keeps_its_shape_and_reports_the_total PASSED [ 11%]
+tests/black-box/presentation/api/test_detection_summary.py::test_detection_filters_by_class_text_and_lima_days PASSED [ 12%]
+tests/black-box/presentation/api/test_detection_summary.py::test_alert_list_filters_by_class PASSED [ 12%]
+tests/black-box/presentation/api/test_inference.py::test_prediction_headers_history_and_error_mapping PASSED [ 12%]
+tests/black-box/presentation/api/test_inference.py::test_webrtc_routes_and_bad_offer_still_return_original_status_codes PASSED [ 13%]
+tests/black-box/presentation/api/test_inference_role.py::test_server_needs_no_database_and_checks_the_key PASSED [ 13%]
+tests/black-box/presentation/api/test_inference_role.py::test_server_ignores_the_clerk_mode PASSED [ 13%]
+tests/black-box/presentation/api/test_inference_role.py::test_detect_returns_vector_and_score PASSED [ 14%]
+tests/black-box/presentation/api/test_inference_role.py::test_detect_rejects_bad_sizes[150527] PASSED [ 14%]
+tests/black-box/presentation/api/test_inference_role.py::test_detect_rejects_bad_sizes[150529] PASSED [ 14%]
+tests/black-box/presentation/api/test_inference_role.py::test_detect_rejects_bad_sizes[674816] PASSED [ 15%]
+tests/black-box/presentation/api/test_inference_role.py::test_detect_rejects_invalid_vectors PASSED [ 15%]
+tests/black-box/presentation/api/test_inference_role.py::test_classify_accepts_a_clip_larger_than_the_public_limit PASSED [ 15%]
+tests/black-box/presentation/api/test_inference_role.py::test_worker_with_inference_url_uses_the_hybrid_without_loading_models PASSED [ 16%]
+tests/black-box/presentation/api/test_inference_role.py::test_inference_url_is_rejected_with_videomae_only PASSED [ 16%]
+tests/black-box/presentation/api/test_inference_role.py::test_unknown_role_is_rejected PASSED [ 16%]
+tests/black-box/presentation/api/test_security.py::test_public_routes_and_cors PASSED [ 17%]
+tests/black-box/presentation/api/test_validation.py::test_predict_rejects_invalid_windows_without_creating_detections[body0] PASSED [ 17%]
+tests/black-box/presentation/api/test_validation.py::test_predict_rejects_invalid_windows_without_creating_detections[body1] PASSED [ 17%]
+tests/black-box/presentation/api/test_validation.py::test_predict_rejects_invalid_windows_without_creating_detections[body2] PASSED [ 18%]
+tests/black-box/presentation/api/test_validation.py::test_camera_duplicate_conflict_and_update_id_validation PASSED [ 18%]
+tests/black-box/presentation/api/test_validation.py::test_history_rejects_invalid_pagination[/detections?limit=0] PASSED [ 18%]
+tests/black-box/presentation/api/test_validation.py::test_history_rejects_invalid_pagination[/alerts?limit=501] PASSED [ 19%]
+tests/black-box/presentation/api/test_validation.py::test_history_rejects_invalid_pagination[/inference-logs?offset=-1] PASSED [ 19%]
+tests/black-box/presentation/api/test_validation.py::test_api_key_is_required_for_prediction_and_source_control PASSED [ 19%]
+tests/e2e/presentation/monitoring/test_camera_inventory.py::test_camera_inventory_register_update_delete_over_http PASSED [ 20%]
+tests/e2e/presentation/monitoring/test_monitoring_flow.py::test_video_inference_detections_closed_alert_and_logs_over_http PASSED [ 20%]
+tests/e2e/presentation/monitoring/test_recovery.py::test_restart_recovers_open_alert_and_preserves_history[open] PASSED [ 20%]
+tests/integration/infrastructure/auth/test_clerk_api.py::test_invitation_carries_role_in_public_metadata PASSED [ 21%]
+tests/integration/infrastructure/auth/test_clerk_api.py::test_duplicates_are_conflicts[400-duplicate_record] PASSED [ 21%]
+tests/integration/infrastructure/auth/test_clerk_api.py::test_duplicates_are_conflicts[422-form_identifier_exists] PASSED [ 21%]
+tests/integration/infrastructure/auth/test_clerk_api.py::test_duplicates_are_conflicts[409-otro] PASSED [ 22%]
+tests/integration/infrastructure/auth/test_clerk_api.py::test_other_rejections_are_invalid_input PASSED [ 22%]
+tests/integration/infrastructure/auth/test_clerk_api.py::test_clerk_failures_are_unavailable[401] PASSED [ 22%]
+tests/integration/infrastructure/auth/test_clerk_api.py::test_clerk_failures_are_unavailable[403] PASSED [ 23%]
+tests/integration/infrastructure/auth/test_clerk_api.py::test_clerk_failures_are_unavailable[429] PASSED [ 23%]
+tests/integration/infrastructure/auth/test_clerk_api.py::test_clerk_failures_are_unavailable[500] PASSED [ 23%]
+tests/integration/infrastructure/auth/test_clerk_api.py::test_clerk_failures_are_unavailable[503] PASSED [ 24%]
+tests/integration/infrastructure/auth/test_clerk_api.py::test_network_errors_are_unavailable PASSED [ 24%]
+tests/integration/infrastructure/auth/test_clerk_api.py::test_get_user_and_lookup PASSED [ 24%]
+tests/integration/infrastructure/auth/test_tokens.py::test_accepts_a_valid_token_without_aud PASSED [ 25%]
+tests/integration/infrastructure/auth/test_tokens.py::test_rejects_invalid_tokens[vencido] PASSED [ 25%]
+tests/integration/infrastructure/auth/test_tokens.py::test_rejects_invalid_tokens[emisor] PASSED [ 25%]
+tests/integration/infrastructure/auth/test_tokens.py::test_rejects_invalid_tokens[azp-ajeno] PASSED [ 26%]
+tests/integration/infrastructure/auth/test_tokens.py::test_rejects_invalid_tokens[sin-azp] PASSED [ 26%]
+tests/integration/infrastructure/auth/test_tokens.py::test_rejects_invalid_tokens[firma] PASSED [ 26%]
+tests/integration/infrastructure/auth/test_tokens.py::test_rejects_invalid_tokens[sin-sub] PASSED [ 27%]
+tests/integration/infrastructure/auth/test_tokens.py::test_rejects_invalid_tokens[basura] PASSED [ 27%]
+tests/integration/infrastructure/auth/test_tokens.py::test_rejects_tokens_that_do_not_use_rs256 PASSED [ 27%]
+tests/integration/infrastructure/auth/test_tokens.py::test_unreachable_jwks_is_unavailable_not_unauthorized PASSED [ 28%]
+tests/integration/infrastructure/auth/test_tokens.py::test_requires_explicit_configuration[-parties0] PASSED [ 28%]
+tests/integration/infrastructure/auth/test_tokens.py::test_requires_explicit_configuration[http://inseguro.example-parties1] PASSED [ 28%]
+tests/integration/infrastructure/auth/test_tokens.py::test_requires_explicit_configuration[https://test-instance.clerk.accounts.dev-parties2] PASSED [ 29%]
+tests/integration/infrastructure/auth/test_webhooks.py::test_accepts_a_signed_event PASSED [ 29%]
+tests/integration/infrastructure/auth/test_webhooks.py::test_matches_the_published_svix_example PASSED [ 29%]
+tests/integration/infrastructure/auth/test_webhooks.py::test_accepts_when_one_of_several_signatures_matches PASSED [ 30%]
+tests/integration/infrastructure/auth/test_webhooks.py::test_rejects_altered_body PASSED [ 30%]
+tests/integration/infrastructure/auth/test_webhooks.py::test_rejects_old_deliveries PASSED [ 30%]
+tests/integration/infrastructure/auth/test_webhooks.py::test_rejects_missing_headers[svix-id] PASSED [ 31%]
+tests/integration/infrastructure/auth/test_webhooks.py::test_rejects_missing_headers[svix-timestamp] PASSED [ 31%]
+tests/integration/infrastructure/auth/test_webhooks.py::test_rejects_missing_headers[svix-signature] PASSED [ 31%]
+tests/integration/infrastructure/auth/test_webhooks.py::test_requires_a_secret[] PASSED [ 32%]
+tests/integration/infrastructure/auth/test_webhooks.py::test_requires_a_secret[whsec_] PASSED [ 32%]
+tests/integration/infrastructure/clips/test_recorder.py::test_clip_includes_pre_roll_and_post_roll PASSED [ 32%]
+tests/integration/infrastructure/clips/test_recorder.py::test_interrupted_event_is_closed_at_once_as_partial PASSED [ 33%]
+tests/integration/infrastructure/clips/test_recorder.py::test_reconnection_and_duration_cap_close_partial_clips[reconnect-source_reconnected] PASSED [ 33%]
+tests/integration/infrastructure/clips/test_recorder.py::test_reconnection_and_duration_cap_close_partial_clips[long-max_duration] PASSED [ 33%]
+tests/integration/infrastructure/clips/test_recorder.py::test_overlapping_and_videoless_events PASSED [ 34%]
+tests/integration/infrastructure/clips/test_recorder.py::test_clip_cut_by_a_crash_is_repaired PASSED [ 34%]
+tests/integration/infrastructure/clips/test_service.py::test_closed_clip_is_uploaded_and_removed_from_disk PASSED [ 34%]
+tests/integration/infrastructure/clips/test_service.py::test_without_bucket_the_clip_stays_on_the_worker PASSED [ 35%]
+tests/integration/infrastructure/clips/test_service.py::test_failed_upload_is_retried_after_restart PASSED [ 35%]
+tests/integration/infrastructure/clips/test_service.py::test_clip_left_open_by_a_power_cut_is_recovered_as_partial PASSED [ 35%]
+tests/integration/infrastructure/clips/test_service.py::test_event_without_video_is_missing PASSED [ 36%]
+tests/integration/infrastructure/clips/test_service.py::test_empty_clip_is_missing_and_leaves_nothing_on_disk[a6.mp4] PASSED [ 36%]
+tests/integration/infrastructure/clips/test_service.py::test_empty_clip_is_missing_and_leaves_nothing_on_disk[a6.mp4.part] PASSED [ 36%]
+tests/integration/infrastructure/clips/test_service.py::test_empty_clip_found_after_restart_is_missing PASSED [ 37%]
+tests/integration/infrastructure/inference/test_hybrid_preprocessing.py::test_clip_input_matches_runner PASSED [ 37%]
+tests/integration/infrastructure/inference/test_hybrid_preprocessing.py::test_videomae_tensor_matches_prepare_clip PASSED [ 37%]
+tests/integration/infrastructure/inference/test_hybrid_preprocessing.py::test_portrait_frames_crop_the_long_side PASSED [ 38%]
+tests/integration/infrastructure/inference/test_model_resources.py::test_videomae_still_resolves_existing_model_directory PASSED [ 38%]
+tests/integration/infrastructure/inference/test_remote_inference.py::test_detect_sends_only_the_vectors_the_head_can_use[0-8-0] PASSED [ 38%]
+tests/integration/infrastructure/inference/test_remote_inference.py::test_detect_sends_only_the_vectors_the_head_can_use[3-8-3] PASSED [ 39%]
+tests/integration/infrastructure/inference/test_remote_inference.py::test_detect_sends_only_the_vectors_the_head_can_use[7-8-7] PASSED [ 39%]
+tests/integration/infrastructure/inference/test_remote_inference.py::test_detect_sends_only_the_vectors_the_head_can_use[8-8-7] PASSED [ 39%]
+tests/integration/infrastructure/inference/test_remote_inference.py::test_detect_sends_only_the_vectors_the_head_can_use[5-1-0] PASSED [ 40%]
+tests/integration/infrastructure/inference/test_remote_inference.py::test_detect_keeps_the_most_recent_vectors_in_order PASSED [ 40%]
+tests/integration/infrastructure/inference/test_remote_inference.py::test_classify_sends_the_clip_and_rejects_a_wrong_length PASSED [ 40%]
+tests/integration/infrastructure/inference/test_remote_inference.py::test_a_server_error_reaches_the_processor PASSED [ 41%]
+tests/integration/infrastructure/inference/test_remote_inference.py::test_predict_returns_the_prediction_shape PASSED [ 41%]
+tests/integration/infrastructure/inference/test_remote_inference.py::test_health_hides_the_server_address_when_unreachable PASSED [ 41%]
+tests/integration/infrastructure/inference/test_remote_inference.py::test_prepare_block_needs_no_model PASSED [ 42%]
+tests/integration/infrastructure/persistence/test_alerts.py::test_concurrent_alert_open_and_disconnect PASSED [ 42%]
+tests/integration/infrastructure/persistence/test_alerts.py::test_interrupted_alert_ends_at_last_saved_window[False] PASSED [ 42%]
+tests/integration/infrastructure/persistence/test_alerts.py::test_interrupted_alert_ends_at_last_saved_window[True] PASSED [ 43%]
+tests/integration/infrastructure/persistence/test_alerts.py::test_window_gap_interruption_excludes_the_window_after_the_gap PASSED [ 43%]
+tests/integration/infrastructure/persistence/test_alerts.py::test_schema_commits_before_writes_and_is_not_repeated PASSED [ 43%]
+tests/integration/infrastructure/persistence/test_alerts.py::test_transaction_retry_is_bounded_and_rolls_back[40P01-3] PASSED [ 44%]
+tests/integration/infrastructure/persistence/test_alerts.py::test_transaction_retry_is_bounded_and_rolls_back[40001-3] PASSED [ 44%]
+tests/integration/infrastructure/persistence/test_alerts.py::test_transaction_retry_is_bounded_and_rolls_back[23503-1] PASSED [ 44%]
+tests/integration/infrastructure/persistence/test_cameras.py::test_camera_sql_roundtrip_and_update PASSED [ 45%]
+tests/integration/infrastructure/persistence/test_cameras.py::test_camera_schema_is_locked_committed_and_not_repeated PASSED [ 45%]
+tests/integration/infrastructure/persistence/test_cameras.py::test_concurrent_first_start_on_empty_schema PASSED [ 45%]
+tests/integration/infrastructure/persistence/test_clip_retention.py::test_under_the_limit_deletes_nothing PASSED [ 46%]
+tests/integration/infrastructure/persistence/test_clip_retention.py::test_over_the_limit_deletes_oldest_down_to_target PASSED [ 46%]
+tests/integration/infrastructure/persistence/test_clip_retention.py::test_in_progress_clips_are_never_deleted PASSED [ 46%]
+tests/integration/infrastructure/persistence/test_clip_retention.py::test_a_failed_delete_stops_and_keeps_the_row PASSED [ 47%]
+tests/integration/infrastructure/persistence/test_clip_retention.py::test_reports_what_was_purged PASSED [ 47%]
+tests/integration/infrastructure/persistence/test_clip_retention.py::test_invalid_settings_are_rejected[options0] PASSED [ 47%]
+tests/integration/infrastructure/persistence/test_clip_retention.py::test_invalid_settings_are_rejected[options1] PASSED [ 48%]
+tests/integration/infrastructure/persistence/test_clip_retention.py::test_invalid_settings_are_rejected[options2] PASSED [ 48%]
+tests/integration/infrastructure/persistence/test_clip_retention.py::test_invalid_settings_are_rejected[options3] PASSED [ 48%]
+tests/integration/infrastructure/persistence/test_clips_postgres.py::test_clip_rows_roundtrip_in_postgres PASSED [ 49%]
+tests/integration/infrastructure/persistence/test_coordination_postgres.py::test_leases_are_exclusive_renewable_and_expire PASSED [ 49%]
+tests/integration/infrastructure/persistence/test_coordination_postgres.py::test_status_overview_and_retire PASSED [ 49%]
+tests/integration/infrastructure/persistence/test_coordination_postgres.py::test_concurrent_claims_have_a_single_winner PASSED [ 50%]
+tests/integration/infrastructure/persistence/test_logs.py::test_concurrent_logs_are_persisted_and_queryable PASSED [ 50%]
+tests/integration/infrastructure/persistence/test_logs.py::test_schema_commits_separately_and_only_once PASSED [ 50%]
+tests/integration/infrastructure/persistence/test_logs.py::test_log_retry_rolls_back_and_preserves_identity[40P01-2-3] PASSED [ 51%]
+tests/integration/infrastructure/persistence/test_logs.py::test_log_retry_rolls_back_and_preserves_identity[40001-1-2] PASSED [ 51%]
+tests/integration/infrastructure/persistence/test_logs.py::test_log_retry_rolls_back_and_preserves_identity[40P01-3-3] PASSED [ 51%]
+tests/integration/infrastructure/persistence/test_logs.py::test_log_retry_rolls_back_and_preserves_identity[23503-1-1] PASSED [ 52%]
+tests/integration/infrastructure/persistence/test_postgres.py::test_postgres_concurrent_schema_and_alert_writes PASSED [ 52%]
+tests/integration/infrastructure/persistence/test_retention.py::test_retention_keeps_alerts_and_their_detections PASSED [ 52%]
+tests/integration/infrastructure/persistence/test_retention.py::test_retention_keeps_recent_rows_and_purges_in_batches PASSED [ 53%]
+tests/integration/infrastructure/persistence/test_users_postgres.py::test_table_has_no_secrets_and_check_passes PASSED [ 53%]
+tests/integration/infrastructure/persistence/test_users_postgres.py::test_missing_table_has_a_clear_message PASSED [ 53%]
+tests/integration/infrastructure/persistence/test_users_postgres.py::test_role_check_constraint PASSED [ 54%]
+tests/integration/infrastructure/persistence/test_users_postgres.py::test_invited_profile_and_uninvited_profile PASSED [ 54%]
+tests/integration/infrastructure/persistence/test_users_postgres.py::test_repeated_and_old_events_change_nothing PASSED [ 54%]
+tests/integration/infrastructure/persistence/test_users_postgres.py::test_update_never_touches_role_or_status PASSED [ 55%]
+tests/integration/infrastructure/persistence/test_users_postgres.py::test_concurrent_deliveries_do_not_duplicate PASSED [ 55%]
+tests/integration/infrastructure/persistence/test_users_postgres.py::test_email_of_another_active_profile_is_a_conflict PASSED [ 55%]
+tests/integration/infrastructure/persistence/test_users_postgres.py::test_deleted_profile_is_kept_and_can_be_reinvited PASSED [ 56%]
+tests/integration/infrastructure/persistence/test_users_postgres.py::test_list_filters_and_paginates PASSED [ 56%]
+tests/integration/infrastructure/persistence/test_users_postgres.py::test_last_admin_is_protected_even_under_concurrency PASSED [ 56%]
+tests/integration/infrastructure/persistence/test_users_postgres.py::test_missing_user_returns_none PASSED [ 57%]
+tests/integration/infrastructure/persistence/test_users_postgres.py::test_promote_first_admin_is_idempotent_and_refuses_a_second PASSED [ 57%]
+tests/integration/infrastructure/persistence/test_users_postgres.py::test_repeated_webhook_through_the_service_does_not_duplicate PASSED [ 57%]
+tests/integration/infrastructure/streaming/test_clip_hooks.py::test_closed_event_starts_and_stops_its_clip PASSED [ 58%]
+tests/integration/infrastructure/streaming/test_clip_hooks.py::test_window_gap_interrupts_the_clip PASSED [ 58%]
+tests/integration/infrastructure/streaming/test_clip_hooks.py::test_clip_failure_does_not_lose_the_alert PASSED [ 58%]
+tests/integration/infrastructure/streaming/test_hybrid_processing.py::test_vadclip_opens_and_closes_the_alert_and_videomae_sets_the_class PASSED [ 59%]
+tests/integration/infrastructure/streaming/test_hybrid_processing.py::test_hybrid_block_records_when_it_was_created PASSED [ 59%]
+tests/integration/infrastructure/streaming/test_hybrid_processing.py::test_lost_block_while_closing_interrupts_at_the_vadclip_end PASSED [ 59%]
+tests/integration/infrastructure/streaming/test_hybrid_processing.py::test_event_opened_before_videomae_span_starts_where_vadclip_detected PASSED [ 60%]
+tests/integration/infrastructure/streaming/test_hybrid_processing.py::test_processing_error_interrupts_and_resets PASSED [ 60%]
+tests/integration/infrastructure/streaming/test_interrupt_without_alert.py::test_a_gap_without_an_open_alert_skips_the_database PASSED [ 60%]
+tests/integration/infrastructure/streaming/test_interrupt_without_alert.py::test_an_open_alert_is_still_interrupted PASSED [ 61%]
+tests/integration/infrastructure/streaming/test_interrupt_without_alert.py::test_a_disconnect_always_closes_the_session PASSED [ 61%]
+tests/integration/infrastructure/streaming/test_processing.py::test_window_processor_persists_detections_and_resets_on_gaps[numbers0-True] PASSED [ 61%]
+tests/integration/infrastructure/streaming/test_processing.py::test_window_processor_persists_detections_and_resets_on_gaps[numbers1-False] PASSED [ 62%]
+tests/integration/infrastructure/streaming/test_processing.py::test_window_processor_skips_alert_storage_without_active_alert PASSED [ 62%]
+tests/integration/infrastructure/streaming/test_processing.py::test_window_processor_touches_alerts_only_when_opening_or_closing PASSED [ 62%]
+tests/integration/infrastructure/streaming/test_rtsp_configuration.py::test_default_rtsp_configuration PASSED [ 63%]
+tests/integration/infrastructure/streaming/test_rtsp_configuration.py::test_invalid_protocol_rejected PASSED [ 63%]
+tests/integration/infrastructure/streaming/test_rtsp_configuration.py::test_rtsps_still_requires_private_configuration PASSED [ 63%]
+tests/integration/infrastructure/streaming/test_rtsp_configuration.py::test_livekit_transport_removed PASSED [ 64%]
+tests/integration/infrastructure/streaming/test_rtsp_recovery.py::test_rtsp_reconnects_when_alerts_logs_and_close_fail PASSED [ 64%]
+tests/integration/infrastructure/streaming/test_rtsp_recovery.py::test_rtsp_outage_is_logged_once_per_disconnection PASSED [ 64%]
+tests/unit/application/test_bootstrap_admin.py::test_bootstrap_admin_flow PASSED [ 65%]
+tests/unit/application/test_camera_service.py::test_camera_registration_and_lifecycle_use_only_ports PASSED [ 65%]
+tests/unit/application/test_camera_service.py::test_camera_storage_failure_is_an_application_error PASSED [ 65%]
+tests/unit/application/test_clip_queries.py::test_clip_status_for_the_panel[activa-recording-None-None] PASSED [ 66%]
+tests/unit/application/test_clip_queries.py::test_clip_status_for_the_panel[cerrada-missing-None-None] PASSED [ 66%]
+tests/unit/application/test_clip_queries.py::test_clip_status_for_the_panel[subida-ready-https://bucket.example/camara1/subida.mp4?expira=300-remote] PASSED [ 66%]
+tests/unit/application/test_clip_queries.py::test_clip_status_for_the_panel[local-partial-None-local] PASSED [ 67%]
+tests/unit/application/test_clip_queries.py::test_clip_status_for_the_panel[subiendo-recording-None-None] PASSED [ 67%]
+tests/unit/application/test_clip_queries.py::test_unknown_alert_and_broken_storage PASSED [ 67%]
+tests/unit/application/test_clip_queries.py::test_clip_left_open_by_a_dead_worker_is_reported_missing PASSED [ 68%]
+tests/unit/application/test_coordination.py::test_cameras_are_balanced_and_never_duplicated PASSED [ 68%]
+tests/unit/application/test_coordination.py::test_capacity_is_respected PASSED [ 68%]
+tests/unit/application/test_coordination.py::test_crashed_worker_cameras_are_taken_over_and_their_alerts_interrupted PASSED [ 69%]
+tests/unit/application/test_coordination.py::test_takeover_waits_for_lease_expiry PASSED [ 69%]
+tests/unit/application/test_coordination.py::test_stopped_camera_is_closed_and_released PASSED [ 69%]
+tests/unit/application/test_coordination.py::test_graceful_stop_hands_over_without_waiting_for_ttl PASSED [ 70%]
+tests/unit/application/test_coordination.py::test_disabled_camera_is_not_opened PASSED [ 70%]
+tests/unit/application/test_coordination.py::test_invalid_configuration_is_rejected PASSED [ 70%]
+tests/unit/application/test_hybrid_bootstrap.py::test_hybrid_is_the_default_and_uses_block_processing PASSED [ 71%]
+tests/unit/application/test_hybrid_bootstrap.py::test_videomae_mode_keeps_en4 PASSED [ 71%]
+tests/unit/application/test_hybrid_bootstrap.py::test_missing_vadclip_models_fail_at_startup PASSED [ 71%]
+tests/unit/application/test_hybrid_bootstrap.py::test_unknown_predictor_is_rejected PASSED [ 72%]
+tests/unit/application/test_inference_service.py::test_inference_saves_validated_prediction_and_returns_detection_id PASSED [ 72%]
+tests/unit/application/test_inference_service.py::test_inference_failures_keep_operational_event_and_hide_internal_error[inference] PASSED [ 72%]
+tests/unit/application/test_inference_service.py::test_inference_failures_keep_operational_event_and_hide_internal_error[storage] PASSED [ 73%]
+tests/unit/application/test_query_service.py::test_queries_distinguish_missing_storage_failure_and_invalid_dates PASSED [ 73%]
+tests/unit/application/test_server.py::test_loopback_listener_keeps_tailscale_address PASSED [ 73%]
+tests/unit/application/test_server.py::test_occupied_port_reports_actionable_error PASSED [ 74%]
+tests/unit/application/test_users.py::test_identity_uses_primary_email_and_invitation_metadata PASSED [ 74%]
+tests/unit/application/test_users.py::test_identity_ignores_invalid_invited_role PASSED [ 74%]
+tests/unit/application/test_users.py::test_identity_without_invitation_is_not_invited PASSED [ 75%]
+tests/unit/application/test_users.py::test_identity_without_primary_email_is_none PASSED [ 75%]
+tests/unit/application/test_users.py::test_unexpected_metadata_counts_as_not_invited[texto] PASSED [ 75%]
+tests/unit/application/test_users.py::test_unexpected_metadata_counts_as_not_invited[metadata1] PASSED [ 76%]
+tests/unit/application/test_users.py::test_unexpected_metadata_counts_as_not_invited[metadata2] PASSED [ 76%]
+tests/unit/application/test_users.py::test_unexpected_metadata_counts_as_not_invited[metadata3] PASSED [ 76%]
+tests/unit/application/test_users.py::test_unexpected_metadata_counts_as_not_invited[metadata4] PASSED [ 77%]
+tests/unit/application/test_users.py::test_unusable_identity_is_none[change0] PASSED [ 77%]
+tests/unit/application/test_users.py::test_unusable_identity_is_none[change1] PASSED [ 77%]
+tests/unit/application/test_users.py::test_unusable_identity_is_none[change2] PASSED [ 78%]
+tests/unit/application/test_users.py::test_unusable_identity_is_none[change3] PASSED [ 78%]
+tests/unit/application/test_users.py::test_unusable_identity_is_none[change4] PASSED [ 78%]
+tests/unit/application/test_users.py::test_malformed_webhook_is_acknowledged_without_failing PASSED [ 79%]
+tests/unit/application/test_users.py::test_unexpected_metadata_on_first_login_is_forbidden_not_a_failure PASSED [ 79%]
+tests/unit/application/test_users.py::test_active_profile_authenticates PASSED [ 79%]
+tests/unit/application/test_users.py::test_inactive_profile_is_forbidden PASSED [ 80%]
+tests/unit/application/test_users.py::test_first_login_before_webhook_creates_the_profile PASSED [ 80%]
+tests/unit/application/test_users.py::test_account_without_invitation_stays_inactive PASSED [ 80%]
+tests/unit/application/test_users.py::test_unknown_account_is_forbidden PASSED [ 81%]
+tests/unit/application/test_users.py::test_storage_failure_is_unavailable PASSED [ 81%]
+tests/unit/application/test_users.py::test_clerk_failure_on_first_login_is_unavailable PASSED [ 81%]
+tests/unit/application/test_users.py::test_invitation_normalizes_email_and_audits_without_it PASSED [ 82%]
+tests/unit/application/test_users.py::test_invitation_conflicts_with_existing_account_but_not_with_deleted_one PASSED [ 82%]
+tests/unit/application/test_users.py::test_changes_report_missing_users_and_last_admin PASSED [ 82%]
+tests/unit/application/test_users.py::test_public_profile_hides_internal_fields PASSED [ 83%]
+tests/unit/application/test_users.py::test_irrelevant_events_are_ignored[event0] PASSED [ 83%]
+tests/unit/application/test_users.py::test_irrelevant_events_are_ignored[event1] PASSED [ 83%]
+tests/unit/application/test_users.py::test_irrelevant_events_are_ignored[event2] PASSED [ 84%]
+tests/unit/application/test_users.py::test_irrelevant_events_are_ignored[texto] PASSED [ 84%]
+tests/unit/application/test_users.py::test_event_without_email_is_acknowledged_and_recorded PASSED [ 84%]
+tests/unit/application/test_users.py::test_webhook_storage_failure_asks_for_a_retry PASSED [ 85%]
+tests/unit/domain/test_alert_policy.py::test_alert_requires_confirmation_and_three_normal_windows_to_close PASSED [ 85%]
+tests/unit/domain/test_alert_policy.py::test_low_crime_confidence_does_not_close_an_active_event PASSED [ 85%]
+tests/unit/domain/test_alert_policy.py::test_reset_discards_pending_confirmation PASSED [ 86%]
+tests/unit/domain/test_architecture.py::test_inner_layers_do_not_import_adapters_or_web_frameworks[domain] PASSED [ 86%]
+tests/unit/domain/test_architecture.py::test_inner_layers_do_not_import_adapters_or_web_frameworks[application] PASSED [ 86%]
+tests/unit/domain/test_camera.py::test_public_camera_config_never_exposes_password PASSED [ 87%]
+tests/unit/domain/test_camera.py::test_camera_rejects_invalid_connection_config[values0] PASSED [ 87%]
+tests/unit/domain/test_camera.py::test_camera_rejects_invalid_connection_config[values1] PASSED [ 87%]
+tests/unit/domain/test_camera.py::test_camera_rejects_invalid_connection_config[values2] PASSED [ 88%]
+tests/unit/domain/test_camera.py::test_camera_rejects_invalid_connection_config[values3] PASSED [ 88%]
+tests/unit/domain/test_camera.py::test_camera_rejects_invalid_connection_config[values4] PASSED [ 88%]
+tests/unit/domain/test_camera.py::test_camera_rejects_invalid_connection_config[values5] PASSED [ 89%]
+tests/unit/domain/test_camera.py::test_camera_rejects_invalid_connection_config[values6] PASSED [ 89%]
+tests/unit/domain/test_camera.py::test_camera_rejects_invalid_connection_config[values7] PASSED [ 89%]
+tests/unit/domain/test_hybrid_buffer.py::test_one_block_every_16_frames_with_clip_and_videomae_frames PASSED [ 90%]
+tests/unit/domain/test_hybrid_buffer.py::test_four_blocks_give_the_runner_span_of_61_frames PASSED [ 90%]
+tests/unit/domain/test_hybrid_buffer.py::test_time_jump_restarts_the_block_and_changes_epoch PASSED [ 90%]
+tests/unit/domain/test_hybrid_buffer.py::test_full_queue_drops_the_oldest_block PASSED [ 91%]
+tests/unit/domain/test_hybrid_buffer.py::test_invalid_timestamp_restarts PASSED [ 91%]
+tests/unit/domain/test_hybrid_policy.py::test_opens_on_first_high_score_and_releases_after_three_low PASSED [ 91%]
+tests/unit/domain/test_hybrid_policy.py::test_reactivation_within_merge_gap_is_the_same_event_and_end_is_where_vadclip_released PASSED [ 92%]
+tests/unit/domain/test_hybrid_policy.py::test_reactivation_after_merge_gap_is_a_new_event PASSED [ 92%]
+tests/unit/domain/test_hybrid_policy.py::test_final_class_is_videomae_mean_but_never_normal PASSED [ 92%]
+tests/unit/domain/test_hybrid_policy.py::test_live_class_and_final_class_follow_videomae PASSED [ 93%]
+tests/unit/domain/test_hybrid_policy.py::test_videomae_runs_only_with_an_open_event_every_four_blocks PASSED [ 93%]
+tests/unit/domain/test_hybrid_policy.py::test_without_span_the_event_opens_but_videomae_waits PASSED [ 93%]
+tests/unit/domain/test_hybrid_policy.py::test_long_events_are_split_in_technical_segments PASSED [ 94%]
+tests/unit/domain/test_hybrid_policy.py::test_reset_forgets_everything PASSED [ 94%]
+tests/unit/domain/test_hybrid_policy.py::test_invalid_configuration[kwargs0] PASSED [ 94%]
+tests/unit/domain/test_hybrid_policy.py::test_invalid_configuration[kwargs1] PASSED [ 95%]
+tests/unit/domain/test_hybrid_policy.py::test_invalid_configuration[kwargs2] PASSED [ 95%]
+tests/unit/domain/test_hybrid_policy.py::test_invalid_configuration[kwargs3] PASSED [ 95%]
+tests/unit/domain/test_hybrid_policy.py::test_invalid_configuration[kwargs4] PASSED [ 96%]
+tests/unit/domain/test_hybrid_policy.py::test_invalid_videomae_logits PASSED [ 96%]
+tests/unit/domain/test_inference_values.py::test_window_rejects_invalid_timestamp_or_rgb_shape[values0] PASSED [ 96%]
+tests/unit/domain/test_inference_values.py::test_window_rejects_invalid_timestamp_or_rgb_shape[values1] PASSED [ 97%]
+tests/unit/domain/test_inference_values.py::test_window_rejects_invalid_timestamp_or_rgb_shape[values2] PASSED [ 97%]
+tests/unit/domain/test_inference_values.py::test_window_rejects_invalid_timestamp_or_rgb_shape[values3] PASSED [ 97%]
+tests/unit/domain/test_inference_values.py::test_prediction_rejects_invalid_confidence[-0.1] PASSED [ 98%]
+tests/unit/domain/test_inference_values.py::test_prediction_rejects_invalid_confidence[1.1] PASSED [ 98%]
+tests/unit/domain/test_inference_values.py::test_prediction_rejects_invalid_confidence[nan] PASSED [ 98%]
+tests/unit/domain/test_pipeline.py::test_full_queue_discards_the_oldest_window PASSED [ 99%]
+tests/unit/domain/test_pipeline.py::test_timestamp_reset_discards_partial_window PASSED [ 99%]
+tests/unit/domain/test_pipeline.py::test_videomae_samples_sixteen_frames_at_stride_four PASSED [100%]
+
+============================== warnings summary ===============================
+..\..\claude\s\083538956995\scratchpad\bvenv\Lib\site-packages\fastapi\testclient.py:1
+  <usuario>\AppData\Local\Temp\claude\s\083538956995\scratchpad\bvenv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: <repo>\docs\testing\logs\backend-pytest.xml -
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.14.5-final-0 _______________
+
+Name                                               Stmts   Miss Branch BrPart  Cover
+------------------------------------------------------------------------------------
+app\__init__.py                                        0      0      0      0   100%
+app\application\__init__.py                            0      0      0      0   100%
+app\application\cameras.py                           110     15     44      7    82%
+app\application\clip_retention.py                     42      8     10      0    85%
+app\application\clips.py                              41      5     16      2    88%
+app\application\coordination.py                       63      9     22      2    87%
+app\application\errors.py                             16      0      0      0   100%
+app\application\hybrid_processing.py                 152     14     36      8    88%
+app\application\inference.py                          30      0      2      0   100%
+app\application\ports.py                               9      0      0      0   100%
+app\application\processing.py                         85     21     32      9    73%
+app\application\queries.py                            75      6     18      0    94%
+app\application\retention.py                          25      9      4      1    66%
+app\application\users.py                             102      4     30      3    95%
+app\bootstrap.py                                     275     55     90     13    80%
+app\domain\__init__.py                                 0      0      0      0   100%
+app\domain\alerts.py                                  37      2     10      2    91%
+app\domain\camera.py                                  37      0      4      0   100%
+app\domain\hybrid.py                                 123      1     32      3    97%
+app\domain\inference.py                               27      3     12      3    85%
+app\domain\logs.py                                     5      0      0      0   100%
+app\domain\pipeline.py                               155     25     58     14    82%
+app\domain\users.py                                   28      0      2      0   100%
+app\infrastructure\__init__.py                         0      0      0      0   100%
+app\infrastructure\auth\__init__.py                    0      0      0      0   100%
+app\infrastructure\auth\clerk_api.py                  45      5     16      4    85%
+app\infrastructure\auth\factory.py                    10     10      0      0     0%
+app\infrastructure\auth\tokens.py                     28      2      6      0    94%
+app\infrastructure\auth\webhooks.py                   36      4      8      0    91%
+app\infrastructure\clips\__init__.py                   0      0      0      0   100%
+app\infrastructure\clips\recorder.py                 141     19     38      7    84%
+app\infrastructure\clips\service.py                  102      9     32      6    89%
+app\infrastructure\clips\storage.py                   20      8      2      1    59%
+app\infrastructure\inference\__init__.py               0      0      0      0   100%
+app\infrastructure\inference\hybrid.py               107     54     20      3    47%
+app\infrastructure\inference\mock.py                   4      0      0      0   100%
+app\infrastructure\inference\remote.py                37      1      2      0    97%
+app\infrastructure\inference\videomae.py              90     47     20      5    44%
+app\infrastructure\persistence\__init__.py             0      0      0      0   100%
+app\infrastructure\persistence\alerts.py             129      5     24      6    93%
+app\infrastructure\persistence\cameras.py             53      3      6      0    95%
+app\infrastructure\persistence\clips.py               62      3      6      0    96%
+app\infrastructure\persistence\coordination.py        81     12     18      3    83%
+app\infrastructure\persistence\database.py            98     12     28      3    87%
+app\infrastructure\persistence\detections.py          88      3     14      0    97%
+app\infrastructure\persistence\inference_logs.py      93      5     18      2    94%
+app\infrastructure\persistence\users.py              114      6     32      4    93%
+app\infrastructure\settings.py                         9      0      0      0   100%
+app\infrastructure\streaming\__init__.py               0      0      0      0   100%
+app\infrastructure\streaming\distributed.py           48      4      4      0    92%
+app\infrastructure\streaming\frames.py                 8      7      2      0    10%
+app\infrastructure\streaming\rtsp.py                 213     43     56     11    76%
+app\infrastructure\streaming\webrtc.py               273    120     76     12    51%
+app\main.py                                            8      8      2      0     0%
+app\presentation\__init__.py                           0      0      0      0   100%
+app\presentation\http\__init__.py                      0      0      0      0   100%
+app\presentation\http\alerts.py                       16      1      2      1    89%
+app\presentation\http\body_limit.py                   26      4     10      3    81%
+app\presentation\http\inference.py                    37      2      8      3    89%
+app\presentation\http\inference_server.py             43      1      8      1    96%
+app\presentation\http\logs.py                         13      0      0      0   100%
+app\presentation\http\schemas.py                      14      0      0      0   100%
+app\presentation\http\security.py                     84      4     28      3    94%
+app\presentation\http\streaming.py                    37      1      0      0    97%
+app\presentation\http\users.py                        43      0      0      0   100%
+app\tools\__init__.py                                  0      0      0      0   100%
+app\tools\bootstrap_admin.py                          38     17      6      2    57%
+------------------------------------------------------------------------------------
+TOTAL                                               3685    597    914    147    82%
+======================= 299 passed, 1 warning in 34.08s =======================

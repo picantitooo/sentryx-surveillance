@@ -1,0 +1,86 @@
+{
+  "meta_p95_total_ms": 2000,
+  "health_inferencia": {
+    "status": "ok",
+    "role": "inference",
+    "model_loaded": true,
+    "model": "VideoMAE V2 ViT-Base",
+    "precision": "FP16",
+    "gpu_active": true,
+    "detector": "VadCLIP (CLIP ViT-B/16 + cabezal)",
+    "policy": "hybrid",
+    "vadclip_providers": [
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "hybrid_config": {
+      "threshold": 0.85,
+      "release": 3,
+      "merge_gap": 8.0,
+      "max_event_seconds": 120.0
+    }
+  },
+  "R1": {
+    "cpu_nucleos": {
+      "inference": 0.136,
+      "api": 0.003,
+      "c1": 0.204,
+      "c2": 0.004
+    },
+    "ram_max_mb": {
+      "inference": 1076,
+      "api": 123,
+      "c1": 223,
+      "c2": 136
+    },
+    "gpu_media": 20.1,
+    "vram_max_mib": 2680
+  },
+  "R2": {
+    "cpu_nucleos": {
+      "inference": 0.168,
+      "api": 0.002,
+      "c1": 0.215,
+      "c2": 0.218
+    },
+    "ram_max_mb": {
+      "inference": 1098,
+      "api": 123,
+      "c1": 229,
+      "c2": 245
+    },
+    "gpu_media": 19.0,
+    "vram_max_mib": 3137
+  },
+  "alertas_integridad": {
+    "duplicadas_por_deteccion": 0,
+    "cerradas_sin_fin": 0,
+    "fin_antes_de_inicio": 0,
+    "por_clase_y_estado": [
+      [
+        "Hurto",
+        "closed",
+        "",
+        "5"
+      ],
+      [
+        "Robo",
+        "active",
+        "",
+        "1"
+      ],
+      [
+        "Robo",
+        "closed",
+        "",
+        "3"
+      ]
+    ],
+    "activas_por_sesion_max": 1
+  },
+  "detecciones_solapadas_entre_sesiones": 0,
+  "pipeline_config": [
+    "{\"commit\": \"f40c61b+local\", \"config\": {\"class_smooth\": 4, \"confirm\": 1, \"max_event_seconds\": 120.0, \"merge_gap\": 8.0, \"queue_size\": 8, \"release\": 3, \"rolling_features\": 8, \"sampling_stride\": 16, \"smooth\": 2, \"threshold\": 0.85, \"videomae_steps\": 4}, \"inference\": \"remote\", \"model\": \"VideoMAE V2 ViT-Base\", \"policy\": \"hybrid\", \"precision\": \"FP16\", \"worker\": \"c1\"}",
+    "{\"commit\": \"f40c61b+local\", \"config\": {\"class_smooth\": 4, \"confirm\": 1, \"max_event_seconds\": 120.0, \"merge_gap\": 8.0, \"queue_size\": 8, \"release\": 3, \"rolling_features\": 8, \"sampling_stride\": 16, \"smooth\": 2, \"threshold\": 0.85, \"videomae_steps\": 4}, \"inference\": \"remote\", \"model\": \"VideoMAE V2 ViT-Base\", \"policy\": \"hybrid\", \"precision\": \"FP16\", \"worker\": \"c2\"}"
+  ]
+}

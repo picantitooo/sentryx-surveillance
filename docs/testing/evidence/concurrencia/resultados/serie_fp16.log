@@ -1,0 +1,15 @@
+﻿MediaMTX y 7 cÃ¡maras publicando (PIDs en camaras.pids)
+=== F2-B7x3-par-fp32 ===
+19:09:19 Esquema temporal exp_20261031190918_f2-b7x3-par-fp32 creado
+19:09:47 Procesos listos en 12.9 s
+19:10:13 7 cámaras recibiendo en 13.8 s: {'cam01': 'w1', 'cam02': 'w3', 'cam03': 'w2', 'cam04': 'w1', 'cam05': 'w3', 'cam06': 'w2', 'cam07': 'w1'}
+19:10:35 Midiendo 180 s
+19:13:36 Medición terminada; apagando
+19:13:50 Esquema exp_20261031190918_f2-b7x3-par-fp32 borrado
+=== F2-B7x3-par-fp16 ===
+19:14:02 Esquema temporal exp_20261031191401_f2-b7x3-par-fp16 creado
+19:14:29 Procesos listos en 12.4 s
+19:14:56 7 cámaras recibiendo en 14.5 s: {'cam01': 'w3', 'cam02': 'w2', 'cam03': 'w1', 'cam04': 'w3', 'cam05': 'w2', 'cam06': 'w1', 'cam07': 'w2'}
+19:15:19 Midiendo 180 s
+19:18:20 Medición terminada; apagando
+19:18:37 Esquema exp_20261031191401_f2-b7x3-par-fp16 borrado
