@@ -1,7 +1,17 @@
 # Pruebas de SentriX
 
-Última ejecución completa: **14-12-2026**, sobre `main` (d0c8610) más los ajustes de reproducibilidad descritos abajo.
+Última ejecución completa: **14-12-2026**, sobre `main` con los ajustes de reproducibilidad descritos abajo.
 Equipo: Windows 11, Python 3.14, Node 24, PostgreSQL 18 local y temporal. Ninguna prueba escribe en la base de operación.
+
+## Dónde están las pruebas
+
+| Carpeta | Lenguaje y herramienta | Qué prueba |
+| --- | --- | --- |
+| `backend/tests/` | Python, pytest | API e inferencia: `unit`, `black-box`, `integration`, `e2e` |
+| `tests/vitest/` | JavaScript, Vitest | Unitarias y de componentes del panel |
+| `tests/black-box/`, `tests/integration/`, `tests/e2e/` | JavaScript, node:test y Playwright | Panel contra la API |
+| `tests/smoke/`, `tests/load/` | Node y Locust | Despliegue publicado y carga |
+| `qa/` | Python, Selenium + BDD | Caja negra del panel en el navegador |
 
 ## Qué tipos aplican y por qué
 
