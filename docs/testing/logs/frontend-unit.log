@@ -1,0 +1,21 @@
+
+> centinela-camaras@0.0.1 test:unit
+> vitest run tests/unit
+
+
+ RUN  v4.1.12 <repo>
+
+ ✓ tests/unit/application/service-log-service.test.js (2 tests) 4ms
+ ✓ tests/unit/domain/camera.test.js (3 tests) 3ms
+ ✓ tests/unit/presentation/source-status.test.js (2 tests) 4ms
+ ✓ tests/unit/application/monitoring-service.test.js (4 tests) 5ms
+ ✓ tests/unit/application/pagination-services.test.js (8 tests) 6ms
+ ✓ tests/unit/application/camera-service.test.js (7 tests) 8ms
+
+ Test Files  6 passed (6)
+      Tests  26 passed (26)
+   Start at  10:11:25
+   Duration  3.44s (transform 5.55s, setup 10.61s, import 205ms, tests 29ms, environment 8.06s)
+
+JSON report written to <repo>/reports/vitest/execution.json
+JUNIT report written to <repo>/reports/vitest/junit.xml

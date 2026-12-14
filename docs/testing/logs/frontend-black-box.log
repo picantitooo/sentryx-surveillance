@@ -1,0 +1,20 @@
+
+> centinela-camaras@0.0.1 test:black-box
+> node --test --test-concurrency=1 tests/black-box/**/*.test.js
+
+✔ GET /api/camera lista las cámaras de FastAPI (3357.6235ms)
+✔ POST /api/camera rechaza fuentes sin HTTPS (13.3293ms)
+✔ POST /api/camera registra una fuente e inicia la inferencia (12.1466ms)
+✔ DELETE /api/camera detiene y elimina una cámara (8.3318ms)
+✔ GET /api/inference compone estado, detecciones y alertas (3263.6064ms)
+✔ GET /api/monitoring conserva los estados de fuente para el tablero (3365.8912ms)
+✔ GET /api/monitoring limpia el snapshot cuando FastAPI cae y se recupera sin reiniciar (18.4217ms)
+✔ GET /api/service-logs normaliza la respuesta paginada (3359.8722ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13970.6149

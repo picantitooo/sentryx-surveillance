@@ -1,0 +1,32 @@
+{
+  "name": "H2",
+  "nodes": 2,
+  "cameras": 8,
+  "capacity": 4,
+  "paths": [
+    "camera03"
+  ],
+  "duration": 240,
+  "warmup": 20,
+  "memory": "4g",
+  "cpus": 0,
+  "schema": "exp_20261108211619_h2",
+  "backend": "prueba_inferencia",
+  "phases": [
+    {
+      "label": "2 nodos",
+      "start": 1794190656.3386502,
+      "end": 1794190896.3387246,
+      "active": [
+        "w1",
+        "w2"
+      ],
+      "expected_cameras": 8
+    }
+  ],
+  "events": [],
+  "clock_offset": {
+    "w1": 1.232,
+    "w2": 1.404
+  }
+}

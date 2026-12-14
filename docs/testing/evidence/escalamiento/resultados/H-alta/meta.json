@@ -1,0 +1,50 @@
+{
+  "name": "H-alta",
+  "nodes": 2,
+  "cameras": 12,
+  "capacity": 4,
+  "paths": [
+    "camera03"
+  ],
+  "duration": 240,
+  "warmup": 20,
+  "memory": "4g",
+  "cpus": 0,
+  "schema": "exp_20261108213557_h_alta",
+  "backend": "prueba_inferencia",
+  "phases": [
+    {
+      "label": "2 nodos",
+      "start": 1794191838.6748724,
+      "end": 1794191958.675137,
+      "active": [
+        "w1",
+        "w2"
+      ],
+      "expected_cameras": 8
+    },
+    {
+      "label": "tras alta de w3",
+      "start": 1794191958.6751478,
+      "end": 1794192078.675371,
+      "active": [
+        "w1",
+        "w2",
+        "w3"
+      ],
+      "expected_cameras": 12
+    }
+  ],
+  "events": [
+    {
+      "kind": "join",
+      "node": "w3",
+      "wall": 1794191958.6751478
+    }
+  ],
+  "clock_offset": {
+    "w1": 1.216,
+    "w2": 1.237,
+    "w3": 1.374
+  }
+}

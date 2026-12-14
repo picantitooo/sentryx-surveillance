@@ -1,0 +1,7 @@
+wall,process,source_id,event_type,level,message
+1793378354.739,all,cam01,source_connected,INFO,Stream RTSP recibido
+1793378366.138,all,cam01,alert_opened,INFO,Evento confirmado
+1793378410.921,all,cam01,alert_closed,INFO,Regreso a Normal confirmado
+1793378415.119,all,cam01,alert_opened,INFO,Evento confirmado
+1793378559.093,all,cam01,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793378559.433,all,cam01,source_disconnected,INFO,Fuente cerrada

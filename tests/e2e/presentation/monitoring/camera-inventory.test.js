@@ -6,9 +6,9 @@ let app;
 before(async () => { app = await startRealFrontend(); });
 after(async () => { await app?.close(); });
 
-test('el frontend consulta /api/camera sin exigir registros previos', async () => {
+test('sin sesión, el inventario de cámaras del panel responde 401', async () => {
   const response = await fetch(`${app.baseUrl}/api/camera`, { signal: AbortSignal.timeout(20_000) });
   const payload = await response.json();
-  assert.equal(response.status, 200);
-  assert.ok(Array.isArray(payload.cameras));
+  assert.equal(response.status, 401);
+  assert.equal(payload.cameras, undefined);
 });

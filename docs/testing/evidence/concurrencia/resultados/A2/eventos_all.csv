@@ -1,0 +1,17 @@
+wall,process,source_id,event_type,level,message
+1793378597.569,all,cam01,source_connected,INFO,Stream RTSP recibido
+1793378598.704,all,cam02,source_connected,INFO,Stream RTSP recibido
+1793378603.65,all,cam02,alert_opened,INFO,Evento confirmado
+1793378604.658,all,cam01,alert_opened,INFO,Evento confirmado
+1793378616.433,all,cam02,alert_closed,INFO,Regreso a Normal confirmado
+1793378625.949,all,cam01,alert_closed,INFO,Regreso a Normal confirmado
+1793378630.22,all,cam01,alert_opened,INFO,Evento confirmado
+1793378648.405,all,cam02,alert_opened,INFO,Evento confirmado
+1793378742.341,all,cam02,alert_closed,INFO,Regreso a Normal confirmado
+1793378767.94,all,cam02,alert_opened,INFO,Evento confirmado
+1793378774.283,all,cam02,alert_closed,INFO,Regreso a Normal confirmado
+1793378793.587,all,cam02,alert_opened,INFO,Evento confirmado
+1793378803.697,all,cam01,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793378804.042,all,cam01,source_disconnected,INFO,Fuente cerrada
+1793378805.005,all,cam02,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793378805.35,all,cam02,source_disconnected,INFO,Fuente cerrada

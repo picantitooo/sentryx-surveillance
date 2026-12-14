@@ -1,0 +1,15 @@
+wall,process,source_id,event_type,level,message
+1794191794.588,w2,cam01,source_assigned,INFO,Cámara asignada al worker w2
+1794191797.089,w2,cam01,source_connected,INFO,Stream RTSP recibido
+1794191799.387,w2,cam03,source_assigned,INFO,Cámara asignada al worker w2
+1794191801.09,w2,cam03,source_connected,INFO,Stream RTSP recibido
+1794191801.981,w2,cam05,source_assigned,INFO,Cámara asignada al worker w2
+1794191803.067,w2,cam05,source_connected,INFO,Stream RTSP recibido
+1794191807.206,w2,cam08,source_assigned,INFO,Cámara asignada al worker w2
+1794191809.093,w2,cam08,source_connected,INFO,Stream RTSP recibido
+1794192024.885,w2,cam08,alert_opened,INFO,Evento confirmado
+1794192031.234,w2,cam08,alert_closed,INFO,Regreso a Normal confirmado
+1794192104.864,w2,cam01,source_disconnected,INFO,Fuente cerrada
+1794192105.061,w2,cam03,source_disconnected,INFO,Fuente cerrada
+1794192105.256,w2,cam05,source_disconnected,INFO,Fuente cerrada
+1794192105.442,w2,cam08,source_disconnected,INFO,Fuente cerrada

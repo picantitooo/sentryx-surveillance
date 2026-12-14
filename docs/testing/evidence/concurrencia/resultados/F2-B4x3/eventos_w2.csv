@@ -1,0 +1,8 @@
+wall,process,source_id,event_type,level,message
+1793387293.749,w2,cam02,source_assigned,INFO,Cámara asignada al worker w2
+1793387294.728,w2,cam02,source_connected,INFO,Stream RTSP recibido
+1793387308.138,w2,cam02,alert_opened,INFO,Evento confirmado
+1793387397.946,w2,cam02,alert_closed,INFO,Regreso a Normal confirmado
+1793387449.149,w2,cam02,alert_opened,INFO,Evento confirmado
+1793387513.184,w2,cam02,alert_closed,INFO,Regreso a Normal confirmado
+1793387514.247,w2,cam02,source_disconnected,INFO,Fuente cerrada

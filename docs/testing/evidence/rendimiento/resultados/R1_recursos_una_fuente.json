@@ -1,0 +1,80 @@
+{
+  "fase": "R1_recursos_una_fuente",
+  "segundos": 193.0,
+  "camaras": {
+    "fuente1": {
+      "video": "cam07",
+      "worker": "c1",
+      "bloques": 356,
+      "esperados": 362,
+      "pct": 98.4,
+      "descartados": 0,
+      "errores": 0,
+      "fps": 29.7,
+      "muestras": 93,
+      "por_fuente": {
+        "vadclip": 81,
+        "videomae": 12
+      },
+      "cola_ms": {
+        "n": 93,
+        "media": 15.8,
+        "p50": 3.9,
+        "p95": 5.0,
+        "max": 421.9
+      },
+      "inferencia_ms": {
+        "n": 93,
+        "media": 109.8,
+        "p50": 80.1,
+        "p95": 202.2,
+        "max": 396.8
+      },
+      "persistencia_ms": {
+        "n": 93,
+        "media": 347.0,
+        "p50": 344.5,
+        "p95": 353.8,
+        "max": 585.1
+      },
+      "total_backend_ms": {
+        "n": 93,
+        "media": 472.7,
+        "p50": 429.8,
+        "p95": 712.3,
+        "max": 956.6
+      }
+    }
+  },
+  "recursos": {
+    "cpu_nucleos": {
+      "inference": 0.136,
+      "api": 0.003,
+      "c1": 0.204,
+      "c2": 0.004
+    },
+    "ram_max_mb": {
+      "inference": 1076,
+      "api": 123,
+      "c1": 223,
+      "c2": 136
+    },
+    "gpu_media": 20.1,
+    "vram_max_mib": 2680
+  },
+  "reparto": {
+    "fuente1": "c1"
+  },
+  "alertas": [
+    [
+      "closed",
+      "",
+      "Hurto",
+      "2"
+    ]
+  ],
+  "eventos": {
+    "alert_closed/INFO": 2,
+    "alert_opened/INFO": 2
+  }
+}

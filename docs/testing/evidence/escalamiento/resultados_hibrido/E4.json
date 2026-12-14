@@ -1,0 +1,90 @@
+{
+  "nombre": "E4",
+  "segundos": 183.1,
+  "vms": {
+    "sx-w1": "VM deallocated",
+    "sx-w2": "VM deallocated",
+    "sx-w3": "VM running"
+  },
+  "camaras": {
+    "camara1": {
+      "worker": "sx-w3",
+      "bloques": 342,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 99.6
+    },
+    "camara3": {
+      "worker": "sx-w3",
+      "bloques": 342,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 99.6
+    },
+    "camara2": {
+      "worker": "sx-w3",
+      "bloques": 345,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 100.5
+    },
+    "camara4": {
+      "worker": "sx-w3",
+      "bloques": 343,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 99.9
+    }
+  },
+  "nodos": {
+    "w3": {
+      "cpu_media": 0.335,
+      "cpu_max": 0.398,
+      "ram_max_mb": 465,
+      "enviado_mb": 1100.0,
+      "muestras": 14
+    }
+  },
+  "reparto": {
+    "sx-w3": 4
+  },
+  "total": {
+    "camaras": 4,
+    "bloques": 1372,
+    "esperados": 1373,
+    "pct": 99.9,
+    "descartados": 0,
+    "errores": 0
+  },
+  "latencia_ms": {
+    "n": 355,
+    "inf_p50": 934.9,
+    "inf_p95": 1273.6,
+    "proc_p50": 976.2,
+    "proc_p95": 1309.9
+  },
+  "gpu": {
+    "uso_medio": 20.9,
+    "vram_max_mib": 5795
+  },
+  "eventos": {
+    "alert_closed/INFO": 12,
+    "alert_opened/INFO": 12
+  },
+  "alertas": [
+    [
+      "closed",
+      "",
+      "8"
+    ],
+    [
+      "active",
+      "",
+      "4"
+    ]
+  ]
+}

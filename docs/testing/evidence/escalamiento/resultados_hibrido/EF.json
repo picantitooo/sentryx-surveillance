@@ -1,0 +1,161 @@
+{
+  "nombre": "EF",
+  "segundos": 129.6,
+  "vms": {
+    "sx-w1": "VM running",
+    "sx-w2": "VM running",
+    "sx-w3": "VM running"
+  },
+  "camaras": {
+    "camara8": {
+      "worker": "sx-w1",
+      "bloques": 245,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 100.8
+    },
+    "camara7": {
+      "worker": "sx-w1",
+      "bloques": 249,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 102.4
+    },
+    "camara5": {
+      "worker": "sx-w2",
+      "bloques": 242,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 99.6
+    },
+    "camara2": {
+      "worker": "sx-w2",
+      "bloques": 243,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 100.0
+    },
+    "camara3": {
+      "worker": "sx-w2",
+      "bloques": 243,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 100.0
+    },
+    "camara9": {
+      "worker": "sx-w1",
+      "bloques": 246,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 101.2
+    },
+    "camara10": {
+      "worker": "sx-w1",
+      "bloques": 249,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 102.4
+    },
+    "camara11": {
+      "worker": "sx-w1",
+      "bloques": 245,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 100.8
+    },
+    "camara6": {
+      "worker": "sx-w1",
+      "bloques": 246,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 101.2
+    },
+    "camara1": {
+      "worker": "sx-w2",
+      "bloques": 242,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 99.6
+    },
+    "camara4": {
+      "worker": "sx-w2",
+      "bloques": 242,
+      "descartados": 0,
+      "errores": 0,
+      "estado": "receiving",
+      "pct": 99.6
+    }
+  },
+  "nodos": {
+    "w1": {
+      "cpu_media": 0.517,
+      "cpu_max": 0.643,
+      "ram_max_mb": 1018,
+      "enviado_mb": 1070.0,
+      "muestras": 10
+    },
+    "w2": {
+      "cpu_media": 0.421,
+      "cpu_max": 0.487,
+      "ram_max_mb": 916,
+      "enviado_mb": 870.0,
+      "muestras": 10
+    },
+    "w3": {
+      "cpu_media": 0.006,
+      "cpu_max": 0.009,
+      "ram_max_mb": 292,
+      "enviado_mb": 0.5,
+      "muestras": 10
+    }
+  },
+  "reparto": {
+    "sx-w2": 5,
+    "sx-w1": 6
+  },
+  "total": {
+    "camaras": 11,
+    "bloques": 2692,
+    "esperados": 2674,
+    "pct": 100.7,
+    "descartados": 0,
+    "errores": 0
+  },
+  "latencia_ms": {
+    "n": 698,
+    "inf_p50": 1104.7,
+    "inf_p95": 1395.1,
+    "proc_p50": 1159.1,
+    "proc_p95": 1462.0
+  },
+  "gpu": {
+    "uso_medio": 41.0,
+    "vram_max_mib": 7902
+  },
+  "eventos": {
+    "alert_closed/INFO": 22,
+    "alert_opened/INFO": 22
+  },
+  "alertas": [
+    [
+      "closed",
+      "",
+      "11"
+    ],
+    [
+      "active",
+      "",
+      "11"
+    ]
+  ]
+}

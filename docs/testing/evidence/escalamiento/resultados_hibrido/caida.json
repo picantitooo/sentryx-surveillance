@@ -1,0 +1,44 @@
+{
+  "vm": "sx-w3",
+  "afectadas": [
+    "camara1",
+    "camara2",
+    "camara3",
+    "camara4",
+    "camara5",
+    "camara6"
+  ],
+  "recuperadas": {
+    "camara1": {
+      "s": 25.8,
+      "nuevo": "sx-w2"
+    },
+    "camara2": {
+      "s": 25.8,
+      "nuevo": "sx-w2"
+    },
+    "camara3": {
+      "s": 29.9,
+      "nuevo": "sx-w2"
+    },
+    "camara4": {
+      "s": 35.3,
+      "nuevo": "sx-w2"
+    },
+    "camara5": {
+      "s": 35.3,
+      "nuevo": "sx-w2"
+    },
+    "camara6": {
+      "s": 38.0,
+      "nuevo": "sx-w1"
+    }
+  },
+  "tiempo_ultima_s": 38.0,
+  "no_recuperadas": [],
+  "otras_camaras": 5,
+  "reparto_final": {
+    "sx-w1": 6,
+    "sx-w2": 5
+  }
+}

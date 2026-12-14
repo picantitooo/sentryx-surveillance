@@ -1,0 +1,126 @@
+[
+  {
+    "ensayo": 1,
+    "worker_terminado": "c1",
+    "afectadas": [
+      "fuente1"
+    ],
+    "recuperadas": {
+      "fuente1": {
+        "s": 22.6,
+        "nuevo": "c2",
+        "primera_deteccion": "2026-11-09T20:45:27.752897+00:00"
+      }
+    },
+    "recuperacion_ultima_s": 22.6,
+    "no_recuperadas": [],
+    "hueco_detecciones_s": {
+      "fuente1": 20.6
+    },
+    "detecciones_perdidas_estimadas": {
+      "fuente1": 10
+    },
+    "api_peticiones": 22,
+    "api_correctas": 22,
+    "api_disponibilidad_pct": 100.0,
+    "api_latencia_ms": {
+      "n": 22,
+      "media": 1035.0,
+      "p50": 1037.5,
+      "p95": 1056.3,
+      "max": 1061.1
+    },
+    "reparto_despues": {
+      "fuente2": "c2",
+      "fuente1": "c2"
+    }
+  },
+  {
+    "ensayo": 2,
+    "worker_terminado": "c2",
+    "afectadas": [
+      "fuente1",
+      "fuente2"
+    ],
+    "recuperadas": {
+      "fuente1": {
+        "s": 24.0,
+        "nuevo": "c1",
+        "primera_deteccion": "2026-11-09T20:46:40.829113+00:00"
+      },
+      "fuente2": {
+        "s": 27.8,
+        "nuevo": "c1",
+        "primera_deteccion": "2026-11-09T20:46:48.212293+00:00"
+      }
+    },
+    "recuperacion_ultima_s": 27.8,
+    "no_recuperadas": [],
+    "hueco_detecciones_s": {
+      "fuente1": 19.6,
+      "fuente2": 27.0
+    },
+    "detecciones_perdidas_estimadas": {
+      "fuente1": 9,
+      "fuente2": 13
+    },
+    "api_peticiones": 25,
+    "api_correctas": 25,
+    "api_disponibilidad_pct": 100.0,
+    "api_latencia_ms": {
+      "n": 25,
+      "media": 1044.8,
+      "p50": 1047.4,
+      "p95": 1067.6,
+      "max": 1196.0
+    },
+    "reparto_despues": {
+      "fuente1": "c1",
+      "fuente2": "c1"
+    }
+  },
+  {
+    "ensayo": 3,
+    "worker_terminado": "c1",
+    "afectadas": [
+      "fuente1",
+      "fuente2"
+    ],
+    "recuperadas": {
+      "fuente1": {
+        "s": 24.0,
+        "nuevo": "c2",
+        "primera_deteccion": "2026-11-09T20:48:00.963817+00:00"
+      },
+      "fuente2": {
+        "s": 27.8,
+        "nuevo": "c2",
+        "primera_deteccion": "2026-11-09T20:48:07.212197+00:00"
+      }
+    },
+    "recuperacion_ultima_s": 27.8,
+    "no_recuperadas": [],
+    "hueco_detecciones_s": {
+      "fuente1": 20.4,
+      "fuente2": 27.8
+    },
+    "detecciones_perdidas_estimadas": {
+      "fuente1": 10,
+      "fuente2": 13
+    },
+    "api_peticiones": 25,
+    "api_correctas": 25,
+    "api_disponibilidad_pct": 100.0,
+    "api_latencia_ms": {
+      "n": 25,
+      "media": 1043.2,
+      "p50": 1022.9,
+      "p95": 1061.5,
+      "max": 1361.1
+    },
+    "reparto_despues": {
+      "fuente1": "c2",
+      "fuente2": "c2"
+    }
+  }
+]

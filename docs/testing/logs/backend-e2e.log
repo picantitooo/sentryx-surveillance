@@ -1,0 +1,12 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.5, pytest-9.2.0, pluggy-1.7.0 -- <usuario>\AppData\Local\Temp\claude\s\083538956995\scratchpad\bvenv\Scripts\python.exe
+rootdir: <repo>\backend
+configfile: pytest.ini
+plugins: anyio-4.16.0, cov-7.1.0
+collecting ... collected 3 items
+
+tests/e2e/presentation/monitoring/test_camera_inventory.py::test_camera_inventory_register_update_delete_over_http PASSED [ 33%]
+tests/e2e/presentation/monitoring/test_monitoring_flow.py::test_video_inference_detections_closed_alert_and_logs_over_http PASSED [ 66%]
+tests/e2e/presentation/monitoring/test_recovery.py::test_restart_recovers_open_alert_and_preserves_history[open] PASSED [100%]
+
+============================== 3 passed in 7.90s ==============================

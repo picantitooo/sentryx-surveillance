@@ -144,6 +144,7 @@ export async function startTestApplication() {
   ], {
     cwd: projectRoot,
     env: {
+      PUBLIC_CLERK_PUBLISHABLE_KEY: 'pk_test_Y2xlcmsuZXhhbXBsZS50ZXN0JA',
       ...process.env,
       CAMERA_PLAYBACK_URL: 'https://media.example/camera01/',
       INFERENCE_API_URL: backendUrl,

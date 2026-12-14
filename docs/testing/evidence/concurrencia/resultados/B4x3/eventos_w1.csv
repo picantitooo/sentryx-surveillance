@@ -1,0 +1,35 @@
+wall,process,source_id,event_type,level,message
+1793379687.425,w1,cam01,source_assigned,INFO,Cámara asignada al worker w1
+1793379689.334,w1,cam01,source_connected,INFO,Stream RTSP recibido
+1793379696.754,w1,cam04,source_assigned,INFO,Cámara asignada al worker w1
+1793379698.6,w1,cam04,source_connected,INFO,Stream RTSP recibido
+1793379703.548,w1,cam04,alert_opened,INFO,Evento confirmado
+1793379705.398,w1,cam01,alert_opened,INFO,Evento confirmado
+1793379713.901,w1,cam04,alert_closed,INFO,Regreso a Normal confirmado
+1793379728.951,w1,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379734.813,w1,cam01,alert_opened,INFO,Evento confirmado
+1793379738.726,w1,cam04,alert_opened,INFO,Evento confirmado
+1793379750.232,w1,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379751.145,w1,cam04,alert_closed,INFO,Regreso a Normal confirmado
+1793379766.02,w1,cam04,alert_opened,INFO,Evento confirmado
+1793379766.579,w1,cam01,alert_opened,INFO,Evento confirmado
+1793379768.767,w1,cam04,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379771.824,w1,cam04,alert_opened,INFO,Evento confirmado
+1793379776.417,w1,cam04,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379780.421,w1,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379813.222,w1,cam01,alert_opened,INFO,Evento confirmado
+1793379820.692,w1,cam04,alert_opened,INFO,Evento confirmado
+1793379836.484,w1,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379838.237,w1,cam04,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379840.218,w1,cam01,alert_opened,INFO,Evento confirmado
+1793379887.318,w1,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379888.234,w1,cam04,alert_opened,INFO,Evento confirmado
+1793379892.33,w1,cam01,alert_opened,INFO,Evento confirmado
+1793379894.009,w1,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379895.861,w1,cam04,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379899.854,w1,cam04,alert_opened,INFO,Evento confirmado
+1793379903.269,w1,cam01,alert_opened,INFO,Evento confirmado
+1793379910.166,w1,cam04,alert_closed,INFO,Regreso a Normal confirmado
+1793379914.269,w1,cam01,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793379914.607,w1,cam01,source_disconnected,INFO,Fuente cerrada
+1793379915.54,w1,cam04,source_disconnected,INFO,Fuente cerrada

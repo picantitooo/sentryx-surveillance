@@ -1,0 +1,40 @@
+wall,process,source_id,event_type,level,message
+1793388505.878,w1,cam01,source_assigned,INFO,Cámara asignada al worker w1
+1793388507.28,w1,cam01,source_connected,INFO,Stream RTSP recibido
+1793388514.579,w1,cam01,alert_opened,INFO,Evento confirmado
+1793388515.193,w1,cam04,source_assigned,INFO,Cámara asignada al worker w1
+1793388516.224,w1,cam04,source_connected,INFO,Stream RTSP recibido
+1793388549.156,w1,cam04,alert_opened,INFO,Evento confirmado
+1793388583.658,w1,cam04,alert_closed,INFO,Regreso a Normal confirmado
+1793388599.714,w1,cam01,alert_closed,INFO,Regreso a Normal confirmado
+1793388603.951,w1,cam01,alert_opened,INFO,Evento confirmado
+1793388609.179,w1,cam01,alert_interrupted,WARNING,Evento interrumpido: processing_error
+1793388609.531,w1,cam01,inference_error,ERROR,No se pudo procesar la ventana
+1793388611.892,w1,cam04,inference_error,ERROR,No se pudo procesar la ventana
+1793388613.46,w1,cam01,inference_error,ERROR,No se pudo procesar la ventana
+1793388614.928,w1,cam04,inference_error,ERROR,No se pudo procesar la ventana
+1793388616.428,w1,cam01,inference_error,ERROR,No se pudo procesar la ventana
+1793388617.897,w1,cam04,inference_error,ERROR,No se pudo procesar la ventana
+1793388619.399,w1,cam01,inference_error,ERROR,No se pudo procesar la ventana
+1793388620.831,w1,cam04,inference_error,ERROR,No se pudo procesar la ventana
+1793388622.34,w1,cam01,inference_error,ERROR,No se pudo procesar la ventana
+1793388623.784,w1,cam04,inference_error,ERROR,No se pudo procesar la ventana
+1793388625.28,w1,cam01,inference_error,ERROR,No se pudo procesar la ventana
+1793388626.731,w1,cam04,inference_error,ERROR,No se pudo procesar la ventana
+1793388628.227,w1,cam01,inference_error,ERROR,No se pudo procesar la ventana
+1793388629.693,w1,cam04,inference_error,ERROR,No se pudo procesar la ventana
+1793388631.22,w1,cam01,inference_error,ERROR,No se pudo procesar la ventana
+1793388635.864,w1,cam01,alert_opened,INFO,Evento confirmado
+1793388637.369,w1,cam04,alert_opened,INFO,Evento confirmado
+1793388640.552,w1,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793388643.293,w1,cam01,alert_opened,INFO,Evento confirmado
+1793388647.759,w1,cam04,alert_closed,INFO,Regreso a Normal confirmado
+1793388687.963,w1,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793388691.79,w1,cam04,alert_opened,INFO,Evento confirmado
+1793388710.962,w1,cam01,alert_opened,INFO,Evento confirmado
+1793388713.612,w1,cam04,alert_closed,INFO,Regreso a Normal confirmado
+1793388739.231,w1,cam03,source_assigned,INFO,Cámara asignada al worker w1
+1793388739.834,w1,cam01,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793388740.18,w1,cam01,source_disconnected,INFO,Fuente cerrada
+1793388741.13,w1,cam04,source_disconnected,INFO,Fuente cerrada
+1793388742.687,w1,cam03,source_disconnected,INFO,Fuente cerrada

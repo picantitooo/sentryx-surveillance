@@ -1,0 +1,6 @@
+19:48:25 Esquema temporal exp_20261031194824_f2-b7x3-alertas-fp16 creado
+19:48:53 Procesos listos en 12.9 s
+19:49:19 7 cámaras recibiendo en 14.1 s: {'cam01': 'w1', 'cam02': 'w3', 'cam03': 'w2', 'cam04': 'w3', 'cam05': 'w1', 'cam06': 'w2', 'cam07': 'w1'}
+19:49:42 Midiendo 180 s
+19:52:42 Medición terminada; apagando
+19:52:55 Esquema exp_20261031194824_f2-b7x3-alertas-fp16 borrado
