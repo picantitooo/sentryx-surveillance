@@ -15,7 +15,7 @@ Equipo: Windows 11, Python 3.14, Node 24, PostgreSQL 18 local y temporal. Ningun
 | Extremo a extremo | Sí | Flujos completos por HTTP y disponibilidad del video | `backend/tests/e2e`, `tests/e2e` | `logs/backend-e2e.log`, `logs/frontend-e2e-api.log` |
 | Humo | Sí | Comprobar en segundos que el despliegue responde | `tests/smoke` | `logs/smoke-produccion.log` |
 | Carga | Sí | Varios operadores consultando el panel a la vez | `tests/load` (Locust) | `logs/carga-local.log`, `tests/load/results` |
-| Rendimiento y concurrencia | Sí | El análisis de video es en tiempo real y escala por cámaras | `evidence/` | `evidence/{rendimiento,concurrencia,escalamiento}` |
+| Rendimiento y concurrencia | Sí | El análisis de video es en tiempo real y escala por cámaras | [`evidence/`](evidence/README.md) | `evidence/{rendimiento,concurrencia,escalamiento}` |
 | Accesibilidad y rendimiento web | Sí | Panel usado en navegador | Lighthouse | `evidence/lighthouse` |
 | Agentes de IA | **No** | SentriX no usa agentes ni modelos de lenguaje: los modelos son clasificadores de video con salida numérica, que se validan con métricas (sección de modelos del informe) | — | — |
 
