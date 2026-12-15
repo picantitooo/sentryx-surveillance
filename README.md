@@ -201,3 +201,9 @@ en `modelo/`. Los pesos se distribuyen aparte.
 La configuración privada del backend vive en `backend/.env`; el `.env` de la
 raíz pertenece al frontend. Ninguno se versiona. Ejecutar un único proceso del
 backend. Las rutas WebRTC directas corresponden al modo alternativo explícito.
+
+## Licencia
+
+- **Código:** [MIT](LICENSE).
+- **Datos y documentación propios:** [CC BY 4.0](LICENSE-DATA.md). El material de terceros (UCF-Crime, UCA y los modelos
+  base) conserva su licencia.
