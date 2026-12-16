@@ -1,0 +1,2 @@
+import {test,expect} from '../fixtures/test.mjs';
+test('E2E-03 Inventario y permisos de cámaras',async({page,panel},testInfo)=>{await panel.menu('Cámaras'); await expect(page.getByRole('heading',{name:'Inventario de cámaras'})).toBeVisible(); const rows=page.locator('.camera-table tbody tr'); await expect(rows.first()).toBeVisible(); const deletes=page.locator('.camera-table button[title="Eliminar cámara"]'); if(testInfo.project.metadata.role==='admin') await expect(deletes).toHaveCount(await rows.count()); else await expect(deletes).toHaveCount(0);});

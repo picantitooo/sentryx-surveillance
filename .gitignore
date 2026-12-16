@@ -88,5 +88,16 @@ data/*.json
 playwright-report/
 test-results/
 
+# Artefactos reproducibles de QA (no incluir evidencias de ejecuciones locales)
+/qa/.venv/
+/qa/artifacts/
+/qa/allure-results/
+/qa/reports/
+/.qa-cache/
+/.qa-python/
+/storybook-static/
+/qa/pip-*.log
+/chromedriver/
+/reports/
 # Temporales de las mediciones
 docs/testing/evidence/**/pid_*.txt

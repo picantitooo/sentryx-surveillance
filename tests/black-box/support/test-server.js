@@ -38,11 +38,18 @@ export function authenticatedFetch(input, options = {}) {
   return fetch(input, { ...options, headers });
 }
 
-function createMockBackend(cameras, state) {
+function createMockBackend(cameras, state, browserFixtures) {
   return createServer(async (request, response) => {
     const url = new URL(request.url ?? '/', `http://${request.headers.host}`);
     if (request.headers.authorization !== testAuthorization && request.headers['x-api-key'] !== apiKey) {
       sendJson(response, 401, { detail: 'Credencial inválida' }); return;
+    }
+    if (browserFixtures && request.method === 'GET' && url.pathname === '/auth/me') {
+      sendJson(response, 200, { role: 'admin', display_name: 'Cuenta sintética' }); return;
+    }
+    if (browserFixtures && request.method === 'GET' && url.pathname === '/users') {
+      sendJson(response, 200, { items: [{ id: 'synthetic-user', email: 'qa@example.test',
+        display_name: 'Operador sintético', role: 'operator', is_active: true }], total: 1 }); return;
     }
     if (request.method === 'GET' && url.pathname === '/health') {
       if (!state.apiAvailable) {
@@ -124,7 +131,25 @@ async function waitForVite(process, output, timeoutMs = 30_000) {
   throw new Error(`SvelteKit no inició dentro del tiempo esperado.\n${output()}`);
 }
 
-export async function startTestApplication() {
+function runViteBuild(projectRoot, viteEntry, environment) {
+  return new Promise((resolve, reject) => {
+    let output = '';
+    const viteProcess = spawn(process.execPath, [viteEntry, 'build', '--config', 'qa/vite.config.ts'], {
+      cwd: projectRoot,
+      env: environment,
+      stdio: ['ignore', 'pipe', 'pipe']
+    });
+    viteProcess.stdout.on('data', (chunk) => { output += chunk; });
+    viteProcess.stderr.on('data', (chunk) => { output += chunk; });
+    viteProcess.once('error', reject);
+    viteProcess.once('exit', (code) => {
+      if (code === 0) resolve();
+      else reject(new Error(`La compilación QA terminó con código ${code}.\n${output}`));
+    });
+  });
+}
+
+export async function startTestApplication({ browserFixtures = false } = {}) {
   const projectRoot = process.cwd();
   const cameras = [{
     source_id: 'camara1', number: 1, name: 'Entrada', stream_path: 'camera01',
@@ -134,27 +159,41 @@ export async function startTestApplication() {
   const frontendUrl = `http://127.0.0.1:${frontendPort}`;
   const backendUrl = `http://127.0.0.1:${backendPort}`;
   const backendState = { apiAvailable: true, sources: {} };
-  const backendServer = createMockBackend(cameras, backendState);
+  const backendServer = createMockBackend(cameras, backendState, browserFixtures);
   await listen(backendServer, backendPort);
 
   let output = '';
   const viteEntry = join(projectRoot, 'node_modules', 'vite', 'bin', 'vite.js');
+  const frontendEnvironment = {
+    ...process.env,
+    CAMERA_PLAYBACK_URL: 'https://media.example/camera01/',
+    INFERENCE_API_URL: backendUrl,
+    INFERENCE_API_KEY: apiKey
+  };
+  // `vite dev` leaves SvelteKit requests pending in the currently pinned Vite
+  // runtime. Build+preview uses the same SvelteKit app and QA-only Clerk shim,
+  // while providing a stable loopback server for browser fixtures.
+  if (browserFixtures) await runViteBuild(projectRoot, viteEntry, frontendEnvironment);
   const frontendProcess = spawn(process.execPath, [
-    viteEntry, 'dev', '--host', '127.0.0.1', '--port', String(frontendPort), '--strictPort'
+    viteEntry, browserFixtures ? 'preview' : 'dev', '--host', '127.0.0.1', '--port', String(frontendPort), '--strictPort'
   ], {
     cwd: projectRoot,
-    env: {
-      PUBLIC_CLERK_PUBLISHABLE_KEY: 'pk_test_Y2xlcmsuZXhhbXBsZS50ZXN0JA',
-      ...process.env,
-      CAMERA_PLAYBACK_URL: 'https://media.example/camera01/',
-      INFERENCE_API_URL: backendUrl,
-      INFERENCE_API_KEY: apiKey
-    },
+    env: frontendEnvironment,
     stdio: ['ignore', 'pipe', 'pipe']
   });
   frontendProcess.stdout.on('data', (chunk) => { output += chunk; });
   frontendProcess.stderr.on('data', (chunk) => { output += chunk; });
-  await waitForVite(frontendProcess, () => output);
+  try {
+    await waitForVite(frontendProcess, () => output);
+    if (browserFixtures) {
+      const response = await fetch(frontendUrl + '/sign-in', { signal: AbortSignal.timeout(55_000) });
+      if (!response.ok) throw new Error(`El frontend QA respondió HTTP ${response.status}.`);
+    }
+  } catch (error) {
+    frontendProcess.kill();
+    backendServer.close();
+    throw new Error(`No inició el frontend QA: ${error.message}\n${output}`, { cause: error });
+  }
 
   return {
     baseUrl: frontendUrl,

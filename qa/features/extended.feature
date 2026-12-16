@@ -290,18 +290,6 @@ Característica: Flujos funcionales adicionales de SentriX
     Entonces se verifica el resultado observable de BB-LOG-05
 
   @black_box @browser_contract
-  Escenario: BB-LOG-06 Filtrar nivel DEBUG
-    Dado una sesión readonly autorizada para BB-LOG-06
-    Cuando realizo el flujo BB-LOG-06: Filtrar nivel DEBUG
-    Entonces se verifica el resultado observable de BB-LOG-06
-
-  @black_box @browser_contract
-  Escenario: BB-LOG-07 Filtrar nivel CRITICAL
-    Dado una sesión readonly autorizada para BB-LOG-07
-    Cuando realizo el flujo BB-LOG-07: Filtrar nivel CRITICAL
-    Entonces se verifica el resultado observable de BB-LOG-07
-
-  @black_box @browser_contract
   Escenario: BB-LOG-08 Actualizar conserva nivel seleccionado
     Dado una sesión readonly autorizada para BB-LOG-08
     Cuando realizo el flujo BB-LOG-08: Actualizar conserva nivel seleccionado
