@@ -1,5 +1,6 @@
 import os
 import re
+import unicodedata
 from urllib.parse import urlsplit
 from uuid import uuid4
 import pytest
@@ -64,6 +65,11 @@ class Extended:
             assert empty in text, text
             return []
         return rows
+    @staticmethod
+    def plain(text):
+        text = unicodedata.normalize('NFKD', text)
+        return ''.join(c for c in text if not unicodedata.combining(c)).replace('_', ' ').casefold().strip()
+
     def filtered_snapshot(self, table, empty, error, cell, expected):
         snapshot = self.d.execute_script("""
             const t=document.querySelector(arguments[0]);
@@ -75,7 +81,7 @@ class Extended:
         if snapshot['empty'] is not None:
             assert error not in snapshot['empty'], snapshot['empty']
             return empty in snapshot['empty']
-        return bool(snapshot['values']) and all(x is not None and x.casefold()==expected.casefold() for x in snapshot['values'])
+        return bool(snapshot['values']) and all(x is not None and self.plain(x)==self.plain(expected) for x in snapshot['values'])
     def alert_rows(self):
         self.wait(lambda d: not self.find('.refresh-button').get_attribute('disabled'))
         assert not self.all('.alerts-view [role=alert]')

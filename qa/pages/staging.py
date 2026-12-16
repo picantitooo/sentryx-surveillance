@@ -249,12 +249,20 @@ class Staging:
         elif case == 'BB-DET-02':
             assert Select(self.find('main select')).first_selected_option.get_attribute('value') == 'robo'
             assert self.find('input[type="date"]').get_attribute('value')
-            self.wait.until(lambda d: 'Consultando detecciones' not in d.find_element(By.CSS_SELECTOR, 'tbody').text)
-            rows = self.driver.find_elements(By.CSS_SELECTOR, 'tbody tr:has(td strong)')
-            if rows:
-                assert all('robo' in row.text.lower() for row in rows)
-            else:
+            def snapshot(d):
+                try:
+                    body = d.find_element(By.CSS_SELECTOR, 'tbody')
+                    if 'Consultando detecciones' in body.text:
+                        return False
+                    texts = [row.text.lower() for row in d.find_elements(By.CSS_SELECTOR, 'tbody tr:has(td strong)')]
+                    return texts or ['']
+                except StaleElementReferenceException:
+                    return False
+            texts = self.wait.until(snapshot)
+            if texts == ['']:
                 self.words('No hay detecciones para los filtros seleccionados.', 'td')
+            else:
+                assert all('robo' in text for text in texts)
         elif case == 'BB-ALT-02':
             assert self.find('.event-filters input').get_attribute('value') == 'robo'
             assert Select(self.find('.event-filters label:nth-child(2) select')).first_selected_option.get_attribute('value') == 'interrupted'

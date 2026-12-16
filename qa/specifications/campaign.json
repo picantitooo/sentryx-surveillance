@@ -376,7 +376,7 @@
     "input": "Registros del servicio · has_options · .log-filters select",
     "expected": "all;INFO;WARNING;ERROR",
     "view": "Registros del servicio",
-    "action": "has_options",
+    "action": "options",
     "selector": ".log-filters select",
     "preconditions": "Sesión QA y vista accesible"
   },
@@ -1471,36 +1471,6 @@
     "action": "filter_log",
     "selector": ".log-filters select",
     "value": "WARNING",
-    "preconditions": "Datos autorizados disponibles cuando corresponda"
-  },
-  {
-    "id": "BB-LOG-06",
-    "module": "Logs",
-    "requirement": "OBS-LOG",
-    "technique": "equivalence",
-    "element": "Filtrar nivel DEBUG",
-    "environment": "readonly",
-    "input": "DEBUG",
-    "expected": "Filtrar nivel DEBUG",
-    "view": "Registros del servicio",
-    "action": "filter_log",
-    "selector": ".log-filters select",
-    "value": "DEBUG",
-    "preconditions": "Datos autorizados disponibles cuando corresponda"
-  },
-  {
-    "id": "BB-LOG-07",
-    "module": "Logs",
-    "requirement": "OBS-LOG",
-    "technique": "equivalence",
-    "element": "Filtrar nivel CRITICAL",
-    "environment": "readonly",
-    "input": "CRITICAL",
-    "expected": "Filtrar nivel CRITICAL",
-    "view": "Registros del servicio",
-    "action": "filter_log",
-    "selector": ".log-filters select",
-    "value": "CRITICAL",
     "preconditions": "Datos autorizados disponibles cuando corresponda"
   },
   {

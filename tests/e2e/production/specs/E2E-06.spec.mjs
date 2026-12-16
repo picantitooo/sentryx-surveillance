@@ -1,0 +1,2 @@
+import {test,expect} from '../fixtures/test.mjs';
+test('E2E-06 Filtrar registros WARNING',async({page,panel},testInfo)=>{await panel.response('/api/service-logs',()=>panel.menu('Registros del servicio')); const select=page.getByLabel('Nivel'); await panel.response('/api/service-logs',()=>select.selectOption('WARNING')); await panel.table('.logs-table','.log-level','WARNING','No hay registros');});
