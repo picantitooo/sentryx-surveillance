@@ -1,0 +1,1418 @@
+Error procesando ventana de ecaeda3b-b803-40e8-ba30-628c2258120c
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\http11.py", line 136, in handle_request
+    raise exc
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+        self.READ_NUM_BYTES, timeout=timeout
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 126, in read
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadError: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 26, in run
+    result = await asyncio.to_thread(execute)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 23, in execute
+    return runtime.predict_frames([sample[0] for sample in samples], samples[-1][1])
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\bootstrap.py", line 85, in <lambda>
+    app.state.predictor.predict_frames(frames, timestamp)).model_dump(exclude_none=True),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 32, in predict_frames
+    return self.predict_bgr([frame.to_ndarray(format="bgr24") for frame in frames], timestamp)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 29, in predict_bgr
+    return self.predict_clip(crop_clip(frames, self.helpers, self.size), timestamp)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 21, in predict_clip
+    response = self.client.post("/infer", content=clip.tobytes(), params={"timestamp": timestamp},
+                                headers={"Content-Type": "application/octet-stream"})
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+           ~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<11 lines>...
+        extensions=extensions,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadError: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+Error procesando ventana de ab5cbe21-1fc2-47d8-923d-d0e3455c99b2
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 26, in run
+    result = await asyncio.to_thread(execute)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 23, in execute
+    return runtime.predict_frames([sample[0] for sample in samples], samples[-1][1])
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\bootstrap.py", line 85, in <lambda>
+    app.state.predictor.predict_frames(frames, timestamp)).model_dump(exclude_none=True),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 32, in predict_frames
+    return self.predict_bgr([frame.to_ndarray(format="bgr24") for frame in frames], timestamp)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 29, in predict_bgr
+    return self.predict_clip(crop_clip(frames, self.helpers, self.size), timestamp)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 21, in predict_clip
+    response = self.client.post("/infer", content=clip.tobytes(), params={"timestamp": timestamp},
+                                headers={"Content-Type": "application/octet-stream"})
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+           ~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<11 lines>...
+        extensions=extensions,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+Error procesando ventana de ecaeda3b-b803-40e8-ba30-628c2258120c
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 26, in run
+    result = await asyncio.to_thread(execute)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 23, in execute
+    return runtime.predict_frames([sample[0] for sample in samples], samples[-1][1])
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\bootstrap.py", line 85, in <lambda>
+    app.state.predictor.predict_frames(frames, timestamp)).model_dump(exclude_none=True),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 32, in predict_frames
+    return self.predict_bgr([frame.to_ndarray(format="bgr24") for frame in frames], timestamp)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 29, in predict_bgr
+    return self.predict_clip(crop_clip(frames, self.helpers, self.size), timestamp)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 21, in predict_clip
+    response = self.client.post("/infer", content=clip.tobytes(), params={"timestamp": timestamp},
+                                headers={"Content-Type": "application/octet-stream"})
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+           ~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<11 lines>...
+        extensions=extensions,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+Error procesando ventana de ab5cbe21-1fc2-47d8-923d-d0e3455c99b2
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 26, in run
+    result = await asyncio.to_thread(execute)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 23, in execute
+    return runtime.predict_frames([sample[0] for sample in samples], samples[-1][1])
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\bootstrap.py", line 85, in <lambda>
+    app.state.predictor.predict_frames(frames, timestamp)).model_dump(exclude_none=True),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 32, in predict_frames
+    return self.predict_bgr([frame.to_ndarray(format="bgr24") for frame in frames], timestamp)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 29, in predict_bgr
+    return self.predict_clip(crop_clip(frames, self.helpers, self.size), timestamp)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 21, in predict_clip
+    response = self.client.post("/infer", content=clip.tobytes(), params={"timestamp": timestamp},
+                                headers={"Content-Type": "application/octet-stream"})
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+           ~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<11 lines>...
+        extensions=extensions,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+Error procesando ventana de ecaeda3b-b803-40e8-ba30-628c2258120c
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 26, in run
+    result = await asyncio.to_thread(execute)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 23, in execute
+    return runtime.predict_frames([sample[0] for sample in samples], samples[-1][1])
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\bootstrap.py", line 85, in <lambda>
+    app.state.predictor.predict_frames(frames, timestamp)).model_dump(exclude_none=True),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 32, in predict_frames
+    return self.predict_bgr([frame.to_ndarray(format="bgr24") for frame in frames], timestamp)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 29, in predict_bgr
+    return self.predict_clip(crop_clip(frames, self.helpers, self.size), timestamp)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 21, in predict_clip
+    response = self.client.post("/infer", content=clip.tobytes(), params={"timestamp": timestamp},
+                                headers={"Content-Type": "application/octet-stream"})
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+           ~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<11 lines>...
+        extensions=extensions,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+Error procesando ventana de ab5cbe21-1fc2-47d8-923d-d0e3455c99b2
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 26, in run
+    result = await asyncio.to_thread(execute)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 23, in execute
+    return runtime.predict_frames([sample[0] for sample in samples], samples[-1][1])
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\bootstrap.py", line 85, in <lambda>
+    app.state.predictor.predict_frames(frames, timestamp)).model_dump(exclude_none=True),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 32, in predict_frames
+    return self.predict_bgr([frame.to_ndarray(format="bgr24") for frame in frames], timestamp)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 29, in predict_bgr
+    return self.predict_clip(crop_clip(frames, self.helpers, self.size), timestamp)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 21, in predict_clip
+    response = self.client.post("/infer", content=clip.tobytes(), params={"timestamp": timestamp},
+                                headers={"Content-Type": "application/octet-stream"})
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+           ~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<11 lines>...
+        extensions=extensions,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+Error procesando ventana de ecaeda3b-b803-40e8-ba30-628c2258120c
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 26, in run
+    result = await asyncio.to_thread(execute)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 23, in execute
+    return runtime.predict_frames([sample[0] for sample in samples], samples[-1][1])
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\bootstrap.py", line 85, in <lambda>
+    app.state.predictor.predict_frames(frames, timestamp)).model_dump(exclude_none=True),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 32, in predict_frames
+    return self.predict_bgr([frame.to_ndarray(format="bgr24") for frame in frames], timestamp)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 29, in predict_bgr
+    return self.predict_clip(crop_clip(frames, self.helpers, self.size), timestamp)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 21, in predict_clip
+    response = self.client.post("/infer", content=clip.tobytes(), params={"timestamp": timestamp},
+                                headers={"Content-Type": "application/octet-stream"})
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+           ~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<11 lines>...
+        extensions=extensions,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+Error procesando ventana de ab5cbe21-1fc2-47d8-923d-d0e3455c99b2
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 26, in run
+    result = await asyncio.to_thread(execute)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 23, in execute
+    return runtime.predict_frames([sample[0] for sample in samples], samples[-1][1])
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\bootstrap.py", line 85, in <lambda>
+    app.state.predictor.predict_frames(frames, timestamp)).model_dump(exclude_none=True),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 32, in predict_frames
+    return self.predict_bgr([frame.to_ndarray(format="bgr24") for frame in frames], timestamp)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 29, in predict_bgr
+    return self.predict_clip(crop_clip(frames, self.helpers, self.size), timestamp)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 21, in predict_clip
+    response = self.client.post("/infer", content=clip.tobytes(), params={"timestamp": timestamp},
+                                headers={"Content-Type": "application/octet-stream"})
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+           ~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<11 lines>...
+        extensions=extensions,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+Error procesando ventana de ecaeda3b-b803-40e8-ba30-628c2258120c
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 26, in run
+    result = await asyncio.to_thread(execute)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 23, in execute
+    return runtime.predict_frames([sample[0] for sample in samples], samples[-1][1])
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\bootstrap.py", line 85, in <lambda>
+    app.state.predictor.predict_frames(frames, timestamp)).model_dump(exclude_none=True),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 32, in predict_frames
+    return self.predict_bgr([frame.to_ndarray(format="bgr24") for frame in frames], timestamp)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 29, in predict_bgr
+    return self.predict_clip(crop_clip(frames, self.helpers, self.size), timestamp)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 21, in predict_clip
+    response = self.client.post("/infer", content=clip.tobytes(), params={"timestamp": timestamp},
+                                headers={"Content-Type": "application/octet-stream"})
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+           ~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<11 lines>...
+        extensions=extensions,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+Error procesando ventana de ab5cbe21-1fc2-47d8-923d-d0e3455c99b2
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 26, in run
+    result = await asyncio.to_thread(execute)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 23, in execute
+    return runtime.predict_frames([sample[0] for sample in samples], samples[-1][1])
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\bootstrap.py", line 85, in <lambda>
+    app.state.predictor.predict_frames(frames, timestamp)).model_dump(exclude_none=True),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 32, in predict_frames
+    return self.predict_bgr([frame.to_ndarray(format="bgr24") for frame in frames], timestamp)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 29, in predict_bgr
+    return self.predict_clip(crop_clip(frames, self.helpers, self.size), timestamp)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 21, in predict_clip
+    response = self.client.post("/infer", content=clip.tobytes(), params={"timestamp": timestamp},
+                                headers={"Content-Type": "application/octet-stream"})
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+           ~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<11 lines>...
+        extensions=extensions,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+Error procesando ventana de ecaeda3b-b803-40e8-ba30-628c2258120c
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 26, in run
+    result = await asyncio.to_thread(execute)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 23, in execute
+    return runtime.predict_frames([sample[0] for sample in samples], samples[-1][1])
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\bootstrap.py", line 85, in <lambda>
+    app.state.predictor.predict_frames(frames, timestamp)).model_dump(exclude_none=True),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 32, in predict_frames
+    return self.predict_bgr([frame.to_ndarray(format="bgr24") for frame in frames], timestamp)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 29, in predict_bgr
+    return self.predict_clip(crop_clip(frames, self.helpers, self.size), timestamp)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 21, in predict_clip
+    response = self.client.post("/infer", content=clip.tobytes(), params={"timestamp": timestamp},
+                                headers={"Content-Type": "application/octet-stream"})
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+           ~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<11 lines>...
+        extensions=extensions,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+Error procesando ventana de ab5cbe21-1fc2-47d8-923d-d0e3455c99b2
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 26, in run
+    result = await asyncio.to_thread(execute)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 23, in execute
+    return runtime.predict_frames([sample[0] for sample in samples], samples[-1][1])
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\bootstrap.py", line 85, in <lambda>
+    app.state.predictor.predict_frames(frames, timestamp)).model_dump(exclude_none=True),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 32, in predict_frames
+    return self.predict_bgr([frame.to_ndarray(format="bgr24") for frame in frames], timestamp)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 29, in predict_bgr
+    return self.predict_clip(crop_clip(frames, self.helpers, self.size), timestamp)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 21, in predict_clip
+    response = self.client.post("/infer", content=clip.tobytes(), params={"timestamp": timestamp},
+                                headers={"Content-Type": "application/octet-stream"})
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+           ~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<11 lines>...
+        extensions=extensions,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+Error procesando ventana de ecaeda3b-b803-40e8-ba30-628c2258120c
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 26, in run
+    result = await asyncio.to_thread(execute)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 23, in execute
+    return runtime.predict_frames([sample[0] for sample in samples], samples[-1][1])
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\bootstrap.py", line 85, in <lambda>
+    app.state.predictor.predict_frames(frames, timestamp)).model_dump(exclude_none=True),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 32, in predict_frames
+    return self.predict_bgr([frame.to_ndarray(format="bgr24") for frame in frames], timestamp)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 29, in predict_bgr
+    return self.predict_clip(crop_clip(frames, self.helpers, self.size), timestamp)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 21, in predict_clip
+    response = self.client.post("/infer", content=clip.tobytes(), params={"timestamp": timestamp},
+                                headers={"Content-Type": "application/octet-stream"})
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+           ~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<11 lines>...
+        extensions=extensions,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+Error procesando ventana de ab5cbe21-1fc2-47d8-923d-d0e3455c99b2
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 26, in run
+    result = await asyncio.to_thread(execute)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 23, in execute
+    return runtime.predict_frames([sample[0] for sample in samples], samples[-1][1])
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\bootstrap.py", line 85, in <lambda>
+    app.state.predictor.predict_frames(frames, timestamp)).model_dump(exclude_none=True),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 32, in predict_frames
+    return self.predict_bgr([frame.to_ndarray(format="bgr24") for frame in frames], timestamp)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 29, in predict_bgr
+    return self.predict_clip(crop_clip(frames, self.helpers, self.size), timestamp)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 21, in predict_clip
+    response = self.client.post("/infer", content=clip.tobytes(), params={"timestamp": timestamp},
+                                headers={"Content-Type": "application/octet-stream"})
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+           ~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<11 lines>...
+        extensions=extensions,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+Error procesando ventana de ecaeda3b-b803-40e8-ba30-628c2258120c
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 26, in run
+    result = await asyncio.to_thread(execute)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\application\processing.py", line 23, in execute
+    return runtime.predict_frames([sample[0] for sample in samples], samples[-1][1])
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\bootstrap.py", line 85, in <lambda>
+    app.state.predictor.predict_frames(frames, timestamp)).model_dump(exclude_none=True),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 32, in predict_frames
+    return self.predict_bgr([frame.to_ndarray(format="bgr24") for frame in frames], timestamp)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 29, in predict_bgr
+    return self.predict_clip(crop_clip(frames, self.helpers, self.size), timestamp)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\prueba_inferencia\backend\app\infrastructure\inference\remote.py", line 21, in predict_clip
+    response = self.client.post("/infer", content=clip.tobytes(), params={"timestamp": timestamp},
+                                headers={"Content-Type": "application/octet-stream"})
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1144, in post
+    return self.request(
+           ~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<11 lines>...
+        extensions=extensions,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "<usuario>\OneDrive\Documentos2016\TI\entrega_backend\.venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [WinError 10061] No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión

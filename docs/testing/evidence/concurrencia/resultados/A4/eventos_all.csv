@@ -1,0 +1,37 @@
+wall,process,source_id,event_type,level,message
+1793378843.871,all,cam01,source_connected,INFO,Stream RTSP recibido
+1793378844.217,all,cam02,source_connected,INFO,Stream RTSP recibido
+1793378846.792,all,cam03,source_connected,INFO,Stream RTSP recibido
+1793378847.888,all,cam04,source_connected,INFO,Stream RTSP recibido
+1793378848.891,all,cam01,alert_opened,INFO,Evento confirmado
+1793378849.473,all,cam02,alert_opened,INFO,Evento confirmado
+1793378851.926,all,cam03,alert_opened,INFO,Evento confirmado
+1793378852.801,all,cam04,alert_opened,INFO,Evento confirmado
+1793378859.964,all,cam02,alert_closed,INFO,Regreso a Normal confirmado
+1793378863.474,all,cam04,alert_closed,INFO,Regreso a Normal confirmado
+1793378872.614,all,cam02,alert_opened,INFO,Evento confirmado
+1793378879.46,all,cam03,alert_closed,INFO,Regreso a Normal confirmado
+1793378883.297,all,cam02,alert_closed,INFO,Regreso a Normal confirmado
+1793378885.949,all,cam03,alert_opened,INFO,Evento confirmado
+1793378900.824,all,cam03,alert_closed,INFO,Regreso a Normal confirmado
+1793378916.873,all,cam04,alert_opened,INFO,Evento confirmado
+1793378919.968,all,cam03,alert_opened,INFO,Evento confirmado
+1793378929.691,all,cam04,alert_closed,INFO,Regreso a Normal confirmado
+1793378940.869,all,cam02,alert_opened,INFO,Evento confirmado
+1793378972.246,all,cam04,alert_opened,INFO,Evento confirmado
+1793378981.849,all,cam03,alert_closed,INFO,Regreso a Normal confirmado
+1793378986.115,all,cam03,alert_opened,INFO,Evento confirmado
+1793378993.678,all,cam04,alert_closed,INFO,Regreso a Normal confirmado
+1793379001.009,all,cam03,alert_closed,INFO,Regreso a Normal confirmado
+1793379018.12,all,cam03,alert_opened,INFO,Evento confirmado
+1793379021.328,all,cam04,alert_opened,INFO,Evento confirmado
+1793379036.957,all,cam02,alert_closed,INFO,Regreso a Normal confirmado
+1793379043.35,all,cam02,alert_opened,INFO,Evento confirmado
+1793379054.158,all,cam01,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793379054.5,all,cam01,source_disconnected,INFO,Fuente cerrada
+1793379055.555,all,cam02,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793379055.905,all,cam02,source_disconnected,INFO,Fuente cerrada
+1793379056.854,all,cam03,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793379057.196,all,cam03,source_disconnected,INFO,Fuente cerrada
+1793379058.156,all,cam04,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793379058.499,all,cam04,source_disconnected,INFO,Fuente cerrada

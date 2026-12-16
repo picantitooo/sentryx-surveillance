@@ -1,0 +1,14 @@
+# MediaMTX local para cámaras simuladas: solo RTSP en 127.0.0.1:8554, sin autenticación.
+logLevel: warn
+rtsp: yes
+rtspAddress: 127.0.0.1:8554
+rtspTransports: [tcp]
+rtmp: no
+hls: no
+webrtc: no
+srt: no
+api: no
+metrics: no
+playback: no
+paths:
+  all_others:

@@ -1,0 +1,136 @@
+{
+  "fase": "R2_recursos_dos_fuentes",
+  "segundos": 193.2,
+  "camaras": {
+    "fuente1": {
+      "video": "cam07",
+      "worker": "c1",
+      "bloques": 359,
+      "esperados": 362,
+      "pct": 99.1,
+      "descartados": 0,
+      "errores": 0,
+      "fps": 29.8,
+      "muestras": 92,
+      "por_fuente": {
+        "vadclip": 80,
+        "videomae": 12
+      },
+      "cola_ms": {
+        "n": 92,
+        "media": 10.7,
+        "p50": 3.9,
+        "p95": 4.3,
+        "max": 354.5
+      },
+      "inferencia_ms": {
+        "n": 92,
+        "media": 75.0,
+        "p50": 66.1,
+        "p95": 149.2,
+        "max": 202.4
+      },
+      "persistencia_ms": {
+        "n": 92,
+        "media": 349.0,
+        "p50": 345.9,
+        "p95": 373.9,
+        "max": 431.5
+      },
+      "total_backend_ms": {
+        "n": 92,
+        "media": 434.8,
+        "p50": 417.4,
+        "p95": 521.1,
+        "max": 883.6
+      }
+    },
+    "fuente2": {
+      "video": "cam02",
+      "worker": "c2",
+      "bloques": 358,
+      "esperados": 362,
+      "pct": 98.8,
+      "descartados": 0,
+      "errores": 0,
+      "fps": 29.8,
+      "muestras": 94,
+      "por_fuente": {
+        "videomae": 84,
+        "vadclip": 10
+      },
+      "cola_ms": {
+        "n": 94,
+        "media": 19.6,
+        "p50": 4.1,
+        "p95": 4.8,
+        "max": 634.6
+      },
+      "inferencia_ms": {
+        "n": 94,
+        "media": 215.4,
+        "p50": 206.8,
+        "p95": 415.4,
+        "max": 484.0
+      },
+      "persistencia_ms": {
+        "n": 94,
+        "media": 343.2,
+        "p50": 342.2,
+        "p95": 350.7,
+        "max": 357.9
+      },
+      "total_backend_ms": {
+        "n": 94,
+        "media": 578.4,
+        "p50": 559.4,
+        "p95": 802.6,
+        "max": 1128.7
+      }
+    }
+  },
+  "recursos": {
+    "cpu_nucleos": {
+      "inference": 0.168,
+      "api": 0.002,
+      "c1": 0.215,
+      "c2": 0.218
+    },
+    "ram_max_mb": {
+      "inference": 1098,
+      "api": 123,
+      "c1": 229,
+      "c2": 245
+    },
+    "gpu_media": 19.0,
+    "vram_max_mib": 3137
+  },
+  "reparto": {
+    "fuente2": "c2",
+    "fuente1": "c1"
+  },
+  "alertas": [
+    [
+      "active",
+      "",
+      "Robo",
+      "1"
+    ],
+    [
+      "closed",
+      "",
+      "Hurto",
+      "2"
+    ],
+    [
+      "closed",
+      "",
+      "Robo",
+      "2"
+    ]
+  ],
+  "eventos": {
+    "alert_closed/INFO": 5,
+    "alert_opened/INFO": 5
+  }
+}

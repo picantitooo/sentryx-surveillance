@@ -1,0 +1,6 @@
+
+> centinela-camaras@0.0.1 check
+> svelte-kit sync && svelte-check --tsconfig ./tsconfig.json
+
+1797260908167 START "<repo>"
+1797260908170 COMPLETED 449 FILES 0 ERRORS 0 WARNINGS 0 FILES_WITH_PROBLEMS

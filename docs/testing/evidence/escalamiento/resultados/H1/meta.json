@@ -1,0 +1,30 @@
+{
+  "name": "H1",
+  "nodes": 1,
+  "cameras": 4,
+  "capacity": 4,
+  "paths": [
+    "camera03"
+  ],
+  "duration": 240,
+  "warmup": 20,
+  "memory": "4g",
+  "cpus": 0,
+  "schema": "exp_20261108211029_h1",
+  "backend": "prueba_inferencia",
+  "phases": [
+    {
+      "label": "1 nodos",
+      "start": 1794190295.6563747,
+      "end": 1794190535.656649,
+      "active": [
+        "w1"
+      ],
+      "expected_cameras": 4
+    }
+  ],
+  "events": [],
+  "clock_offset": {
+    "w1": 1.262
+  }
+}

@@ -1,0 +1,55 @@
+wall,process,source_id,event_type,level,message
+1793379967.454,w1,cam03,source_assigned,INFO,Cámara asignada al worker w1
+1793379970.191,w1,cam03,source_connected,INFO,Stream RTSP recibido
+1793379973.952,w1,cam06,source_assigned,INFO,Cámara asignada al worker w1
+1793379976.693,w1,cam06,source_connected,INFO,Stream RTSP recibido
+1793379979.374,w1,cam03,alert_opened,INFO,Evento confirmado
+1793379982.543,w1,cam06,alert_opened,INFO,Evento confirmado
+1793379997.662,w1,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379998.238,w1,cam06,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380005.525,w1,cam06,alert_opened,INFO,Evento confirmado
+1793380008.541,w1,cam06,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380019.634,w1,cam03,alert_opened,INFO,Evento confirmado
+1793380025.287,w1,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380026.655,w1,cam06,alert_opened,INFO,Evento confirmado
+1793380032.007,w1,cam06,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380032.586,w1,cam03,alert_opened,INFO,Evento confirmado
+1793380040.301,w1,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380041.107,w1,cam06,alert_opened,INFO,Evento confirmado
+1793380044.538,w1,cam06,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380055.878,w1,cam03,alert_opened,INFO,Evento confirmado
+1793380056.46,w1,cam06,alert_opened,INFO,Evento confirmado
+1793380059.68,w1,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380059.91,w1,cam06,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380062.045,w1,cam06,alert_opened,INFO,Evento confirmado
+1793380067.53,w1,cam03,alert_opened,INFO,Evento confirmado
+1793380071.326,w1,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380072.122,w1,cam06,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380085.97,w1,cam06,alert_opened,INFO,Evento confirmado
+1793380089.547,w1,cam06,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380123.618,w1,cam03,alert_opened,INFO,Evento confirmado
+1793380127.258,w1,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380134.97,w1,cam06,alert_opened,INFO,Evento confirmado
+1793380139.727,w1,cam06,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380146.803,w1,cam03,alert_opened,INFO,Evento confirmado
+1793380149.42,w1,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380153.509,w1,cam03,alert_opened,INFO,Evento confirmado
+1793380159.842,w1,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380160.873,w1,cam06,alert_opened,INFO,Evento confirmado
+1793380167.127,w1,cam06,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380167.934,w1,cam03,alert_opened,INFO,Evento confirmado
+1793380170.321,w1,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380177.327,w1,cam06,alert_opened,INFO,Evento confirmado
+1793380181.228,w1,cam06,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380188.499,w1,cam03,alert_opened,INFO,Evento confirmado
+1793380192.233,w1,cam02,source_assigned,INFO,Cámara asignada al worker w1
+1793380194.986,w1,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793380195.159,w1,cam02,source_connected,INFO,Stream RTSP recibido
+1793380197.571,w1,cam06,alert_opened,INFO,Evento confirmado
+1793380198.169,w1,cam05,source_assigned,INFO,Cámara asignada al worker w1
+1793380199.718,w1,cam03,source_disconnected,INFO,Fuente cerrada
+1793380199.962,w1,cam05,source_connected,INFO,Stream RTSP recibido
+1793380200.654,w1,cam06,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793380200.99,w1,cam06,source_disconnected,INFO,Fuente cerrada
+1793380201.924,w1,cam02,source_disconnected,INFO,Fuente cerrada
+1793380202.855,w1,cam05,source_disconnected,INFO,Fuente cerrada

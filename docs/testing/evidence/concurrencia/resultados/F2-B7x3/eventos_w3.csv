@@ -1,0 +1,19 @@
+wall,process,source_id,event_type,level,message
+1793387568.241,w3,cam03,source_assigned,INFO,Cámara asignada al worker w3
+1793387569.589,w3,cam03,source_connected,INFO,Stream RTSP recibido
+1793387574.444,w3,cam06,source_assigned,INFO,Cámara asignada al worker w3
+1793387576.173,w3,cam06,source_connected,INFO,Stream RTSP recibido
+1793387578.753,w3,cam03,alert_opened,INFO,Evento confirmado
+1793387581.559,w3,cam06,alert_opened,INFO,Evento confirmado
+1793387638.919,w3,cam03,alert_closed,INFO,Regreso a Normal confirmado
+1793387644.878,w3,cam03,alert_opened,INFO,Evento confirmado
+1793387660.275,w3,cam03,alert_closed,INFO,Regreso a Normal confirmado
+1793387677.11,w3,cam03,alert_opened,INFO,Evento confirmado
+1793387736.943,w3,cam03,alert_closed,INFO,Regreso a Normal confirmado
+1793387745.296,w3,cam03,alert_opened,INFO,Evento confirmado
+1793387760.212,w3,cam03,alert_closed,INFO,Regreso a Normal confirmado
+1793387777.121,w3,cam03,alert_opened,INFO,Evento confirmado
+1793387791.824,w3,cam03,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793387792.168,w3,cam03,source_disconnected,INFO,Fuente cerrada
+1793387794.436,w3,cam06,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793387794.78,w3,cam06,source_disconnected,INFO,Fuente cerrada

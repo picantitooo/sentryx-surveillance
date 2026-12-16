@@ -1,0 +1,6 @@
+12:15:32 Esquema temporal exp_20261030121531_b4x2 creado
+12:15:58 Procesos listos en 11.3 s
+12:16:18 4 cámaras recibiendo en 12.1 s: {'cam01': 'w2', 'cam02': 'w1', 'cam03': 'w2', 'cam04': 'w1'}
+12:16:40 Midiendo 180 s
+12:19:41 Medición terminada; apagando
+12:19:51 Esquema exp_20261030121531_b4x2 borrado

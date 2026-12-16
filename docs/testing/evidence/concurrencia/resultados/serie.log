@@ -1,0 +1,77 @@
+﻿=== A1 ===
+11:38:47 Esquema temporal exp_20261030113846_a1 creado
+11:39:11 Procesos listos en 8.5 s
+11:39:16 1 cámaras recibiendo en 4.8 s: {'cam01': None}
+11:39:37 Midiendo 180 s
+11:42:38 Medición terminada; apagando
+11:42:40 Esquema exp_20261030113846_a1 borrado
+=== A2 ===
+11:42:52 Esquema temporal exp_20261030114251_a2 creado
+11:43:15 Procesos listos en 8.0 s
+11:43:21 2 cámaras recibiendo en 4.4 s: {'cam01': None, 'cam02': None}
+11:43:42 Midiendo 180 s
+11:46:42 Medición terminada; apagando
+11:46:46 Esquema exp_20261030114251_a2 borrado
+=== A4 ===
+11:46:58 Esquema temporal exp_20261030114657_a4 creado
+11:47:21 Procesos listos en 8.5 s
+11:47:30 4 cámaras recibiendo en 5.7 s: {'cam01': None, 'cam02': None, 'cam03': None, 'cam04': None}
+11:47:53 Midiendo 180 s
+11:50:53 Medición terminada; apagando
+11:51:00 Esquema exp_20261030114657_a4 borrado
+=== A7 ===
+11:51:11 Esquema temporal exp_20261030115110_a7 creado
+11:51:34 Procesos listos en 8.5 s
+11:51:44 7 cámaras recibiendo en 3.8 s: {'cam01': None, 'cam02': None, 'cam03': None, 'cam04': None, 'cam05': None, 'cam06': None, 'cam07': None}
+11:52:08 Midiendo 180 s
+11:55:08 Medición terminada; apagando
+11:55:20 Esquema exp_20261030115110_a7 borrado
+=== B4x2 ===
+11:55:31 Esquema temporal exp_20261030115531_b4x2 creado
+11:56:00 Esquema exp_20261030115531_b4x2 borrado
+python.exe : Traceback (most recent call last):
+En <usuario>\OneDrive\Documentos2016\TI\archivo_local\experimento_concurrencia\serie.ps1: 15 Carácter: 9
++         & $python @argumentos
++         ~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\experimento_concurrencia\run_experiment.py", line 276, 
+in <module>
+    main()
+    ~~~~^^
+  File "<usuario>\OneDrive\Documentos2016\TI\archivo_local\experimento_concurrencia\run_experiment.py", line 202, 
+in main
+    raise RuntimeError(f"El proceso {label} terminó al arrancar; ver proceso_{label}.log")
+RuntimeError: El proceso api terminó al arrancar; ver proceso_api.log
+!!! B4x2 terminÃ³ con cÃ³digo 1
+=== B7x2 ===
+11:56:12 Esquema temporal exp_20261030115611_b7x2 creado
+11:56:37 Procesos listos en 10.6 s
+11:57:04 7 cámaras recibiendo en 13.1 s: {'cam01': 'w2', 'cam02': 'w1', 'cam03': 'w2', 'cam04': 'w1', 'cam05': 'w2', 'cam06': 'w1', 'cam07': 'w2'}
+11:57:27 Midiendo 180 s
+12:00:28 Medición terminada; apagando
+12:00:44 Esquema exp_20261030115611_b7x2 borrado
+=== B4x3 ===
+12:00:56 Esquema temporal exp_20261030120055_b4x3 creado
+12:01:23 Procesos listos en 12.2 s
+12:01:43 4 cámaras recibiendo en 12.2 s: {'cam01': 'w1', 'cam02': 'w3', 'cam03': 'w2', 'cam04': 'w1'}
+12:02:05 Midiendo 180 s
+12:05:06 Medición terminada; apagando
+12:05:18 Esquema exp_20261030120055_b4x3 borrado
+=== B7x3 ===
+12:05:29 Esquema temporal exp_20261030120528_b7x3 creado
+12:05:58 Procesos listos en 13.4 s
+12:06:24 7 cámaras recibiendo en 12.8 s: {'cam01': 'w2', 'cam02': 'w3', 'cam03': 'w1', 'cam04': 'w2', 'cam05': 'w3', 'cam06': 'w1', 'cam07': 'w2'}
+12:06:47 Midiendo 180 s
+12:09:47 Medición terminada; apagando
+12:10:05 Esquema exp_20261030120528_b7x3 borrado
+=== C6x3 ===
+12:10:17 Esquema temporal exp_20261030121016_c6x3 creado
+12:10:45 Procesos listos en 12.9 s
+12:11:08 6 cámaras recibiendo en 11.8 s: {'cam01': 'w1', 'cam02': 'w3', 'cam03': 'w2', 'cam04': 'w1', 'cam05': 'w3', 'cam06': 'w2'}
+12:11:31 Midiendo 180 s
+12:13:06 Worker w3 terminado de golpe; tenía ['cam02', 'cam05']
+12:13:35 Cámaras reasignadas en 29.3 s
+12:14:32 Medición terminada; apagando
+12:14:45 Esquema exp_20261030121016_c6x3 borrado

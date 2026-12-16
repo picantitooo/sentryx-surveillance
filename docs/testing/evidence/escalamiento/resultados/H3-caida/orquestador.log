@@ -1,0 +1,9 @@
+21:29:12 Esquema temporal exp_20261108212911_h3_caida creado
+21:29:21 Servidor de inferencia y API listos en el PC
+21:29:35 Worker w1 lanzado
+21:29:47 Worker w2 lanzado
+21:29:59 Worker w3 lanzado
+21:30:29 12 cámaras recibiendo en 9.9 s
+21:32:52 Evento kill en w3
+21:34:49 Medición terminada; apagando
+21:35:53 Esquema exp_20261108212911_h3_caida borrado

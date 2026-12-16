@@ -1,0 +1,9 @@
+14:27:53 Esquema temporal exp_20261030142752_f2-d6x3 creado
+14:28:22 Procesos listos en 13.4 s
+14:28:48 6 cámaras recibiendo en 16.0 s: {'cam01': 'w1', 'cam02': 'w2', 'cam03': 'w3', 'cam04': 'w1', 'cam05': 'w2', 'cam06': 'w3'}
+14:29:10 Midiendo 180 s
+14:30:08 Servidor de inferencia terminado de golpe
+14:30:29 Servidor de inferencia relanzado
+14:30:31 Servidor de inferencia listo 2.1 s después de relanzarlo
+14:32:11 Medición terminada; apagando
+14:32:25 Esquema exp_20261030142752_f2-d6x3 borrado

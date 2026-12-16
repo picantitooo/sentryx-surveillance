@@ -1,0 +1,371 @@
+{
+  "name": "A2",
+  "cameras": 2,
+  "workers": 0,
+  "duration": 180,
+  "warmup": 20,
+  "kill_at": null,
+  "schema": "exp_20261030114251_a2",
+  "baseline_start": 1793378572.2231011,
+  "baseline_end": 1793378587.223529,
+  "startup_seconds": 8.0,
+  "assign_seconds": 4.4,
+  "owners_initial": {
+    "cam01": null,
+    "cam02": null
+  },
+  "measure_start": 1793378621.0021114,
+  "snapshot_start": [
+    {
+      "session_id": "6808fa23-7d31-45b4-bd76-fe19154c9fbb",
+      "source_id": "cam01",
+      "connection_state": "connected",
+      "ice_state": "connected",
+      "frames_received": 759,
+      "width": 1280,
+      "height": 720,
+      "timestamp": 26.288233333333334,
+      "last_frame_age_seconds": 0.019,
+      "frames_sampled": 190,
+      "windows_created": 11,
+      "windows_processed": 11,
+      "windows_dropped": 0,
+      "windows_queued": 0,
+      "frames_in_partial_window": 14,
+      "timestamp_resets": 0,
+      "invalid_timestamps": 0,
+      "processing": false,
+      "processing_errors": 0,
+      "last_processing_error": null,
+      "pipeline_config": {
+        "window_size": 16,
+        "sampling_rate": 4,
+        "required_frame_span": 61,
+        "inference_stride_frames": 64,
+        "width": 224,
+        "height": 224,
+        "queue_size": 2,
+        "sampling_mode": "received_frame_index"
+      },
+      "latest_result": {
+        "clase": "Normal",
+        "confianza": 0.5644015073776245,
+        "timestamp": 24.3549,
+        "simulated": false,
+        "probabilities": {
+          "normal": 0.5644015073776245,
+          "hurto": 0.1212669238448143,
+          "robo": 0.08141500502824783,
+          "agresion_fisica": 0.1818864941596985,
+          "vandalismo": 0.05103009194135666
+        },
+        "alert": {
+          "active": true,
+          "candidate": false,
+          "started": false,
+          "ended": false,
+          "clase": "Agresión física",
+          "start_timestamp": 7.288233333333333,
+          "candidate_count": 2,
+          "release_count": 1,
+          "threshold": 0.6,
+          "id": "b94455f8-99c1-415e-ba4f-99a86c720b61",
+          "status": "active"
+        },
+        "session_id": "6808fa23-7d31-45b4-bd76-fe19154c9fbb",
+        "source_id": "cam01",
+        "detection_id": "31474c76-ddab-4948-89c5-cb5ec91b2354",
+        "window_id": "6808fa23-7d31-45b4-bd76-fe19154c9fbb:11",
+        "window_start": 22.3549,
+        "window_end": 24.3549,
+        "frame_count": 16,
+        "processing_ms": 1453.949
+      },
+      "status": "receiving",
+      "active": true
+    },
+    {
+      "session_id": "396fcd3f-aa1f-4e88-9789-a039ee824e35",
+      "source_id": "cam02",
+      "connection_state": "connected",
+      "ice_state": "connected",
+      "frames_received": 738,
+      "width": 1280,
+      "height": 720,
+      "timestamp": 25.80491111111111,
+      "last_frame_age_seconds": 0.018,
+      "frames_sampled": 185,
+      "windows_created": 11,
+      "windows_processed": 11,
+      "windows_dropped": 0,
+      "windows_queued": 0,
+      "frames_in_partial_window": 9,
+      "timestamp_resets": 0,
+      "invalid_timestamps": 0,
+      "processing": false,
+      "processing_errors": 0,
+      "last_processing_error": null,
+      "pipeline_config": {
+        "window_size": 16,
+        "sampling_rate": 4,
+        "required_frame_span": 61,
+        "inference_stride_frames": 64,
+        "width": 224,
+        "height": 224,
+        "queue_size": 2,
+        "sampling_mode": "received_frame_index"
+      },
+      "latest_result": {
+        "clase": "Normal",
+        "confianza": 0.7063125371932983,
+        "timestamp": 24.57157777777778,
+        "simulated": false,
+        "probabilities": {
+          "normal": 0.7063125371932983,
+          "hurto": 0.04526728764176369,
+          "robo": 0.17110081017017365,
+          "agresion_fisica": 0.03198425471782684,
+          "vandalismo": 0.04533511400222778
+        },
+        "alert": {
+          "active": false,
+          "candidate": false,
+          "started": false,
+          "ended": false,
+          "clase": null,
+          "start_timestamp": null,
+          "candidate_count": 0,
+          "release_count": 0,
+          "threshold": null,
+          "id": null,
+          "status": null
+        },
+        "session_id": "396fcd3f-aa1f-4e88-9789-a039ee824e35",
+        "source_id": "cam02",
+        "detection_id": "18b34d6d-4efd-47cb-a33d-0d16e7b1e4b7",
+        "window_id": "396fcd3f-aa1f-4e88-9789-a039ee824e35:11",
+        "window_start": 22.57157777777778,
+        "window_end": 24.57157777777778,
+        "frame_count": 16,
+        "processing_ms": 877.4
+      },
+      "status": "receiving",
+      "active": true
+    }
+  ],
+  "measure_end": 1793378801.4729288,
+  "snapshot_end": [
+    {
+      "session_id": "6808fa23-7d31-45b4-bd76-fe19154c9fbb",
+      "source_id": "cam01",
+      "connection_state": "connected",
+      "ice_state": "connected",
+      "frames_received": 6175,
+      "width": 1280,
+      "height": 720,
+      "timestamp": 206.82156666666666,
+      "last_frame_age_seconds": 0.003,
+      "frames_sampled": 1544,
+      "windows_created": 96,
+      "windows_processed": 95,
+      "windows_dropped": 0,
+      "windows_queued": 0,
+      "frames_in_partial_window": 8,
+      "timestamp_resets": 0,
+      "invalid_timestamps": 0,
+      "processing": true,
+      "processing_errors": 0,
+      "last_processing_error": null,
+      "pipeline_config": {
+        "window_size": 16,
+        "sampling_rate": 4,
+        "required_frame_span": 61,
+        "inference_stride_frames": 64,
+        "width": 224,
+        "height": 224,
+        "queue_size": 2,
+        "sampling_mode": "received_frame_index"
+      },
+      "latest_result": {
+        "clase": "Agresión física",
+        "confianza": 0.8236156702041626,
+        "timestamp": 203.5549,
+        "simulated": false,
+        "probabilities": {
+          "normal": 0.016861554235219955,
+          "hurto": 0.05703148990869522,
+          "robo": 0.031110255047678947,
+          "agresion_fisica": 0.8236156702041626,
+          "vandalismo": 0.07138100266456604
+        },
+        "alert": {
+          "active": true,
+          "candidate": true,
+          "started": false,
+          "ended": false,
+          "clase": "Agresión física",
+          "start_timestamp": 32.88823333333333,
+          "candidate_count": 2,
+          "release_count": 0,
+          "threshold": 0.6,
+          "id": "f35351d1-8729-4da1-9f2b-bc96c763e63d",
+          "status": "active"
+        },
+        "session_id": "6808fa23-7d31-45b4-bd76-fe19154c9fbb",
+        "source_id": "cam01",
+        "detection_id": "a2e35b11-9d78-44c2-b58d-a72f5ed621bd",
+        "window_id": "6808fa23-7d31-45b4-bd76-fe19154c9fbb:95",
+        "window_start": 201.5549,
+        "window_end": 203.5549,
+        "frame_count": 16,
+        "processing_ms": 1496.936
+      },
+      "status": "receiving",
+      "active": true
+    },
+    {
+      "session_id": "396fcd3f-aa1f-4e88-9789-a039ee824e35",
+      "source_id": "cam02",
+      "connection_state": "connected",
+      "ice_state": "connected",
+      "frames_received": 6154,
+      "width": 1280,
+      "height": 720,
+      "timestamp": 206.33824444444446,
+      "last_frame_age_seconds": 0.019,
+      "frames_sampled": 1539,
+      "windows_created": 96,
+      "windows_processed": 95,
+      "windows_dropped": 0,
+      "windows_queued": 0,
+      "frames_in_partial_window": 3,
+      "timestamp_resets": 0,
+      "invalid_timestamps": 0,
+      "processing": true,
+      "processing_errors": 0,
+      "last_processing_error": null,
+      "pipeline_config": {
+        "window_size": 16,
+        "sampling_rate": 4,
+        "required_frame_span": 61,
+        "inference_stride_frames": 64,
+        "width": 224,
+        "height": 224,
+        "queue_size": 2,
+        "sampling_mode": "received_frame_index"
+      },
+      "latest_result": {
+        "clase": "Robo",
+        "confianza": 0.8705883622169495,
+        "timestamp": 203.77157777777776,
+        "simulated": false,
+        "probabilities": {
+          "normal": 0.05627267062664032,
+          "hurto": 0.024795643985271454,
+          "robo": 0.8705883622169495,
+          "agresion_fisica": 0.028622273355722427,
+          "vandalismo": 0.0197210181504488
+        },
+        "alert": {
+          "active": true,
+          "candidate": true,
+          "started": false,
+          "ended": false,
+          "clase": "Robo",
+          "start_timestamp": 195.23824444444443,
+          "candidate_count": 2,
+          "release_count": 0,
+          "threshold": 0.6,
+          "id": "54b75cf9-b34e-490d-8246-4ff4388352f8",
+          "status": "active"
+        },
+        "session_id": "396fcd3f-aa1f-4e88-9789-a039ee824e35",
+        "source_id": "cam02",
+        "detection_id": "90a95ceb-0a1a-41cb-b6db-17d30b4bfd74",
+        "window_id": "396fcd3f-aa1f-4e88-9789-a039ee824e35:95",
+        "window_start": 201.77157777777776,
+        "window_end": 203.77157777777776,
+        "frame_count": 16,
+        "processing_ms": 1464.14
+      },
+      "status": "receiving",
+      "active": true
+    }
+  ],
+  "database": {
+    "detections": [
+      [
+        "cam01",
+        96
+      ],
+      [
+        "cam02",
+        96
+      ]
+    ],
+    "alerts": [
+      [
+        "closed",
+        "",
+        4
+      ],
+      [
+        "interrupted",
+        "source_disconnected",
+        2
+      ]
+    ],
+    "inference_logs": [
+      [
+        "alert_closed",
+        "INFO",
+        4
+      ],
+      [
+        "alert_interrupted",
+        "WARNING",
+        2
+      ],
+      [
+        "alert_opened",
+        "INFO",
+        6
+      ],
+      [
+        "inference_completed",
+        "INFO",
+        192
+      ],
+      [
+        "model_loading",
+        "INFO",
+        1
+      ],
+      [
+        "model_ready",
+        "INFO",
+        1
+      ],
+      [
+        "service_started",
+        "INFO",
+        1
+      ],
+      [
+        "service_stopped",
+        "INFO",
+        1
+      ],
+      [
+        "source_connected",
+        "INFO",
+        2
+      ],
+      [
+        "source_disconnected",
+        "INFO",
+        2
+      ]
+    ]
+  }
+}

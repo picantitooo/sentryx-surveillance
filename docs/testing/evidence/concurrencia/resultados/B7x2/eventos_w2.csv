@@ -1,0 +1,118 @@
+wall,process,source_id,event_type,level,message
+1793379399.957,w2,cam01,source_assigned,INFO,Cámara asignada al worker w2
+1793379401.012,w2,cam01,source_connected,INFO,Stream RTSP recibido
+1793379405.26,w2,cam03,source_assigned,INFO,Cámara asignada al worker w2
+1793379406.018,w2,cam01,alert_opened,INFO,Evento confirmado
+1793379407.167,w2,cam03,source_connected,INFO,Stream RTSP recibido
+1793379411.051,w2,cam05,source_assigned,INFO,Cámara asignada al worker w2
+1793379412.357,w2,cam05,source_connected,INFO,Stream RTSP recibido
+1793379416.406,w2,cam03,alert_opened,INFO,Evento confirmado
+1793379417.259,w2,cam07,source_assigned,INFO,Cámara asignada al worker w2
+1793379418.217,w2,cam07,source_connected,INFO,Stream RTSP recibido
+1793379431.365,w2,cam07,alert_opened,INFO,Evento confirmado
+1793379439.697,w2,cam05,alert_opened,INFO,Evento confirmado
+1793379439.924,w2,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379440.153,w2,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379440.731,w2,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793379445.625,w2,cam01,alert_opened,INFO,Evento confirmado
+1793379446.551,w2,cam03,alert_opened,INFO,Evento confirmado
+1793379448.329,w2,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379448.558,w2,cam05,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379448.798,w2,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379451.542,w2,cam01,alert_opened,INFO,Evento confirmado
+1793379452.117,w2,cam07,alert_opened,INFO,Evento confirmado
+1793379452.691,w2,cam05,alert_opened,INFO,Evento confirmado
+1793379453.298,w2,cam03,alert_opened,INFO,Evento confirmado
+1793379454.317,w2,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379454.891,w2,cam05,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379455.121,w2,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379457.459,w2,cam01,alert_opened,INFO,Evento confirmado
+1793379458.387,w2,cam03,alert_opened,INFO,Evento confirmado
+1793379460.097,w2,cam07,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379460.326,w2,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379461.274,w2,cam05,alert_opened,INFO,Evento confirmado
+1793379463.758,w2,cam01,alert_opened,INFO,Evento confirmado
+1793379466.313,w2,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379468.92,w2,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379471.979,w2,cam05,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379472.543,w2,cam03,alert_opened,INFO,Evento confirmado
+1793379475.335,w2,cam07,alert_opened,INFO,Evento confirmado
+1793379475.564,w2,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379484.263,w2,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793379487.113,w2,cam03,alert_opened,INFO,Evento confirmado
+1793379489.873,w2,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379491.016,w2,cam01,alert_opened,INFO,Evento confirmado
+1793379493.093,w2,cam05,alert_opened,INFO,Evento confirmado
+1793379493.674,w2,cam03,alert_opened,INFO,Evento confirmado
+1793379496.37,w2,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379496.958,w2,cam07,alert_opened,INFO,Evento confirmado
+1793379504.558,w2,cam05,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379507.477,w2,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379507.707,w2,cam07,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379513.72,w2,cam01,alert_opened,INFO,Evento confirmado
+1793379514.302,w2,cam05,alert_opened,INFO,Evento confirmado
+1793379516.726,w2,cam03,alert_opened,INFO,Evento confirmado
+1793379516.959,w2,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379520.645,w2,cam07,alert_opened,INFO,Evento confirmado
+1793379523.299,w2,cam01,alert_opened,INFO,Evento confirmado
+1793379525.636,w2,cam05,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379529.295,w2,cam05,alert_opened,INFO,Evento confirmado
+1793379529.522,w2,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379531.261,w2,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379531.865,w2,cam05,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379532.446,w2,cam01,alert_opened,INFO,Evento confirmado
+1793379534.559,w2,cam03,alert_opened,INFO,Evento confirmado
+1793379535.136,w2,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379537.274,w2,cam07,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379537.504,w2,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379538.084,w2,cam01,alert_opened,INFO,Evento confirmado
+1793379540.661,w2,cam03,alert_opened,INFO,Evento confirmado
+1793379541.583,w2,cam07,alert_opened,INFO,Evento confirmado
+1793379543.172,w2,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379543.403,w2,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379546.457,w2,cam03,alert_opened,INFO,Evento confirmado
+1793379550.325,w2,cam01,alert_opened,INFO,Evento confirmado
+1793379552.051,w2,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379552.282,w2,cam07,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379553.363,w2,cam05,alert_opened,INFO,Evento confirmado
+1793379555.338,w2,cam03,alert_opened,INFO,Evento confirmado
+1793379558.364,w2,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379560.939,w2,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379561.523,w2,cam03,alert_opened,INFO,Evento confirmado
+1793379564.232,w2,cam01,alert_opened,INFO,Evento confirmado
+1793379564.811,w2,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379565.382,w2,cam07,alert_opened,INFO,Evento confirmado
+1793379567.189,w2,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379567.774,w2,cam03,alert_opened,INFO,Evento confirmado
+1793379570.51,w2,cam01,alert_opened,INFO,Evento confirmado
+1793379572.803,w2,cam05,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379573.04,w2,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379573.272,w2,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379573.851,w2,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793379576.257,w2,cam01,alert_opened,INFO,Evento confirmado
+1793379579.169,w2,cam05,alert_opened,INFO,Evento confirmado
+1793379581.705,w2,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379584.844,w2,cam05,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379585.427,w2,cam03,alert_opened,INFO,Evento confirmado
+1793379586.011,w2,cam07,alert_opened,INFO,Evento confirmado
+1793379588.842,w2,cam05,alert_opened,INFO,Evento confirmado
+1793379597.907,w2,cam01,alert_opened,INFO,Evento confirmado
+1793379599.411,w2,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379599.641,w2,cam07,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379599.874,w2,cam05,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379611.81,w2,cam07,alert_opened,INFO,Evento confirmado
+1793379614.577,w2,cam01,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379617.865,w2,cam03,alert_opened,INFO,Evento confirmado
+1793379618.808,w2,cam05,alert_opened,INFO,Evento confirmado
+1793379620.834,w2,cam07,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379624.408,w2,cam01,alert_opened,INFO,Evento confirmado
+1793379629.334,w2,cam03,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379629.677,w2,cam01,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793379629.92,w2,cam05,alert_interrupted,WARNING,Evento interrumpido: window_gap
+1793379630.214,w2,cam01,source_disconnected,INFO,Fuente cerrada
+1793379631.723,w2,cam03,source_disconnected,INFO,Fuente cerrada
+1793379632.644,w2,cam07,alert_opened,INFO,Evento confirmado
+1793379633.573,w2,cam05,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793379633.914,w2,cam05,source_disconnected,INFO,Fuente cerrada
+1793379635.085,w2,cam07,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793379635.429,w2,cam07,source_disconnected,INFO,Fuente cerrada

@@ -65,7 +65,7 @@ def worker_env(name, capacity, pc_ip):
     missing = [key for key in ("SENTRIX_DATABASE_URL", "SENTRIX_CONTROL_API_KEY", "SENTRIX_CLIPS_BUCKET") if key not in env]
     if missing:
         raise SystemExit(f"Faltan en backend/.env: {missing}")
-    env.update({"SENTRIX_ROLE": "worker", "SENTRIX_WORKER_ID": f"sx-{name}", "SENTRIX_WORKER_CAPACITY": str(capacity),
+    env.update({"SENTRIX_COMMIT": commit(), "SENTRIX_ROLE": "worker", "SENTRIX_WORKER_ID": f"sx-{name}", "SENTRIX_WORKER_CAPACITY": str(capacity),
                 "SENTRIX_PREDICTOR": "hybrid", "SENTRIX_VIDEO_TRANSPORT": "rtsp", "SENTRIX_AUTH_MODE": "api_key",
                 "SENTRIX_INFERENCE_URL": f"http://{pc_ip}:{INFERENCE_PORT}"})
     return env
@@ -255,7 +255,17 @@ def up(capacity):
     deploy(capacity)
 
 
+def group_exists():
+    result = subprocess.run([shutil.which("az"), "group", "exists", "-n", RESOURCE_GROUP, "--only-show-errors"],
+                            capture_output=True, text=True, timeout=120, check=True)
+    return result.stdout.strip() == "true"
+
+
 def down(force):
+    if not group_exists():
+        # Sin esta comprobación, el apply de abajo crearía las 3 VMs solo para destruirlas.
+        print("No hay nada que bajar: el grupo de recursos no existe.")
+        return
     terraform("apply")  # Por si cambió tu IP pública desde que se crearon: SSH solo acepta esa IP.
     power("encender")   # Una VM apagada no puede cerrar su sesión de Tailscale ni avisar si le quedan clips.
     nodes, user = load_nodes()

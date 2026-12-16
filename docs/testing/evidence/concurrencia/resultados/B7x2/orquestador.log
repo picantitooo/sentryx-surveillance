@@ -1,0 +1,6 @@
+11:56:12 Esquema temporal exp_20261030115611_b7x2 creado
+11:56:37 Procesos listos en 10.6 s
+11:57:04 7 cámaras recibiendo en 13.1 s: {'cam01': 'w2', 'cam02': 'w1', 'cam03': 'w2', 'cam04': 'w1', 'cam05': 'w2', 'cam06': 'w1', 'cam07': 'w2'}
+11:57:27 Midiendo 180 s
+12:00:28 Medición terminada; apagando
+12:00:44 Esquema exp_20261030115611_b7x2 borrado

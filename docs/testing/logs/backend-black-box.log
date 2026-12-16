@@ -1,0 +1,74 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.5, pytest-9.2.0, pluggy-1.7.0 -- <usuario>\AppData\Local\Temp\claude\s\083538956995\scratchpad\bvenv\Scripts\python.exe
+rootdir: <repo>\backend
+configfile: pytest.ini
+plugins: anyio-4.16.0, cov-7.1.0
+collecting ... collected 59 items
+
+tests/black-box/presentation/api/test_api_role.py::test_api_role_reports_distributed_mode_and_does_not_infer PASSED [  1%]
+tests/black-box/presentation/api/test_api_role.py::test_api_role_delegates_sources_to_workers PASSED [  3%]
+tests/black-box/presentation/api/test_api_role.py::test_unknown_role_is_rejected PASSED [  5%]
+tests/black-box/presentation/api/test_auth.py::test_every_route_requires_a_session_except_the_public_ones PASSED [  6%]
+tests/black-box/presentation/api/test_auth.py::test_invalid_tokens_are_401[vencido] PASSED [  8%]
+tests/black-box/presentation/api/test_auth.py::test_invalid_tokens_are_401[azp] PASSED [ 10%]
+tests/black-box/presentation/api/test_auth.py::test_invalid_tokens_are_401[basura] PASSED [ 11%]
+tests/black-box/presentation/api/test_auth.py::test_me_returns_the_contract_fields PASSED [ 13%]
+tests/black-box/presentation/api/test_auth.py::test_both_roles_register_edit_and_monitor[as_operator] PASSED [ 15%]
+tests/black-box/presentation/api/test_auth.py::test_both_roles_register_edit_and_monitor[as_admin] PASSED [ 16%]
+tests/black-box/presentation/api/test_auth.py::test_operator_cannot_do_admin_actions PASSED [ 18%]
+tests/black-box/presentation/api/test_auth.py::test_operator_cannot_toggle_a_camera_by_editing_it PASSED [ 20%]
+tests/black-box/presentation/api/test_auth.py::test_admin_can_do_everything PASSED [ 22%]
+tests/black-box/presentation/api/test_auth.py::test_deactivating_blocks_a_token_that_is_still_valid PASSED [ 23%]
+tests/black-box/presentation/api/test_auth.py::test_role_change_applies_to_the_next_request PASSED [ 25%]
+tests/black-box/presentation/api/test_auth.py::test_error_codes PASSED   [ 27%]
+tests/black-box/presentation/api/test_auth.py::test_unavailable_services_are_503 PASSED [ 28%]
+tests/black-box/presentation/api/test_auth.py::test_webhook_needs_a_valid_signature_not_a_session PASSED [ 30%]
+tests/black-box/presentation/api/test_auth.py::test_repeated_webhook_does_not_duplicate_and_invited_user_can_enter PASSED [ 32%]
+tests/black-box/presentation/api/test_auth.py::test_webhook_cannot_change_role_or_reactivate PASSED [ 33%]
+tests/black-box/presentation/api/test_auth.py::test_user_deleted_blocks_access_and_keeps_the_profile PASSED [ 35%]
+tests/black-box/presentation/api/test_auth.py::test_no_secrets_in_audit_responses_or_logs PASSED [ 37%]
+tests/black-box/presentation/api/test_auth.py::test_migration_defines_no_password_or_token_column PASSED [ 38%]
+tests/black-box/presentation/api/test_auth.py::test_default_mode_is_unchanged PASSED [ 40%]
+tests/black-box/presentation/api/test_auth.py::test_transition_mode_accepts_both_but_the_key_never_manages_users PASSED [ 42%]
+tests/black-box/presentation/api/test_auth.py::test_workers_keep_using_the_key PASSED [ 44%]
+tests/black-box/presentation/api/test_auth.py::test_invalid_mode_is_rejected PASSED [ 45%]
+tests/black-box/presentation/api/test_auth.py::test_startup_stops_and_keeps_the_real_cause PASSED [ 47%]
+tests/black-box/presentation/api/test_auth.py::test_api_key_is_only_required_while_it_is_accepted PASSED [ 49%]
+tests/black-box/presentation/api/test_auth.py::test_swagger_documents_the_session PASSED [ 50%]
+tests/black-box/presentation/api/test_auth.py::test_preflight_allows_patch_with_authorization PASSED [ 52%]
+tests/black-box/presentation/api/test_cameras.py::test_camera_endpoints PASSED [ 54%]
+tests/black-box/presentation/api/test_detection_summary.py::test_summary_counts_one_lima_day_by_class_camera_and_hour PASSED [ 55%]
+tests/black-box/presentation/api/test_detection_summary.py::test_summary_defaults_to_today_and_rejects_bad_input PASSED [ 57%]
+tests/black-box/presentation/api/test_detection_summary.py::test_detection_list_keeps_its_shape_and_reports_the_total PASSED [ 59%]
+tests/black-box/presentation/api/test_detection_summary.py::test_detection_filters_by_class_text_and_lima_days PASSED [ 61%]
+tests/black-box/presentation/api/test_detection_summary.py::test_alert_list_filters_by_class PASSED [ 62%]
+tests/black-box/presentation/api/test_inference.py::test_prediction_headers_history_and_error_mapping PASSED [ 64%]
+tests/black-box/presentation/api/test_inference.py::test_webrtc_routes_and_bad_offer_still_return_original_status_codes PASSED [ 66%]
+tests/black-box/presentation/api/test_inference_role.py::test_server_needs_no_database_and_checks_the_key PASSED [ 67%]
+tests/black-box/presentation/api/test_inference_role.py::test_server_ignores_the_clerk_mode PASSED [ 69%]
+tests/black-box/presentation/api/test_inference_role.py::test_detect_returns_vector_and_score PASSED [ 71%]
+tests/black-box/presentation/api/test_inference_role.py::test_detect_rejects_bad_sizes[150527] PASSED [ 72%]
+tests/black-box/presentation/api/test_inference_role.py::test_detect_rejects_bad_sizes[150529] PASSED [ 74%]
+tests/black-box/presentation/api/test_inference_role.py::test_detect_rejects_bad_sizes[674816] PASSED [ 76%]
+tests/black-box/presentation/api/test_inference_role.py::test_detect_rejects_invalid_vectors PASSED [ 77%]
+tests/black-box/presentation/api/test_inference_role.py::test_classify_accepts_a_clip_larger_than_the_public_limit PASSED [ 79%]
+tests/black-box/presentation/api/test_inference_role.py::test_worker_with_inference_url_uses_the_hybrid_without_loading_models PASSED [ 81%]
+tests/black-box/presentation/api/test_inference_role.py::test_inference_url_is_rejected_with_videomae_only PASSED [ 83%]
+tests/black-box/presentation/api/test_inference_role.py::test_unknown_role_is_rejected PASSED [ 84%]
+tests/black-box/presentation/api/test_security.py::test_public_routes_and_cors PASSED [ 86%]
+tests/black-box/presentation/api/test_validation.py::test_predict_rejects_invalid_windows_without_creating_detections[body0] PASSED [ 88%]
+tests/black-box/presentation/api/test_validation.py::test_predict_rejects_invalid_windows_without_creating_detections[body1] PASSED [ 89%]
+tests/black-box/presentation/api/test_validation.py::test_predict_rejects_invalid_windows_without_creating_detections[body2] PASSED [ 91%]
+tests/black-box/presentation/api/test_validation.py::test_camera_duplicate_conflict_and_update_id_validation PASSED [ 93%]
+tests/black-box/presentation/api/test_validation.py::test_history_rejects_invalid_pagination[/detections?limit=0] PASSED [ 94%]
+tests/black-box/presentation/api/test_validation.py::test_history_rejects_invalid_pagination[/alerts?limit=501] PASSED [ 96%]
+tests/black-box/presentation/api/test_validation.py::test_history_rejects_invalid_pagination[/inference-logs?offset=-1] PASSED [ 98%]
+tests/black-box/presentation/api/test_validation.py::test_api_key_is_required_for_prediction_and_source_control PASSED [100%]
+
+============================== warnings summary ===============================
+..\..\claude\s\083538956995\scratchpad\bvenv\Lib\site-packages\fastapi\testclient.py:1
+  <usuario>\AppData\Local\Temp\claude\s\083538956995\scratchpad\bvenv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 59 passed, 1 warning in 13.26s ========================

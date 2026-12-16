@@ -1,0 +1,246 @@
+{
+  "fase": "F4_clases",
+  "segundos": 306.2,
+  "camaras": {
+    "fuente1": {
+      "video": "cam07",
+      "worker": "c2",
+      "bloques": 574,
+      "esperados": 574,
+      "pct": 100.0,
+      "descartados": 0,
+      "errores": 0,
+      "fps": 29.9,
+      "muestras": 146,
+      "por_fuente": {
+        "vadclip": 128,
+        "videomae": 18
+      },
+      "cola_ms": {
+        "n": 146,
+        "media": 4.0,
+        "p50": 4.0,
+        "p95": 4.5,
+        "max": 5.7
+      },
+      "inferencia_ms": {
+        "n": 146,
+        "media": 73.0,
+        "p50": 74.7,
+        "p95": 114.9,
+        "max": 162.9
+      },
+      "persistencia_ms": {
+        "n": 146,
+        "media": 352.3,
+        "p50": 345.7,
+        "p95": 354.9,
+        "max": 863.9
+      },
+      "total_backend_ms": {
+        "n": 146,
+        "media": 429.4,
+        "p50": 423.5,
+        "p95": 469.1,
+        "max": 966.2
+      }
+    },
+    "fuente2": {
+      "video": "cam02",
+      "worker": "c2",
+      "bloques": 574,
+      "esperados": 574,
+      "pct": 100.0,
+      "descartados": 0,
+      "errores": 0,
+      "fps": 29.9,
+      "muestras": 153,
+      "por_fuente": {
+        "videomae": 143,
+        "vadclip": 10
+      },
+      "cola_ms": {
+        "n": 153,
+        "media": 18.7,
+        "p50": 3.9,
+        "p95": 4.9,
+        "max": 485.2
+      },
+      "inferencia_ms": {
+        "n": 153,
+        "media": 129.5,
+        "p50": 118.1,
+        "p95": 214.2,
+        "max": 248.1
+      },
+      "persistencia_ms": {
+        "n": 153,
+        "media": 348.2,
+        "p50": 345.4,
+        "p95": 357.8,
+        "max": 479.0
+      },
+      "total_backend_ms": {
+        "n": 153,
+        "media": 496.5,
+        "p50": 469.6,
+        "p95": 603.4,
+        "max": 950.8
+      }
+    },
+    "fuente3": {
+      "video": "cam01",
+      "worker": "c1",
+      "bloques": 579,
+      "esperados": 574,
+      "pct": 100.9,
+      "descartados": 0,
+      "errores": 0,
+      "fps": 30.2,
+      "muestras": 146,
+      "por_fuente": {
+        "videomae": 146
+      },
+      "cola_ms": {
+        "n": 146,
+        "media": 13.1,
+        "p50": 3.8,
+        "p95": 4.4,
+        "max": 688.8
+      },
+      "inferencia_ms": {
+        "n": 146,
+        "media": 135.9,
+        "p50": 133.1,
+        "p95": 178.1,
+        "max": 212.6
+      },
+      "persistencia_ms": {
+        "n": 146,
+        "media": 343.4,
+        "p50": 341.5,
+        "p95": 352.0,
+        "max": 406.3
+      },
+      "total_backend_ms": {
+        "n": 146,
+        "media": 492.5,
+        "p50": 482.5,
+        "p95": 538.3,
+        "max": 1224.1
+      }
+    },
+    "fuente4": {
+      "video": "cam03",
+      "worker": "c1",
+      "bloques": 578,
+      "esperados": 574,
+      "pct": 100.7,
+      "descartados": 0,
+      "errores": 0,
+      "fps": 30.2,
+      "muestras": 145,
+      "por_fuente": {
+        "videomae": 145
+      },
+      "cola_ms": {
+        "n": 145,
+        "media": 17.3,
+        "p50": 3.9,
+        "p95": 4.8,
+        "max": 720.2
+      },
+      "inferencia_ms": {
+        "n": 145,
+        "media": 136.8,
+        "p50": 131.2,
+        "p95": 189.4,
+        "max": 222.7
+      },
+      "persistencia_ms": {
+        "n": 145,
+        "media": 348.0,
+        "p50": 341.5,
+        "p95": 352.3,
+        "max": 1154.5
+      },
+      "total_backend_ms": {
+        "n": 145,
+        "media": 502.3,
+        "p50": 479.3,
+        "p95": 563.2,
+        "max": 1310.6
+      }
+    }
+  },
+  "recursos": {
+    "cpu_nucleos": {
+      "inference": 0.0,
+      "api": 0.0,
+      "c1": 0.0,
+      "c2": 0.0
+    },
+    "ram_max_mb": {
+      "inference": 5,
+      "api": 5,
+      "c1": 5,
+      "c2": 5
+    },
+    "gpu_media": 20.3,
+    "vram_max_mib": 3221
+  },
+  "reparto": {
+    "fuente1": "c2",
+    "fuente2": "c2",
+    "fuente3": "c1",
+    "fuente4": "c1"
+  },
+  "alertas": [
+    [
+      "active",
+      "",
+      "Agresión física",
+      "1"
+    ],
+    [
+      "active",
+      "",
+      "Robo",
+      "1"
+    ],
+    [
+      "active",
+      "",
+      "Vandalismo",
+      "1"
+    ],
+    [
+      "closed",
+      "",
+      "Agresión física",
+      "1"
+    ],
+    [
+      "closed",
+      "",
+      "Hurto",
+      "3"
+    ],
+    [
+      "closed",
+      "",
+      "Robo",
+      "3"
+    ],
+    [
+      "closed",
+      "",
+      "Vandalismo",
+      "1"
+    ]
+  ],
+  "eventos": {
+    "alert_closed/INFO": 11,
+    "alert_opened/INFO": 11
+  }
+}

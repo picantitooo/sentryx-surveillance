@@ -39,8 +39,16 @@ htmlcov/
 *.sqlite3-wal
 *.sqlite3-shm
 *.log
+!docs/testing/**/*.log
+
+# Salidas regenerables de las pruebas
+/reports/
+/qa/artifacts/
+/qa/allure-results/
+/qa/reports/
 /modelo/gpu_profile_*.json
 /modelo/gpu_validation.json
+/modelo/fp16/
 
 # Respaldos privados y archivos temporales de edicion
 *.backup
@@ -91,3 +99,5 @@ test-results/
 /qa/pip-*.log
 /chromedriver/
 /reports/
+# Temporales de las mediciones
+docs/testing/evidence/**/pid_*.txt

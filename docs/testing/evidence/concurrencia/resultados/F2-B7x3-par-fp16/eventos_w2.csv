@@ -1,0 +1,40 @@
+wall,process,source_id,event_type,level,message
+1793492075.3,w2,cam02,source_assigned,INFO,Cámara asignada al worker w2
+1793492077.479,w2,cam02,source_connected,INFO,Stream RTSP recibido
+1793492081.189,w2,cam05,source_assigned,INFO,Cámara asignada al worker w2
+1793492082.328,w2,cam05,source_connected,INFO,Stream RTSP recibido
+1793492086.624,w2,cam02,alert_opened,INFO,Evento confirmado
+1793492088.1,w2,cam07,source_assigned,INFO,Cámara asignada al worker w2
+1793492089.51,w2,cam07,source_connected,INFO,Stream RTSP recibido
+1793492094.493,w2,cam07,alert_opened,INFO,Evento confirmado
+1793492107.068,w2,cam05,alert_opened,INFO,Evento confirmado
+1793492110.231,w2,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793492120.849,w2,cam07,alert_opened,INFO,Evento confirmado
+1793492128.516,w2,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793492139.801,w2,cam07,alert_opened,INFO,Evento confirmado
+1793492141.764,w2,cam05,alert_closed,INFO,Regreso a Normal confirmado
+1793492156.27,w2,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793492160.613,w2,cam05,alert_opened,INFO,Evento confirmado
+1793492165.453,w2,cam07,alert_opened,INFO,Evento confirmado
+1793492173.192,w2,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793492184.44,w2,cam07,alert_opened,INFO,Evento confirmado
+1793492187.728,w2,cam02,alert_closed,INFO,Regreso a Normal confirmado
+1793492193.909,w2,cam02,alert_opened,INFO,Evento confirmado
+1793492202.076,w2,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793492205.315,w2,cam05,alert_closed,INFO,Regreso a Normal confirmado
+1793492216.735,w2,cam02,alert_closed,INFO,Regreso a Normal confirmado
+1793492222.265,w2,cam05,alert_opened,INFO,Evento confirmado
+1793492228.983,w2,cam07,alert_opened,INFO,Evento confirmado
+1793492238.502,w2,cam02,alert_opened,INFO,Evento confirmado
+1793492246.254,w2,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793492264.939,w2,cam05,alert_closed,INFO,Regreso a Normal confirmado
+1793492275.827,w2,cam07,alert_opened,INFO,Evento confirmado
+1793492285.894,w2,cam05,alert_opened,INFO,Evento confirmado
+1793492290.592,w2,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793492301.966,w2,cam07,alert_opened,INFO,Evento confirmado
+1793492306.449,w2,cam02,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793492306.79,w2,cam02,source_disconnected,INFO,Fuente cerrada
+1793492308.054,w2,cam07,alert_closed,INFO,Regreso a Normal confirmado
+1793492308.39,w2,cam05,alert_interrupted,WARNING,Evento interrumpido: source_disconnected
+1793492308.731,w2,cam05,source_disconnected,INFO,Fuente cerrada
+1793492309.665,w2,cam07,source_disconnected,INFO,Fuente cerrada

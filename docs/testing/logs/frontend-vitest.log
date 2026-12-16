@@ -1,0 +1,138 @@
+
+> centinela-camaras@0.0.1 test:vitest:coverage
+> vitest run --coverage && node tests/vitest/coverage-report.mjs
+
+
+ RUN  v4.1.12 <repo>
+      Coverage enabled with v8
+
+ ✓ tests/vitest/presentation/server-contracts.test.js (6 tests) 103ms
+ ✓ tests/vitest/infrastructure/camera-adapters.test.js (3 tests) 137ms
+ ✓ tests/vitest/presentation/input-validation.test.js (6 tests) 116ms
+ ✓ tests/vitest/infrastructure/fastapi-http.test.js (6 tests) 103ms
+ ✓ tests/vitest/presentation/endpoints.test.js (57 tests) 261ms
+ ✓ tests/vitest/application/monitoring-service.test.js (4 tests) 14ms
+ ✓ tests/vitest/application/dashboard.test.js (4 tests) 19ms
+ ✓ tests/vitest/application/services.test.js (3 tests) 16ms
+ ✓ tests/vitest/application/camera-service.test.js (7 tests) 19ms
+ ✓ tests/vitest/application/camera-failures.test.js (6 tests) 30ms
+ ✓ tests/vitest/application/pagination-services.test.js (8 tests) 22ms
+ ✓ tests/vitest/presentation/clerk-client.test.js (3 tests) 1328ms
+   ✓ comparte una única carga e inicializa Clerk antes de solicitar el token  1315ms
+ ✓ tests/vitest/application/service-log-service.test.js (2 tests) 11ms
+ ✓ tests/vitest/domain/camera.test.js (13 tests) 14ms
+ ✓ tests/vitest/presentation/source-status-labels.test.js (2 tests) 9ms
+ ✓ tests/vitest/domain/camera-rules.test.js (3 tests) 7ms
+ ✓ tests/vitest/presentation/source-status.test.js (2 tests) 10ms
+ ✓ tests/vitest/presentation/alerts-view.test.ts (5 tests) 801ms
+     ✓ muestra interrupciones y delega detalle, filtros y paginación  658ms
+ ✓ tests/vitest/presentation/dialog-and-icons.test.ts (8 tests) 811ms
+   ✓ representa la disponibilidad de evidencia {"loading":true}  381ms
+ ✓ tests/vitest/presentation/pages.test.ts (37 tests) 15481ms
+   ✓ reintenta errores transitorios de perfil y permite recuperar la sesión manualmente  775ms
+   ✓ recarga detecciones si la caché está caducada  486ms
+   ✓ recarga detecciones si la caché está corrupta  411ms
+   ✓ cierra el formulario con Escape y devuelve el foco a la acción que lo abrió  311ms
+   ✓ previene registros duplicados e inseguros y conserva campos ante un fallo del servidor  379ms
+   ✓ registra la cámara aunque el análisis no arranque y permite reintentar  376ms
+   ✓ consulta alertas, abre evidencias y muestra un clip parcial  301ms
+   ✓ reutiliza la consulta de alertas al volver y permite ignorar la caché al actualizar  382ms
+   ✓ permite editar la misma transmisión y muestra el fallo de reinicio sin deshacer la edición  334ms
+   ✓ persiste el contraste reforzado y restaura la preferencia al montar de nuevo  1299ms
+   ✓ pagina fuentes y permite ocultar y recuperar el reproductor de la cámara seleccionada  883ms
+   ✓ distingue el cierre de un incidente de un receptor conectado sin fotogramas  348ms
+   ✓ permite filtrar alertas por cámara y clase, paginar y mostrar el fallo de la consulta  396ms
+   ✓ mantiene la cámara si el borrado falla y permite descartar el aviso  309ms
+   ✓ restablece tamaño de texto, espaciado y ayudas de lectura  2753ms
+   ✓ respeta la cancelación del borrado y elimina la fuente tras confirmación y éxito  332ms
+   ✓ resume incidencias por clase y hora y abre los eventos desde una alerta prioritaria  1109ms
+   ✓ pagina el historial técnico, mantiene sus métricas y vuelve al inicio al buscar por sesión  445ms
+   ✓ usa el total del servidor y vuelve a la página anterior conservando el resultado  502ms
+   ✓ muestra las acciones de inventario permitidas al rol admin  706ms
+   ✓ muestra las acciones de inventario permitidas al rol operator  716ms
+
+ Test Files  20 passed (20)
+      Tests  185 passed (185)
+   Start at  18:09:36
+   Duration  25.49s (transform 35.34s, setup 66.85s, import 13.88s, tests 19.31s, environment 37.47s)
+
+JSON report written to <repo>/reports/vitest/execution.json
+JUNIT report written to <repo>/reports/vitest/junit.xml
+ % Coverage report from v8
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+All files          |   94.85 |    81.43 |   92.26 |   95.77 |                   
+ ...cation/cameras |   98.11 |    74.07 |     100 |     100 |                   
+  ...ra-service.js |   98.11 |    74.07 |     100 |     100 | 31-45,55-62,76,94 
+ ...plication/logs |     100 |    92.85 |     100 |     100 |                   
+  ...og-service.js |     100 |    92.85 |     100 |     100 | 19                
+ ...ion/monitoring |   93.33 |    78.04 |     100 |   92.59 |                   
+  ...ng-service.js |   93.33 |    78.04 |     100 |   92.59 | 47,77             
+ src/domain/camera |     100 |    91.66 |     100 |     100 |                   
+  camera.js        |     100 |    91.66 |     100 |     100 | 12-20             
+ ...ucture/cameras |   89.47 |    92.06 |     100 |   90.32 |                   
+  ...a-registry.js |   89.47 |    92.06 |     100 |   90.32 | 14,35,39          
+ ...ture/inference |   92.85 |    88.09 |     100 |   95.45 |                   
+  ...api-client.js |   92.85 |    88.09 |     100 |   95.45 | 24                
+ ...re/persistence |     100 |     87.5 |     100 |     100 |                   
+  ...mera-store.js |     100 |     87.5 |     100 |     100 | 6-8               
+ src/lib/auth      |      80 |    72.22 |   81.81 |   90.24 |                   
+  clerk-client.js  |      80 |    72.22 |   81.81 |   90.24 | 93-97             
+ ...b/presentation |     100 |     98.7 |     100 |     100 |                   
+  api-response.js  |     100 |    98.21 |     100 |     100 | 28                
+ ...ponents/alerts |   99.06 |    84.61 |   96.77 |     100 |                   
+  ...Dialog.svelte |   99.33 |    90.47 |     100 |     100 | 11,15,21          
+  ...tsView.svelte |   98.83 |    77.77 |   94.28 |     100 | ...14-15,27,35-36 
+ ...ion/monitoring |   96.29 |    97.05 |     100 |     100 |                   
+  source-status.js |   96.29 |    97.05 |     100 |     100 | 14                
+ ...ntation/server |   94.91 |    96.07 |   92.85 |   98.03 |                   
+  read-json.js     |   88.46 |    84.61 |      50 |   95.45 | 23                
+ src/routes        |   94.05 |    75.66 |   89.19 |   94.71 |                   
+  +page.svelte     |   94.05 |    75.66 |   89.19 |   94.71 | ...34,648-649,720 
+ ...ept-invitation |   91.66 |       75 |     100 |   92.85 |                   
+  +page.svelte     |   91.66 |       75 |     100 |   92.85 | 22                
+ ...tes/api/alerts |   92.85 |       75 |     100 |   91.66 |                   
+  +server.js       |   92.85 |       75 |     100 |   91.66 | 13                
+ ...pi/alerts/[id] |     100 |       75 |     100 |     100 |                   
+  +server.js       |     100 |       75 |     100 |     100 | 13                
+ ...erts/[id]/clip |     100 |       75 |     100 |     100 |                   
+  +server.js       |     100 |       75 |     100 |     100 | 13                
+ ...pi/auth/config |     100 |       50 |     100 |     100 |                   
+  +server.js       |     100 |       50 |     100 |     100 | 6                 
+ ...th/invitations |     100 |    81.25 |     100 |     100 |                   
+  +server.js       |     100 |    81.25 |     100 |     100 | 7-9               
+ ...es/api/auth/me |     100 |       70 |     100 |     100 |                   
+  +server.js       |     100 |       70 |     100 |     100 | 6,11              
+ ...tes/api/camera |     100 |    84.61 |     100 |     100 |                   
+  +server.js       |     100 |    84.61 |     100 |     100 | 10,13-19          
+ ...i/camera/start |     100 |     87.5 |     100 |     100 |                   
+  +server.js       |     100 |     87.5 |     100 |     100 | 15                
+ ...api/detections |   93.33 |    55.55 |     100 |     100 |                   
+  +server.js       |   93.33 |    55.55 |     100 |     100 | 15-17             
+ ...ctions/summary |     100 |       75 |     100 |     100 |                   
+  +server.js       |     100 |       75 |     100 |     100 | 11                
+ .../api/inference |   91.66 |       80 |     100 |     100 |                   
+  +server.js       |   91.66 |       80 |     100 |     100 | 15-18             
+ ...api/monitoring |   88.88 |       75 |     100 |     100 |                   
+  +server.js       |   88.88 |       75 |     100 |     100 | 11                
+ ...i/service-logs |    92.3 |       75 |     100 |    90.9 |                   
+  +server.js       |    92.3 |       75 |     100 |    90.9 | 13                
+ ...utes/api/users |     100 |       75 |     100 |     100 |                   
+  +server.js       |     100 |       75 |     100 |     100 | 5-7               
+ ...sers/[id]/role |     100 |       80 |     100 |     100 |                   
+  +server.js       |     100 |       80 |     100 |     100 | 7,15              
+ ...rs/[id]/status |     100 |       80 |     100 |     100 |                   
+  +server.js       |     100 |       80 |     100 |     100 | 7,15              
+ ...routes/sign-in |   88.57 |       75 |     100 |   80.95 |                   
+  +page.svelte     |   88.57 |       75 |     100 |   80.95 | 14-15,18-19       
+ src/routes/users  |   93.37 |    71.87 |   89.47 |   94.73 |                   
+  +page.svelte     |   93.37 |    71.87 |   89.47 |   94.73 | 42-44             
+-------------------|---------|----------|---------|---------|-------------------
+
+=============================== Coverage summary ===============================
+Statements   : 94.85% ( 2929/3088 )
+Branches     : 81.43% ( 1329/1632 )
+Functions    : 92.26% ( 501/543 )
+Lines        : 95.77% ( 1292/1349 )
+================================================================================
