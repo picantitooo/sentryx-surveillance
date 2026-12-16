@@ -165,6 +165,7 @@ export async function startTestApplication({ browserFixtures = false } = {}) {
   let output = '';
   const viteEntry = join(projectRoot, 'node_modules', 'vite', 'bin', 'vite.js');
   const frontendEnvironment = {
+    PUBLIC_CLERK_PUBLISHABLE_KEY: 'pk_test_Y2xlcmsuZXhhbXBsZS50ZXN0JA',
     ...process.env,
     CAMERA_PLAYBACK_URL: 'https://media.example/camera01/',
     INFERENCE_API_URL: backendUrl,
