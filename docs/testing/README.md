@@ -1,23 +1,35 @@
 # Pruebas de SentriX
 
-Última ejecución completa: **14-12-2026**, sobre `main` (d0c8610) más los ajustes de reproducibilidad descritos abajo.
+Última ejecución completa: **14-12-2026**, sobre `main` con los ajustes de reproducibilidad descritos abajo.
 Equipo: Windows 11, Python 3.14, Node 24, PostgreSQL 18 local y temporal. Ninguna prueba escribe en la base de operación.
+
+## Dónde están las pruebas
+
+| Carpeta | Lenguaje y herramienta | Qué prueba |
+| --- | --- | --- |
+| `backend/tests/` | Python, pytest | API e inferencia: `unit`, `black-box`, `integration`, `e2e` |
+| `tests/vitest/` | JavaScript, Vitest | Unitarias y de componentes del panel |
+| `tests/black-box/`, `tests/integration/`, `tests/e2e/` | JavaScript, node:test y Playwright | Panel contra la API |
+| `tests/smoke/`, `tests/load/` | Node y Locust | Despliegue publicado y carga |
+| `qa/` | Python, Selenium + BDD | Caja negra del panel en el navegador |
 
 ## Qué tipos aplican y por qué
 
 | Tipo | ¿Aplica? | Justificación | Dónde está el código | Log |
 | --- | --- | --- | --- | --- |
 | Funcionales (casos de uso) | Sí | El panel y la API tienen flujos que un operador usa | `funcionales/Casos_de_prueba_SentriX.xlsx` (plantilla del curso) | Resultados dentro de la plantilla |
-| Unitarias | Sí | Reglas de alertas, permisos, roles y servicios del panel | `backend/tests/unit`, `tests/unit`, `tests/vitest` | `logs/backend-unit.log`, `logs/frontend-unit.log` |
+| Unitarias | Sí | Reglas de alertas, permisos, roles y servicios del panel | `backend/tests/unit`, `tests/vitest` | `logs/backend-unit.log`, `logs/frontend-vitest.log` |
 | Caja negra | Sí | Contratos HTTP, validación y seguridad vistos desde fuera | `backend/tests/black-box`, `tests/black-box`, `qa/` | `logs/backend-black-box.log`, `logs/frontend-black-box.log`, `logs/qa-selenium-public.log` |
 | Caja blanca | Sí | Cobertura de sentencias y ramas sobre el código | pytest-cov y cobertura V8 de Vitest | `logs/backend-pytest.log`, `logs/frontend-vitest.log` |
 | Integración | Sí | PostgreSQL, streaming, clips, autenticación e inferencia remota | `backend/tests/integration`, `tests/integration` | `logs/backend-integration.log`, `logs/frontend-integration.log` |
 | Extremo a extremo | Sí | Flujos completos por HTTP y disponibilidad del video | `backend/tests/e2e`, `tests/e2e` | `logs/backend-e2e.log`, `logs/frontend-e2e-api.log` |
 | Humo | Sí | Comprobar en segundos que el despliegue responde | `tests/smoke` | `logs/smoke-produccion.log` |
 | Carga | Sí | Varios operadores consultando el panel a la vez | `tests/load` (Locust) | `logs/carga-local.log`, `tests/load/results` |
-| Rendimiento y concurrencia | Sí | El análisis de video es en tiempo real y escala por cámaras | `evidence/` | `evidence/{rendimiento,concurrencia,escalamiento}` |
+| Rendimiento y concurrencia | Sí | El análisis de video es en tiempo real y escala por cámaras | [`evidence/`](evidence/README.md) | `evidence/{rendimiento,concurrencia,escalamiento}` |
 | Accesibilidad y rendimiento web | Sí | Panel usado en navegador | Lighthouse | `evidence/lighthouse` |
 | Agentes de IA | **No** | SentriX no usa agentes ni modelos de lenguaje: los modelos son clasificadores de video con salida numérica, que se validan con métricas (sección de modelos del informe) | — | — |
+
+La lista de casos aprobados en las campañas anteriores está en [`casos_aprobados.md`](casos_aprobados.md).
 
 ## Resultados
 
@@ -79,7 +91,7 @@ No se usan cuadernos de Colab: todo se ejecuta con los comandos anteriores.
 
 ## Ajustes hechos el 14-12 para que las pruebas corran en un clon limpio
 
-1. `package.json` declara Vitest, jsdom y Testing Library; `test:unit` usa Vitest.
+1. `package.json` declara Vitest, jsdom y Testing Library; `test:unit` corre toda la suite de `tests/vitest`.
 2. `vitest.config.ts` y el servidor de pruebas de caja negra definen valores ficticios de entorno.
 3. `backend/requirements-test.txt` agrega OpenCV y ONNX Runtime (CPU).
 4. `qa/pytest.ini` desactiva un complemento de Allure duplicado.

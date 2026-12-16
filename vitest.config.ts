@@ -14,7 +14,7 @@ export default mergeConfig(viteConfig, defineConfig({
     conditions: ['browser']
   },
   test: {
-    include: ['tests/{unit,vitest}/**/*.test.{js,ts}'],
+    include: ['tests/vitest/**/*.test.{js,ts}'],
     reporters: ['default', 'junit', 'json'],
     outputFile: { junit: 'reports/vitest/junit.xml', json: 'reports/vitest/execution.json' },
     environment: 'jsdom',

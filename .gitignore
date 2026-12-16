@@ -87,3 +87,6 @@ data/*.json
 .DS_Store
 playwright-report/
 test-results/
+
+# Temporales de las mediciones
+docs/testing/evidence/**/pid_*.txt

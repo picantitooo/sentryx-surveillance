@@ -6,37 +6,55 @@
  RUN  v4.1.12 <repo>
       Coverage enabled with v8
 
- ✓ tests/vitest/presentation/server-contracts.test.js (6 tests) 71ms
- ✓ tests/vitest/infrastructure/camera-adapters.test.js (3 tests) 88ms
- ✓ tests/vitest/presentation/input-validation.test.js (6 tests) 80ms
- ✓ tests/vitest/infrastructure/fastapi-http.test.js (6 tests) 75ms
- ✓ tests/vitest/presentation/endpoints.test.js (57 tests) 237ms
- ✓ tests/unit/application/monitoring-service.test.js (4 tests) 9ms
- ✓ tests/vitest/application/dashboard.test.js (4 tests) 10ms
- ✓ tests/vitest/presentation/clerk-client.test.js (3 tests) 286ms
- ✓ tests/unit/application/camera-service.test.js (7 tests) 8ms
- ✓ tests/unit/application/pagination-services.test.js (8 tests) 10ms
- ✓ tests/vitest/application/camera-failures.test.js (6 tests) 19ms
- ✓ tests/vitest/application/services.test.js (3 tests) 14ms
- ✓ tests/unit/presentation/source-status.test.js (2 tests) 4ms
- ✓ tests/vitest/domain/camera.test.js (13 tests) 7ms
- ✓ tests/unit/application/service-log-service.test.js (2 tests) 5ms
- ✓ tests/unit/domain/camera.test.js (3 tests) 4ms
- ✓ tests/vitest/presentation/alerts-view.test.ts (5 tests) 474ms
-     ✓ muestra interrupciones y delega detalle, filtros y paginación  402ms
- ✓ tests/vitest/presentation/dialog-and-icons.test.ts (8 tests) 472ms
- ✓ tests/vitest/presentation/source-status.test.js (2 tests) 4ms
- ✓ tests/vitest/presentation/pages.test.ts (37 tests) 6127ms
-   ✓ reintenta errores transitorios de perfil y permite recuperar la sesión manualmente  439ms
-   ✓ persiste el contraste reforzado y restaura la preferencia al montar de nuevo  507ms
-   ✓ pagina fuentes y permite ocultar y recuperar el reproductor de la cámara seleccionada  373ms
-   ✓ restablece tamaño de texto, espaciado y ayudas de lectura  949ms
-   ✓ resume incidencias por clase y hora y abre los eventos desde una alerta prioritaria  391ms
+ ✓ tests/vitest/presentation/server-contracts.test.js (6 tests) 103ms
+ ✓ tests/vitest/infrastructure/camera-adapters.test.js (3 tests) 137ms
+ ✓ tests/vitest/presentation/input-validation.test.js (6 tests) 116ms
+ ✓ tests/vitest/infrastructure/fastapi-http.test.js (6 tests) 103ms
+ ✓ tests/vitest/presentation/endpoints.test.js (57 tests) 261ms
+ ✓ tests/vitest/application/monitoring-service.test.js (4 tests) 14ms
+ ✓ tests/vitest/application/dashboard.test.js (4 tests) 19ms
+ ✓ tests/vitest/application/services.test.js (3 tests) 16ms
+ ✓ tests/vitest/application/camera-service.test.js (7 tests) 19ms
+ ✓ tests/vitest/application/camera-failures.test.js (6 tests) 30ms
+ ✓ tests/vitest/application/pagination-services.test.js (8 tests) 22ms
+ ✓ tests/vitest/presentation/clerk-client.test.js (3 tests) 1328ms
+   ✓ comparte una única carga e inicializa Clerk antes de solicitar el token  1315ms
+ ✓ tests/vitest/application/service-log-service.test.js (2 tests) 11ms
+ ✓ tests/vitest/domain/camera.test.js (13 tests) 14ms
+ ✓ tests/vitest/presentation/source-status-labels.test.js (2 tests) 9ms
+ ✓ tests/vitest/domain/camera-rules.test.js (3 tests) 7ms
+ ✓ tests/vitest/presentation/source-status.test.js (2 tests) 10ms
+ ✓ tests/vitest/presentation/alerts-view.test.ts (5 tests) 801ms
+     ✓ muestra interrupciones y delega detalle, filtros y paginación  658ms
+ ✓ tests/vitest/presentation/dialog-and-icons.test.ts (8 tests) 811ms
+   ✓ representa la disponibilidad de evidencia {"loading":true}  381ms
+ ✓ tests/vitest/presentation/pages.test.ts (37 tests) 15481ms
+   ✓ reintenta errores transitorios de perfil y permite recuperar la sesión manualmente  775ms
+   ✓ recarga detecciones si la caché está caducada  486ms
+   ✓ recarga detecciones si la caché está corrupta  411ms
+   ✓ cierra el formulario con Escape y devuelve el foco a la acción que lo abrió  311ms
+   ✓ previene registros duplicados e inseguros y conserva campos ante un fallo del servidor  379ms
+   ✓ registra la cámara aunque el análisis no arranque y permite reintentar  376ms
+   ✓ consulta alertas, abre evidencias y muestra un clip parcial  301ms
+   ✓ reutiliza la consulta de alertas al volver y permite ignorar la caché al actualizar  382ms
+   ✓ permite editar la misma transmisión y muestra el fallo de reinicio sin deshacer la edición  334ms
+   ✓ persiste el contraste reforzado y restaura la preferencia al montar de nuevo  1299ms
+   ✓ pagina fuentes y permite ocultar y recuperar el reproductor de la cámara seleccionada  883ms
+   ✓ distingue el cierre de un incidente de un receptor conectado sin fotogramas  348ms
+   ✓ permite filtrar alertas por cámara y clase, paginar y mostrar el fallo de la consulta  396ms
+   ✓ mantiene la cámara si el borrado falla y permite descartar el aviso  309ms
+   ✓ restablece tamaño de texto, espaciado y ayudas de lectura  2753ms
+   ✓ respeta la cancelación del borrado y elimina la fuente tras confirmación y éxito  332ms
+   ✓ resume incidencias por clase y hora y abre los eventos desde una alerta prioritaria  1109ms
+   ✓ pagina el historial técnico, mantiene sus métricas y vuelve al inicio al buscar por sesión  445ms
+   ✓ usa el total del servidor y vuelve a la página anterior conservando el resultado  502ms
+   ✓ muestra las acciones de inventario permitidas al rol admin  706ms
+   ✓ muestra las acciones de inventario permitidas al rol operator  716ms
 
  Test Files  20 passed (20)
       Tests  185 passed (185)
-   Start at  10:07:46
-   Duration  12.55s (transform 19.71s, setup 41.16s, import 7.17s, tests 8.01s, environment 29.44s)
+   Start at  18:09:36
+   Duration  25.49s (transform 35.34s, setup 66.85s, import 13.88s, tests 19.31s, environment 37.47s)
 
 JSON report written to <repo>/reports/vitest/execution.json
 JUNIT report written to <repo>/reports/vitest/junit.xml
