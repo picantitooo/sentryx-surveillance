@@ -87,6 +87,9 @@ data/*.json
 .DS_Store
 playwright-report/
 test-results/
+test-results-production/
+playwright-report-production/
+test-results-production-summary.json
 
 # Artefactos reproducibles de QA (no incluir evidencias de ejecuciones locales)
 /qa/.venv/
