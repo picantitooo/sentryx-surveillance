@@ -31,6 +31,21 @@ Equipo: Windows 11, Python 3.14, Node 24, PostgreSQL 18 local y temporal. Ningun
 
 La lista de casos aprobados en las campañas anteriores está en [`casos_aprobados.md`](casos_aprobados.md).
 
+## Documentos de casos de prueba
+
+Un documento por tipo, con escenarios, entradas, condiciones y resultados (Word y PDF en [`documentos/`](documentos/)):
+
+| Tipo | Documento |
+| --- | --- |
+| Unitaria | `documentos/Documento Unitaria` |
+| Caja negra | `documentos/Documento Caja Negra` |
+| Caja blanca | `documentos/Documento Caja Blanca` |
+| Carga | `documentos/Documento Carga` |
+| Humo | `documentos/Documento Humo` |
+| Integración | `documentos/Documento Integración` |
+
+El informe Allure de la campaña de caja negra del 8-12-2026 (110 casos) está en [`evidence/allure-campana-2026-12-08/`](evidence/allure-campana-2026-12-08/). Es un sitio estático: se abre sirviendo la carpeta con un servidor web local (por ejemplo `python -m http.server` dentro de ella).
+
 ## Resultados
 
 | Suite | Pasan / total | Cobertura |
