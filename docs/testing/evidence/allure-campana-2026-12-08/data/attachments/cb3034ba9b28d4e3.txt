@@ -1,0 +1,1 @@
+2026-12-08T05:19:16.096241+00:00 {"case_id": "BB-COMP-05", "status": "blocked", "duration_s": 2.599115699995309, "phase": "call", "target": "www.sentrixsurveillance.tech", "timestamp": "2026-12-08T05:19:16.094344+00:00", "browser": "chrome", "reason": "ejecutar con navegador edge')"}

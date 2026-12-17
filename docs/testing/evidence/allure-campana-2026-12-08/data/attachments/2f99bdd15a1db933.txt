@@ -1,0 +1,1 @@
+2026-12-08T05:17:43.252761+00:00 {"case_id": "BB-EVI-06", "status": "passed", "duration_s": 2.324370700000145, "phase": "call", "target": "www.sentrixsurveillance.tech", "timestamp": "2026-12-08T05:17:43.251590+00:00", "browser": "chrome", "reason": null}

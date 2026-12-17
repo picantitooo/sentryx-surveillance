@@ -1,0 +1,1 @@
+2026-12-08T05:17:23.667625+00:00 {"case_id": "BB-ALT-09", "status": "passed", "duration_s": 1.772875999995449, "phase": "call", "target": "www.sentrixsurveillance.tech", "timestamp": "2026-12-08T05:17:23.666383+00:00", "browser": "chrome", "reason": null}

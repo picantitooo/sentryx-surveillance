@@ -1,0 +1,1 @@
+2026-12-08T05:19:41.018045+00:00 {"case_id": "BB-CAM-05", "status": "blocked", "duration_s": 0.00048429999878862873, "phase": "setup", "target": "www.sentrixsurveillance.tech", "timestamp": "2026-12-08T05:19:41.011294+00:00", "browser": "chrome", "reason": "se requiere un entorno aislado.')"}

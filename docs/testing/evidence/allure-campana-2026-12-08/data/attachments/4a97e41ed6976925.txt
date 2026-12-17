@@ -1,0 +1,1 @@
+2026-12-08T05:19:41.148700+00:00 {"case_id": "BB-ALT-01", "status": "blocked", "duration_s": 0.00413920000573853, "phase": "call", "target": "www.sentrixsurveillance.tech", "timestamp": "2026-12-08T05:19:41.147063+00:00", "browser": "chrome", "reason": "falta configurar SENTRIX_TEST_CAMERA_ID')"}

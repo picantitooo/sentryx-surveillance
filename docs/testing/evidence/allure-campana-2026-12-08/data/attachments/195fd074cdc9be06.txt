@@ -1,0 +1,1 @@
+2026-12-08T05:19:00.290364+00:00 {"case_id": "BB-REC-06", "status": "passed", "duration_s": 2.2150775999980397, "phase": "call", "target": "www.sentrixsurveillance.tech", "timestamp": "2026-12-08T05:19:00.288855+00:00", "browser": "chrome", "reason": null}
