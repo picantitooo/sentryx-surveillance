@@ -1,0 +1,1 @@
+2026-12-08T05:19:29.680268+00:00 {"case_id": "BB-NAV-04", "status": "passed", "duration_s": 1.7563455999988946, "phase": "call", "target": "www.sentrixsurveillance.tech", "timestamp": "2026-12-08T05:19:29.679068+00:00", "browser": "chrome", "reason": null}

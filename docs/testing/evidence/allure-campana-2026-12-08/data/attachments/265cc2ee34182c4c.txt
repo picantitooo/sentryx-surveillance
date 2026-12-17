@@ -1,0 +1,1 @@
+2026-12-08T05:16:34.116815+00:00 {"case_id": "BB-MON-08", "status": "blocked", "duration_s": 1.6356267999944976, "phase": "call", "target": "www.sentrixsurveillance.tech", "timestamp": "2026-12-08T05:16:34.114911+00:00", "browser": "chrome", "reason": "datos requeridos no disponibles: .monitor-pagination')"}

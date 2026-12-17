@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"7296a32e12e5fd36cd02e01fc85f83ff","name":"Pruebas de caja negra","statistic":{"failed":1,"broken":4,"skipped":8,"passed":82,"unknown":0,"total":95}},{"uid":"e387fa4bb326b54ea8c19c2822aba374","name":"tests","statistic":{"failed":0,"broken":0,"skipped":15,"passed":0,"unknown":0,"total":15}}]}

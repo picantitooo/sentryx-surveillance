@@ -1,0 +1,1 @@
+2026-12-08T05:19:41.234294+00:00 {"case_id": "BB-EVI-01", "status": "blocked", "duration_s": 0.00048120000428752974, "phase": "setup", "target": "www.sentrixsurveillance.tech", "timestamp": "2026-12-08T05:19:41.231271+00:00", "browser": "chrome", "reason": "se requiere un entorno aislado.')"}

@@ -1,0 +1,1 @@
+2026-12-08T05:15:23.352171+00:00 {"case_id": "BB-CAM-10", "status": "passed", "duration_s": 2.1059089999980642, "phase": "call", "target": "www.sentrixsurveillance.tech", "timestamp": "2026-12-08T05:15:23.350125+00:00", "browser": "chrome", "reason": null}

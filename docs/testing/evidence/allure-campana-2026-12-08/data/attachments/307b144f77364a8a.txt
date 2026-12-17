@@ -1,0 +1,1 @@
+2026-12-08T05:17:05.727908+00:00 {"case_id": "BB-DET-07", "status": "failed", "duration_s": 22.380562199999986, "phase": "call", "target": "www.sentrixsurveillance.tech", "timestamp": "2026-12-08T05:17:05.726796+00:00", "browser": "chrome", "reason": "Consultar fase y evidencia"}

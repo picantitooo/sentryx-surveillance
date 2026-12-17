@@ -1,0 +1,1 @@
+2026-12-08T05:19:41.125947+00:00 {"case_id": "BB-DET-01", "status": "blocked", "duration_s": 0.0031977000035112724, "phase": "call", "target": "www.sentrixsurveillance.tech", "timestamp": "2026-12-08T05:19:41.124707+00:00", "browser": "chrome", "reason": "falta configurar SENTRIX_TEST_EMPTY_CLASS')"}

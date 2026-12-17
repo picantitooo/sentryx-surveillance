@@ -1,0 +1,1 @@
+2026-12-08T05:15:49.225189+00:00 {"case_id": "BB-ACC-09", "status": "passed", "duration_s": 3.2477568999966024, "phase": "call", "target": "www.sentrixsurveillance.tech", "timestamp": "2026-12-08T05:15:49.220283+00:00", "browser": "chrome", "reason": null}

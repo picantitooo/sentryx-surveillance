@@ -1,0 +1,1 @@
+2026-12-08T05:19:33.312020+00:00 {"case_id": "BB-INV-02", "status": "blocked", "duration_s": 0.0002682999984244816, "phase": "setup", "target": "www.sentrixsurveillance.tech", "timestamp": "2026-12-08T05:19:33.310755+00:00", "browser": "chrome", "reason": "se requiere un entorno aislado.')"}

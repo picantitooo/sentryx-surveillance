@@ -1,0 +1,1 @@
+2026-12-08T05:15:53.484415+00:00 {"case_id": "BB-DET-03", "status": "passed", "duration_s": 2.2969615000038175, "phase": "call", "target": "www.sentrixsurveillance.tech", "timestamp": "2026-12-08T05:15:53.483073+00:00", "browser": "chrome", "reason": null}

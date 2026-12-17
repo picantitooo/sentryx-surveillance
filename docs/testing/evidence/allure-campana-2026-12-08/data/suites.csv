@@ -1,0 +1,206 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Entrada: 1
+Resultado esperado: Monitoreo en vivo","1842","BB-MON-05 · BB-MON-05 Resumen abre monitor","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Monitoreo e inferencia","",""
+"Entrada: 
+Resultado esperado: Recuperar navegación después de recarga: Monitoreo en vivo","3475","BB-REC-02 · BB-REC-02 Recuperar navegación después de recarga: Monitoreo en vivo","Pruebas de caja negra","2026-12-08","passed","2026-12-08","state_transition","Recuperación","",""
+"Entrada: 
+Resultado esperado: Foco inicial del detalle","2324","BB-EVI-06 · BB-EVI-06 Foco inicial del detalle","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Evidencias","",""
+"Entrada: 
+Resultado esperado: Inventario abre monitor autorizado","1961","BB-MON-10 · BB-MON-10 Inventario abre monitor autorizado","Pruebas de caja negra","2026-12-08","skipped","2026-12-08","use_case","Monitoreo e inferencia","",""
+"Entrada: Cambiar a cámaras y regresar al resumen
+Resultado esperado: El resumen y su opción de navegación quedan activos.","1857","BB-NAV-01 · BB-NAV-01 regreso-resumen — Cambiar a cámaras y regresar al resumen","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Navegación","",""
+"C:\Users\Marisella Davalos\Documents\Codex\2026-10-27\verifica-porfavor-que-el-proyecto-de-2\SentriX_panel_integrado\sentryx-surveillance\qa\features\staging.feature: BB-EVI-01 detalle-clip-disponible — Evento sintético con clip preparado","0","test_bbevi01_detalleclipdisponible__evento_sintético_con_clip_preparado","tests","2026-12-08","skipped","2026-12-08","","test_staging","",""
+"Entrada: Diálogo abierto en panel de prueba y tecla Escape
+Resultado esperado: Cierra el diálogo y devuelve el foco a su disparador.","1898","BB-ACC-01 · BB-ACC-01 dialogo-abierto-cerrado — Diálogo abierto en panel de prueba y tecla Escape","Pruebas de caja negra","2026-12-08","passed","2026-12-08","transition","Accesibilidad","",""
+"Entrada: Seleccionar Detecciones
+Resultado esperado: La opción queda activa y aparecen Historial de detecciones y table.","1786","BB-NAV-03 · BB-NAV-03 abre Detecciones desde el menú","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Navegación","",""
+"Entrada: Clase con cero filas en el conjunto sembrado
+Resultado esperado: Muestra estado vacío, sin mensaje de caída.","3","BB-DET-01 · BB-DET-01 filtro-sin-coincidencias — Clase con cero filas en el conjunto sembrado","Pruebas de caja negra","2026-12-08","skipped","2026-12-08","equivalence","Detecciones","",""
+"Entrada: 
+Resultado esperado: Recuperar navegación después de recarga: Registros del servicio","3424","BB-REC-05 · BB-REC-05 Recuperar navegación después de recarga: Registros del servicio","Pruebas de caja negra","2026-12-08","passed","2026-12-08","state_transition","Recuperación","",""
+"Entrada: Combinar interrumpido y robo
+Resultado esperado: Las filas visibles coinciden o se muestra el estado vacío.","2552","BB-ALT-02 · BB-ALT-02 estado-clase — Combinar interrumpido y robo","Pruebas de caja negra","2026-12-08","passed","2026-12-08","combinatorial","Alertas","",""
+"Entrada: firefox
+Resultado esperado: Flujo de navegación firefox Cámaras","1562","BB-COMP-03 · BB-COMP-03 Flujo de navegación firefox Cámaras","Pruebas de caja negra","2026-12-08","skipped","2026-12-08","use_case","Compatibilidad","",""
+"Entrada: Combinar nivel ERROR y una búsqueda sintética
+Resultado esperado: Muestra el estado vacío conservando el nivel.","2550","BB-LOG-02 · BB-LOG-02 nivel-busqueda — Combinar nivel ERROR y una búsqueda sintética","Pruebas de caja negra","2026-12-08","passed","2026-12-08","combinatorial","Logs","",""
+"Entrada: 
+Resultado esperado: Recuperar listado al limpiar búsqueda","3661","BB-REC-07 · BB-REC-07 Recuperar listado al limpiar búsqueda","Pruebas de caja negra","2026-12-08","passed","2026-12-08","state_transition","Recuperación","",""
+"Entrada: Detecciones · dates · .filters input[type=date]
+Resultado esperado: 2026-12-07;2026-12-06","2297","BB-DET-03 · BB-DET-03 fechas-invertidas — Detecciones · dates · .filters input[type=date]","Pruebas de caja negra","2026-12-08","passed","2026-12-08","equivalence","Detecciones","",""
+"Entrada: Seleccionar Cámaras
+Resultado esperado: La opción queda activa y aparecen Inventario de cámaras y .camera-table, .table-surface .empty.","5242","BB-NAV-02 · BB-NAV-02 abre Cámaras desde el menú","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Navegación","",""
+"C:\Users\Marisella Davalos\Documents\Codex\2026-10-27\verifica-porfavor-que-el-proyecto-de-2\SentriX_panel_integrado\sentryx-surveillance\qa\features\staging.feature: BB-MON-01 fuente-detenida-analizando — Fuente sintética y worker aislado","0","test_bbmon01_fuentedetenidaanalizando__fuente_sintética_y_worker_aislado","tests","2026-12-08","skipped","2026-12-08","","test_staging","",""
+"Entrada: / · reload · nav[aria-label='Navegación principal']
+Resultado esperado: /","4474","BB-AUTH-05 · BB-AUTH-05 recarga-autenticada — / · reload · nav[aria-label='Navegación principal']","Pruebas de caja negra","2026-12-08","passed","2026-12-08","transition","Autenticación","",""
+"Entrada: DEBUG
+Resultado esperado: Filtrar nivel DEBUG","2379","BB-LOG-06 · BB-LOG-06 Filtrar nivel DEBUG","Pruebas de caja negra","2026-12-08","failed","2026-12-08","equivalence","Logs","",""
+"Entrada: hurto
+Resultado esperado: Filtrar clasificación hurto","2413","BB-DET-06 · BB-DET-06 Filtrar clasificación hurto","Pruebas de caja negra","2026-12-08","passed","2026-12-08","equivalence","Detecciones","",""
+"C:\Users\Marisella Davalos\Documents\Codex\2026-10-27\verifica-porfavor-que-el-proyecto-de-2\SentriX_panel_integrado\sentryx-surveillance\qa\features\staging.feature: BB-CAM-05 protocolo-http — Fuente HTTP sintética","0","test_bbcam05_protocolohttp__fuente_http_sintética","tests","2026-12-08","skipped","2026-12-08","","test_staging","",""
+"Entrada: Sesión operador de pruebas, /users
+Resultado esperado: Muestra acceso denegado sin formulario de invitación.","4174","BB-USER-02 · BB-USER-02 operador-denegado — Sesión operador de pruebas, /users","Pruebas de caja negra","2026-12-08","passed","2026-12-08","decision","Usuarios","",""
+"Entrada: /users · link · a[href='/']
+Resultado esperado: /","22141","BB-USR-03 · BB-USR-03 volver-panel — /users · link · a[href='/']","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Usuarios","",""
+"Entrada: / · cycle · Agrandar texto
+Resultado esperado: Grande;Muy grande;Normal","3991","BB-ACC-03 · BB-ACC-03 tamano-ciclico — / · cycle · Agrandar texto","Pruebas de caja negra","2026-12-08","passed","2026-12-08","transition","Accesibilidad","",""
+"Entrada: 
+Resultado esperado: Restablecer filtro de estado","2069","BB-ALT-07 · BB-ALT-07 Restablecer filtro de estado","Pruebas de caja negra","2026-12-08","passed","2026-12-08","state_transition","Alertas","",""
+"Entrada: /users · options · form select
+Resultado esperado: operator;admin","2908","BB-USR-07 · BB-USR-07 roles-ofrecidos — /users · options · form select","Pruebas de caja negra","2026-12-08","passed","2026-12-08","decision","Usuarios","",""
+"Entrada: Eventos y alertas · empty_search · .event-filters input
+Resultado esperado: No hay eventos para estos filtros","3104","BB-ALT-03 · BB-ALT-03 busqueda-vacia — Eventos y alertas · empty_search · .event-filters input","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Alertas","",""
+"C:\Users\Marisella Davalos\Documents\Codex\2026-10-27\verifica-porfavor-que-el-proyecto-de-2\SentriX_panel_integrado\sentryx-surveillance\qa\features\staging.feature: BB-CAM-07 nombre-blanco-normalizado — Nombre con tres espacios y URL HTTPS sintética","0","test_bbcam07_nombreblanconormalizado__nombre_con_tres_espacios_y_url_https_sintética","tests","2026-12-08","skipped","2026-12-08","","test_staging","",""
+"Entrada: 
+Resultado esperado: Recuperar logs al limpiar búsqueda","2748","BB-REC-08 · BB-REC-08 Recuperar logs al limpiar búsqueda","Pruebas de caja negra","2026-12-08","passed","2026-12-08","state_transition","Recuperación","",""
+"Entrada: Cámaras · maxlength · #name
+Resultado esperado: 100","2122","BB-CAM-11 · BB-CAM-11 limite-texto-nativo — Cámaras · maxlength · #name","Pruebas de caja negra","2026-12-08","passed","2026-12-08","boundary","Cámaras","",""
+"Entrada: 
+Resultado esperado: Cerrar evidencia con botón","2193","BB-EVI-04 · BB-EVI-04 Cerrar evidencia con botón","Pruebas de caja negra","2026-12-08","passed","2026-12-08","state_transition","Evidencias","",""
+"Entrada: .detection-pagination
+Resultado esperado: Primera página sin retroceso","1782","BB-DET-09 · BB-DET-09 Primera página sin retroceso","Pruebas de caja negra","2026-12-08","passed","2026-12-08","boundary","Detecciones","",""
+"Entrada: normal
+Resultado esperado: Filtrar clasificación normal","2390","BB-DET-05 · BB-DET-05 Filtrar clasificación normal","Pruebas de caja negra","2026-12-08","passed","2026-12-08","equivalence","Detecciones","",""
+"Entrada: Seleccionar Monitoreo en vivo
+Resultado esperado: La opción queda activa y aparecen Monitoreo en vivo y .camera-wall, .surface.empty.","1801","BB-NAV-06 · BB-NAV-06 abre Monitoreo en vivo desde el menú","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Navegación","",""
+"Entrada: 
+Resultado esperado: Cancelar edición conserva nombre","2080","BB-CAM-17 · BB-CAM-17 Cancelar edición conserva nombre","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Cámaras","",""
+"Entrada: active
+Resultado esperado: Filtrar estado active","2467","BB-ALT-05 · BB-ALT-05 Filtrar estado active","Pruebas de caja negra","2026-12-08","passed","2026-12-08","equivalence","Alertas","",""
+"Entrada: / · toggle · Separar letras
+Resultado esperado: true","3370","BB-ACC-04 · BB-ACC-04 espaciado — / · toggle · Separar letras","Pruebas de caja negra","2026-12-08","passed","2026-12-08","transition","Accesibilidad","",""
+"Entrada: Eventos y alertas · options · .event-filters label:nth-child(2) select
+Resultado esperado: all;active;closed;interrupted","1768","BB-ALT-04 · BB-ALT-04 estados-ofrecidos — Eventos y alertas · options · .event-filters label:nth-child(2) select","Pruebas de caja negra","2026-12-08","passed","2026-12-08","decision","Alertas","",""
+"C:\Users\Marisella Davalos\Documents\Codex\2026-10-27\verifica-porfavor-que-el-proyecto-de-2\SentriX_panel_integrado\sentryx-surveillance\qa\features\staging.feature: BB-CAM-09 url-fuente-formato — Segmento de fuente con punto","0","test_bbcam09_urlfuenteformato__segmento_de_fuente_con_punto","tests","2026-12-08","skipped","2026-12-08","","test_staging","",""
+"Entrada: 
+Resultado esperado: Regresar del monitor ampliado","1939","BB-MON-07 · BB-MON-07 Regresar del monitor ampliado","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Monitoreo e inferencia","",""
+"Entrada: 
+Resultado esperado: Cerrar evidencia con Escape","2150","BB-EVI-05 · BB-EVI-05 Cerrar evidencia con Escape","Pruebas de caja negra","2026-12-08","passed","2026-12-08","state_transition","Evidencias","",""
+"Entrada: 
+Resultado esperado: Recuperar navegación después de recarga: Cámaras","3374","BB-REC-01 · BB-REC-01 Recuperar navegación después de recarga: Cámaras","Pruebas de caja negra","2026-12-08","passed","2026-12-08","state_transition","Recuperación","",""
+"C:\Users\Marisella Davalos\Documents\Codex\2026-10-27\verifica-porfavor-que-el-proyecto-de-2\SentriX_panel_integrado\sentryx-surveillance\qa\features\staging.feature: BB-CAM-01 nombre-99 — Nombre de 99 caracteres, fuente HTTPS de prueba","0","test_bbcam01_nombre99__nombre_de_99_caracteres_fuente_https_de_prueba","tests","2026-12-08","skipped","2026-12-08","","test_staging","",""
+"Entrada: / · toggle · Reducir movimiento
+Resultado esperado: true","3233","BB-ACC-07 · BB-ACC-07 movimiento — / · toggle · Reducir movimiento","Pruebas de caja negra","2026-12-08","passed","2026-12-08","transition","Accesibilidad","",""
+"C:\Users\Marisella Davalos\Documents\Codex\2026-10-27\verifica-porfavor-que-el-proyecto-de-2\SentriX_panel_integrado\sentryx-surveillance\qa\features\staging.feature: BB-CAM-02 nombre-100 — Nombre de 100 caracteres, fuente HTTPS de prueba","0","test_bbcam02_nombre100__nombre_de_100_caracteres_fuente_https_de_prueba","tests","2026-12-08","skipped","2026-12-08","","test_staging","",""
+"Entrada: 
+Resultado esperado: Monitor abre detalle de fuente autorizada","1950","BB-MON-06 · BB-MON-06 Monitor abre detalle de fuente autorizada","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Monitoreo e inferencia","",""
+"Entrada: 
+Resultado esperado: Detalle presenta tiempos","2218","BB-EVI-08 · BB-EVI-08 Detalle presenta tiempos","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Evidencias","",""
+"Entrada: form input[type=email]
+Resultado esperado: valueMissing","2978","BB-USR-09 · BB-USR-09 Correo obligatorio vacío","Pruebas de caja negra","2026-12-08","passed","2026-12-08","equivalence","Usuarios","",""
+"Entrada: admin
+Resultado esperado: operator","3367","BB-USR-10 · BB-USR-10 Selección de rol administrador reversible","Pruebas de caja negra","2026-12-08","passed","2026-12-08","state_transition","Usuarios","",""
+"Entrada: Detecciones · empty_search · .filters input[placeholder]
+Resultado esperado: No hay detecciones para los filtros seleccionados.","2426","BB-DET-04 · BB-DET-04 busqueda-vacia — Detecciones · empty_search · .filters input[placeholder]","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Detecciones","",""
+"Entrada: CRITICAL
+Resultado esperado: Filtrar nivel CRITICAL","22399","BB-LOG-07 · BB-LOG-07 Filtrar nivel CRITICAL","Pruebas de caja negra","2026-12-08","broken","2026-12-08","equivalence","Logs","",""
+"Entrada: .monitor-pagination
+Resultado esperado: Paginación inicial del monitor","1635","BB-MON-08 · BB-MON-08 Paginación inicial del monitor","Pruebas de caja negra","2026-12-08","skipped","2026-12-08","boundary","Monitoreo e inferencia","",""
+"Entrada: 3
+Resultado esperado: Eventos y alertas","1820","BB-ALT-10 · BB-ALT-10 Resumen abre eventos","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Alertas","",""
+"Entrada: Cámaras · modal_focus · #name
+Resultado esperado: Registrar cámara","1893","BB-ACC-10 · BB-ACC-10 foco-inicial — Cámaras · modal_focus · #name","Pruebas de caja negra","2026-12-08","passed","2026-12-08","transition","Accesibilidad","",""
+"C:\Users\Marisella Davalos\Documents\Codex\2026-10-27\verifica-porfavor-que-el-proyecto-de-2\SentriX_panel_integrado\sentryx-surveillance\qa\features\staging.feature: BB-CAM-12 URL vacía — {""name"": ""QA"", ""url"": """"}","0","test_bbcam12_url_vacía__name_qa_url_","tests","2026-12-08","skipped","2026-12-08","","test_staging","",""
+"Entrada: Alternar contraste dos veces
+Resultado esperado: El control expone y restaura su estado.","1888","BB-ACC-02 · BB-ACC-02 contraste-reversible — Alternar contraste dos veces","Pruebas de caja negra","2026-12-08","passed","2026-12-08","transition","Accesibilidad","",""
+"C:\Users\Marisella Davalos\Documents\Codex\2026-10-27\verifica-porfavor-que-el-proyecto-de-2\SentriX_panel_integrado\sentryx-surveillance\qa\features\staging.feature: BB-CAM-14 Segmento de 65 caracteres — {""name"": ""QA"", ""url"": ""https://media.example.test/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa""}","0","test_bbcam14_segmento_de_65_caracteres__name_qa_url_httpsmediaexampletestaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","tests","2026-12-08","skipped","2026-12-08","","test_staging","",""
+"Entrada: Registros del servicio · has_options · .log-filters select
+Resultado esperado: all;INFO;WARNING;ERROR","1811","BB-LOG-03 · BB-LOG-03 niveles-soportados — Registros del servicio · has_options · .log-filters select","Pruebas de caja negra","2026-12-08","passed","2026-12-08","decision","Logs","",""
+"Entrada: / · toggle · Lectura para dislexia
+Resultado esperado: true","3294","BB-ACC-05 · BB-ACC-05 dislexia — / · toggle · Lectura para dislexia","Pruebas de caja negra","2026-12-08","passed","2026-12-08","transition","Accesibilidad","",""
+"Entrada: /users · native · input[type=email]
+Resultado esperado: typeMismatch","3091","BB-USR-04 · BB-USR-04 correo-malformado — /users · native · input[type=email]","Pruebas de caja negra","2026-12-08","passed","2026-12-08","equivalence","Usuarios","",""
+"C:\Users\Marisella Davalos\Documents\Codex\2026-10-27\verifica-porfavor-que-el-proyecto-de-2\SentriX_panel_integrado\sentryx-surveillance\qa\features\staging.feature: BB-CAM-06 url-credenciales — URL HTTPS con marcadores ficticios de credenciales","0","test_bbcam06_urlcredenciales__url_https_con_marcadores_ficticios_de_credenciales","tests","2026-12-08","skipped","2026-12-08","","test_staging","",""
+"Entrada: edge
+Resultado esperado: Flujo de navegación edge Cámaras","2599","BB-COMP-05 · BB-COMP-05 Flujo de navegación edge Cámaras","Pruebas de caja negra","2026-12-08","skipped","2026-12-08","use_case","Compatibilidad","",""
+"Entrada: / · focuslink · a.skip-link
+Resultado esperado: main-content","3175","BB-ACC-08 · BB-ACC-08 saltar-contenido — / · focuslink · a.skip-link","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Accesibilidad","",""
+"Entrada: http://example.test/camera01/
+Resultado esperado: patternMismatch","2062","BB-CAM-16 · BB-CAM-16 URL HTTP rechazada por patrón","Pruebas de caja negra","2026-12-08","passed","2026-12-08","equivalence","Cámaras","",""
+"Entrada: Cámaras · cancel · main .page-head button
+Resultado esperado: Registrar cámara","2106","BB-CAM-10 · BB-CAM-10 cancelar-alta — Cámaras · cancel · main .page-head button","Pruebas de caja negra","2026-12-08","passed","2026-12-08","transition","Cámaras","",""
+"Entrada: 
+Resultado esperado: Recuperar navegación después de recarga: Detecciones","3307","BB-REC-03 · BB-REC-03 Recuperar navegación después de recarga: Detecciones","Pruebas de caja negra","2026-12-08","passed","2026-12-08","state_transition","Recuperación","",""
+"Entrada: firefox
+Resultado esperado: Flujo de navegación firefox Detecciones","1625","BB-COMP-04 · BB-COMP-04 Flujo de navegación firefox Detecciones","Pruebas de caja negra","2026-12-08","skipped","2026-12-08","use_case","Compatibilidad","",""
+"Entrada: 2
+Resultado esperado: Detecciones","1780","BB-DET-10 · BB-DET-10 Resumen abre historial","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Detecciones","",""
+"Entrada: 
+Resultado esperado: Recuperar navegación después de recarga: Eventos y alertas","3353","BB-REC-04 · BB-REC-04 Recuperar navegación después de recarga: Eventos y alertas","Pruebas de caja negra","2026-12-08","passed","2026-12-08","state_transition","Recuperación","",""
+"Entrada: Combinar fecha inicial y clase robo
+Resultado esperado: Conserva ambos filtros y muestra filas coherentes o vacío.","2084","BB-DET-02 · BB-DET-02 fecha-clase — Combinar fecha inicial y clase robo","Pruebas de caja negra","2026-12-08","broken","2026-12-08","combinatorial","Detecciones","",""
+"Entrada: Monitoreo en vivo · player · Ocultar
+Resultado esperado: Ocultar","1996","BB-MON-02 · BB-MON-02 ocultar-video — Monitoreo en vivo · player · Ocultar","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Monitoreo e inferencia","",""
+"C:\Users\Marisella Davalos\Documents\Codex\2026-10-27\verifica-porfavor-que-el-proyecto-de-2\SentriX_panel_integrado\sentryx-surveillance\qa\features\staging.feature: BB-CAM-04 nombre-ausente — Nombre vacío y URL HTTPS sintética","0","test_bbcam04_nombreausente__nombre_vacío_y_url_https_sintética","tests","2026-12-08","skipped","2026-12-08","","test_staging","",""
+"Entrada: #name
+Resultado esperado: valueMissing","2224","BB-CAM-18 · BB-CAM-18 Nombre obligatorio en alta","Pruebas de caja negra","2026-12-08","passed","2026-12-08","equivalence","Cámaras","",""
+"Entrada: WARNING
+Resultado esperado: Filtrar nivel WARNING","22341","BB-LOG-05 · BB-LOG-05 Filtrar nivel WARNING","Pruebas de caja negra","2026-12-08","broken","2026-12-08","equivalence","Logs","",""
+"Entrada: / · toggle · Alinear lectura
+Resultado esperado: true","3232","BB-ACC-06 · BB-ACC-06 alineacion — / · toggle · Alinear lectura","Pruebas de caja negra","2026-12-08","passed","2026-12-08","transition","Accesibilidad","",""
+"C:\Users\Marisella Davalos\Documents\Codex\2026-10-27\verifica-porfavor-que-el-proyecto-de-2\SentriX_panel_integrado\sentryx-surveillance\qa\features\staging.feature: BB-CAM-13 URL mal formada — {""name"": ""QA"", ""url"": ""no-es-una-url""}","0","test_bbcam13_url_mal_formada__name_qa_url_noesunaurl","tests","2026-12-08","skipped","2026-12-08","","test_staging","",""
+"Entrada: nav[aria-label=""Paginación de eventos""]
+Resultado esperado: Paginación inicial de eventos","1773","BB-ALT-09 · BB-ALT-09 Paginación inicial de eventos","Pruebas de caja negra","2026-12-08","passed","2026-12-08","boundary","Alertas","",""
+"Entrada: 
+Resultado esperado: Recuperar formulario tras cancelar","2215","BB-REC-06 · BB-REC-06 Recuperar formulario tras cancelar","Pruebas de caja negra","2026-12-08","passed","2026-12-08","state_transition","Recuperación","",""
+"Entrada: /sign-in · redirect · nav[aria-label='Navegación principal']
+Resultado esperado: /","34501","BB-AUTH-04 · BB-AUTH-04 ingreso-con-sesion — /sign-in · redirect · nav[aria-label='Navegación principal']","Pruebas de caja negra","2026-12-08","passed","2026-12-08","transition","Autenticación","",""
+"Entrada: 
+Resultado esperado: Detalle identifica cámara","2165","BB-EVI-03 · BB-EVI-03 Detalle identifica cámara","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Evidencias","",""
+"Entrada: 
+Resultado esperado: Actualizar conserva nivel seleccionado","2828","BB-LOG-08 · BB-LOG-08 Actualizar conserva nivel seleccionado","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Logs","",""
+"Entrada: / · close_a11y · #accessibility-panel
+Resultado esperado: Cerrar menú de accesibilidad","3248","BB-ACC-09 · BB-ACC-09 cerrar-menu — / · close_a11y · #accessibility-panel","Pruebas de caja negra","2026-12-08","passed","2026-12-08","transition","Accesibilidad","",""
+"Entrada: agresion_fisica
+Resultado esperado: Filtrar clasificación agresion_fisica","22381","BB-DET-07 · BB-DET-07 Filtrar clasificación agresion_fisica","Pruebas de caja negra","2026-12-08","broken","2026-12-08","equivalence","Detecciones","",""
+"Entrada: Sesión administrador de pruebas, /users
+Resultado esperado: Muestra inventario y formulario de invitación.","3402","BB-USER-01 · BB-USER-01 admin-permitido — Sesión administrador de pruebas, /users","Pruebas de caja negra","2026-12-08","passed","2026-12-08","decision","Usuarios","",""
+"Entrada: 
+Resultado esperado: Enlace original protege ventana de origen","1999","BB-MON-09 · BB-MON-09 Enlace original protege ventana de origen","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Monitoreo e inferencia","",""
+"Entrada: INFO
+Resultado esperado: Filtrar nivel INFO","2355","BB-LOG-04 · BB-LOG-04 Filtrar nivel INFO","Pruebas de caja negra","2026-12-08","passed","2026-12-08","equivalence","Logs","",""
+"Entrada: closed
+Resultado esperado: Filtrar estado closed","2792","BB-ALT-06 · BB-ALT-06 Filtrar estado closed","Pruebas de caja negra","2026-12-08","passed","2026-12-08","equivalence","Alertas","",""
+"Entrada: /users · native · form input[maxlength]
+Resultado esperado: valueMissing","2988","BB-USR-05 · BB-USR-05 nombre-obligatorio — /users · native · form input[maxlength]","Pruebas de caja negra","2026-12-08","passed","2026-12-08","equivalence","Usuarios","",""
+"Entrada: 
+Resultado esperado: Cerrar sesión y volver al ingreso","2521","BB-AUTH-09 · BB-AUTH-09 Cerrar sesión y volver al ingreso","Pruebas de caja negra","2026-12-08","passed","2026-12-08","state_transition","Autenticación","",""
+"Entrada: /users · value · form select
+Resultado esperado: operator","2951","BB-USR-06 · BB-USR-06 rol-predeterminado — /users · value · form select","Pruebas de caja negra","2026-12-08","passed","2026-12-08","decision","Usuarios","",""
+"C:\Users\Marisella Davalos\Documents\Codex\2026-10-27\verifica-porfavor-que-el-proyecto-de-2\SentriX_panel_integrado\sentryx-surveillance\qa\features\staging.feature: BB-CAM-03 nombre-101 — Nombre de 101 caracteres inyectado en el formulario para probar su validación","0","test_bbcam03_nombre101__nombre_de_101_caracteres_inyectado_en_el_formulario_para_probar_su_validación","tests","2026-12-08","skipped","2026-12-08","","test_staging","",""
+"Entrada: 
+Resultado esperado: Estado de evidencia visible","2939","BB-EVI-07 · BB-EVI-07 Estado de evidencia visible","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Evidencias","",""
+"Entrada: 
+Resultado esperado: Restablecer búsqueda de clase","3121","BB-ALT-12 · BB-ALT-12 Restablecer búsqueda de clase","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Alertas","",""
+"Entrada: 
+Resultado esperado: Actualizar eventos conserva filtro","2684","BB-ALT-08 · BB-ALT-08 Actualizar eventos conserva filtro","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Alertas","",""
+"Entrada: Cámara y estado interrumpido con datos sembrados
+Resultado esperado: Cada fila corresponde a cámara y estado; el evento no figura activo.","4","BB-ALT-01 · BB-ALT-01 interrumpido — Cámara y estado interrumpido con datos sembrados","Pruebas de caja negra","2026-12-08","skipped","2026-12-08","equivalence","Alertas","",""
+"Entrada: edge
+Resultado esperado: Flujo de navegación edge Detecciones","2173","BB-COMP-06 · BB-COMP-06 Flujo de navegación edge Detecciones","Pruebas de caja negra","2026-12-08","skipped","2026-12-08","use_case","Compatibilidad","",""
+"Entrada: .event-filters select
+Resultado esperado: Filtro de cámara conserva selección","2909","BB-ALT-11 · BB-ALT-11 Filtro de cámara conserva selección","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Alertas","",""
+"Entrada: Seleccionar Registros del servicio
+Resultado esperado: La opción queda activa y aparecen Historial técnico de inferencia y .logs-table.","1756","BB-NAV-04 · BB-NAV-04 abre Registros del servicio desde el menú","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Navegación","",""
+"C:\Users\Marisella Davalos\Documents\Codex\2026-10-27\verifica-porfavor-que-el-proyecto-de-2\SentriX_panel_integrado\sentryx-surveillance\qa\features\staging.feature: BB-INV-02 ticket-vigente — Ticket emitido para cuenta sintética","0","test_bbinv02_ticketvigente__ticket_emitido_para_cuenta_sintética","tests","2026-12-08","skipped","2026-12-08","","test_staging","",""
+"Entrada: 101
+Resultado esperado: 100","3243","BB-USR-08 · BB-USR-08 Nombre visible limitado a 100 caracteres","Pruebas de caja negra","2026-12-08","passed","2026-12-08","boundary","Usuarios","",""
+"Entrada: chrome
+Resultado esperado: Flujo de navegación chrome Cámaras","1751","BB-COMP-01 · BB-COMP-01 Flujo de navegación chrome Cámaras","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Compatibilidad","",""
+"Entrada: Monitoreo en vivo · player · Abrir original
+Resultado esperado: Abrir original","1809","BB-MON-04 · BB-MON-04 origen-reproductor — Monitoreo en vivo · player · Abrir original","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Monitoreo e inferencia","",""
+"C:\Users\Marisella Davalos\Documents\Codex\2026-10-27\verifica-porfavor-que-el-proyecto-de-2\SentriX_panel_integrado\sentryx-surveillance\qa\features\staging.feature: BB-CAM-08 url-sin-fuente — URL HTTPS sin segmento de fuente","0","test_bbcam08_urlsinfuente__url_https_sin_segmento_de_fuente","tests","2026-12-08","skipped","2026-12-08","","test_staging","",""
+"Entrada: Monitoreo en vivo · player · Mostrar
+Resultado esperado: Mostrar","2007","BB-MON-03 · BB-MON-03 restaurar-video — Monitoreo en vivo · player · Mostrar","Pruebas de caja negra","2026-12-08","passed","2026-12-08","transition","Monitoreo e inferencia","",""
+"Entrada: chrome
+Resultado esperado: Flujo de navegación chrome Detecciones","1740","BB-COMP-02 · BB-COMP-02 Flujo de navegación chrome Detecciones","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Compatibilidad","",""
+"Entrada: Seleccionar Eventos y alertas
+Resultado esperado: La opción queda activa y aparecen Eventos confirmados y .alerts-view.","1780","BB-NAV-05 · BB-NAV-05 abre Eventos y alertas desde el menú","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Navegación","",""
+"Entrada: 
+Resultado esperado: Detalle identifica evento","2753","BB-EVI-02 · BB-EVI-02 Detalle identifica evento","Pruebas de caja negra","2026-12-08","passed","2026-12-08","use_case","Evidencias","",""
+"Entrada: vandalismo
+Resultado esperado: Filtrar clasificación vandalismo","2454","BB-DET-08 · BB-DET-08 Filtrar clasificación vandalismo","Pruebas de caja negra","2026-12-08","passed","2026-12-08","equivalence","Detecciones","",""
+"Entrada: Filtro ERROR con registros sembrados
+Resultado esperado: Solo muestra registros del nivel ERROR.","2424","BB-LOG-01 · BB-LOG-01 nivel-error — Filtro ERROR con registros sembrados","Pruebas de caja negra","2026-12-08","passed","2026-12-08","equivalence","Logs","",""
+"Entrada: #url
+Resultado esperado: valueMissing","1927","BB-CAM-15 · BB-CAM-15 URL obligatoria","Pruebas de caja negra","2026-12-08","passed","2026-12-08","equivalence","Cámaras","",""

@@ -1,0 +1,1 @@
+2026-12-08T05:16:38.173886+00:00 {"case_id": "BB-MON-10", "status": "blocked", "duration_s": 1.9610926999957883, "phase": "call", "target": "www.sentrixsurveillance.tech", "timestamp": "2026-12-08T05:16:38.172036+00:00", "browser": "chrome", "reason": "c\u00e1mara autorizada ausente')"}

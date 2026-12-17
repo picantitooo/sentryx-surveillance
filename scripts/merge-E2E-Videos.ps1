@@ -1,7 +1,7 @@
 
 $ErrorActionPreference = "Stop"
 
-$root = $PSScriptRoot
+$root = Split-Path $PSScriptRoot -Parent
 $source = Join-Path $root "test-results-production"
 $output = Join-Path $root "reports\e2e"
 
